@@ -101,10 +101,35 @@ figures/                      PDF (papers) and PNG (slides)
 experiment_setup.json         seeds, learning rates, split fingerprint, versions
 ```
 
-## Running it
+## Clone and use
+
+Clone the repository and enter its folder:
 
 ```bash
+git clone https://github.com/NoorAbdullah02/plant-disease-three-datasets.git
+cd plant-disease-three-datasets
+```
+
+Create and activate a virtual environment, then install the dependencies (macOS/Linux):
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
 pip install -r requirements.txt
+```
+
+Download the three datasets from the links above and arrange them using the **Expected layout** shown in the Datasets section. Set `PLANT_DATA_ROOT` to the directory containing those dataset folders. For example:
+
+```bash
+export PLANT_DATA_ROOT="$HOME/Research/Plant"
+```
+
+To read the complete study, open `PlantDisease_Complete.ipynb` in Jupyter or VS Code. The notebook includes saved outputs, so you can review the results without downloading the image datasets or running training. To run experiments, use the scripts below; training requires the datasets and a supported PyTorch device.
+
+## Run experiments
+
+```bash
 export PLANT_DATA_ROOT=/path/to/datasets
 
 python scripts/experiment_pp2020.py        # ~25 min on a free RTX 5070
