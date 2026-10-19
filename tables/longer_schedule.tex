@@ -1,0 +1,13 @@
+\begin{table}[t]
+\caption{Effect of a longer schedule on the pre-training ablation (ResNet-18, PlantVillage macro-F1, \%, three seeds). The gap caused by removing ImageNet pre-training shrinks from 7.31 to 2.61 points when training runs for 30 instead of 15 epochs.}
+\label{tab:long}
+\centering\footnotesize
+\begin{tabular}{@{}llcc@{}}
+\toprule
+ID & Setting & 15 epochs & 30 epochs \\
+\midrule
+A0 & Baseline & 98.03$\pm$0.05 & 98.26$\pm$0.33 \\
+A1 & No ImageNet pre-training & 90.72$\pm$0.18 & 95.65$\pm$0.27 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,23 @@
+\begin{table}[t]
+\caption{Fine-tuning on the target dataset (macro-F1, \%, mean $\pm$ std over three seeds, all training images of the target). Plant Pathology 2020: 345 test images; BRACOL: 268 test images. BRACOL has no zero-shot row because its five coffee classes do not exist in PlantVillage.}
+\label{tab:finetune}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lllrc@{}}
+\toprule
+Target & Model & Initialisation & Images & Macro-F1 \\
+\midrule
+Plant Path.\ 2020 & ResNet-18 & zero-shot & 0 & 60.42$\pm$12.04 \\
+ & ResNet-18 & ImageNet init. & 1,177 & 97.41$\pm$0.45 \\
+ & ResNet-18 & PlantVillage init. & 1,177 & 97.42$\pm$1.04 \\
+ & ConvNeXt-T & zero-shot & 0 & 66.57$\pm$10.86 \\
+ & ConvNeXt-T & ImageNet init. & 1,177 & 97.43$\pm$0.75 \\
+ & ConvNeXt-T & PlantVillage init. & 1,177 & 97.79$\pm$0.34 \\
+\midrule
+BRACOL (coffee) & ResNet-18 & ImageNet init. & 913 & 85.94$\pm$2.06 \\
+ & ResNet-18 & PlantVillage init. & 913 & 88.24$\pm$0.63 \\
+ & ConvNeXt-T & ImageNet init. & 913 & 88.83$\pm$1.42 \\
+ & ConvNeXt-T & PlantVillage init. & 913 & 89.75$\pm$1.45 \\
+\bottomrule
+\end{tabular}}
+\end{table}
