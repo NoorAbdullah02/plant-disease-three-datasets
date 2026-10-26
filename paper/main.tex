@@ -298,12 +298,13 @@ On the Corn/Maize dataset, the model reached a test accuracy of 0.9737 with a me
 \subsection*{Explainability: Grad-CAM analysis}
 
 On the Corn/Maize test set, the quick-trained model used for this analysis (test accuracy 97.37\%) produced 22 misclassifications out of 838 test images. Ten of these, 45\%, were a single confusion pattern: true class Gray Leaf Spot predicted as Blight (Fig~\ref{fig6}). That so many errors concentrate in one class pair, instead of spreading diffusely across all classes, matches the per-fold weakest-class analysis from the primary benchmark (Section~\nameref{sec:baseline}), where Gray Leaf Spot had the lowest mean F1 (0.8909) of the four Corn/Maize classes. Grad-CAM visualizations of correctly classified, misclassified, and specifically Gray-Leaf-Spot-confused-as-Blight examples (S1~Fig, S2~Fig, S3~Fig) show the model attending to lesion regions on the leaf surface in both correct and incorrect predictions, which suggests the confusion reflects genuine visual similarity between the two diseases' lesion patterns rather than the model attending to irrelevant background features.
-
+\par
 \ifshowfigures
 \begin{center}
 \includegraphics[width=\textwidth]{figures/Fig6_ErrorComposition.png}
 \end{center}
 \fi
+\leavevmode
 \captionof{figure}{\textbf{Composition of Corn/Maize test-set errors.} Of the 22 misclassifications out of 838 test images, 10 (45\%) are the single Gray Leaf Spot $\to$ Blight confusion pattern; the remaining 12 (55\%) are spread across all other class-pair combinations.}
 \label{fig6}
 
