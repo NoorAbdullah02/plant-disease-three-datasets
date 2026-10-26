@@ -4,9 +4,9 @@ PLOS ONE SUBMISSION PACKAGE — README
 WHAT'S IN THIS ZIP
 -------------------
 main.tex              The manuscript (official PLOS LaTeX template v3.8, Apr 2026)
-references.bib        BibTeX database (18 references, matched to the in-text citations)
+references.bib        BibTeX database (21 references, matched to the in-text citations)
 plos2025.bst          PLOS's required BibTeX style file — do not rename or delete
-figures/               14 PNG figures (Fig1-6 main text, S1_Fig-S9_Fig supporting information)
+figures/               18 PNG figures (Fig1-9 main text, S1_Fig-S9_Fig supporting information)
 
 HOW TO OPEN IN OVERLEAF
 -------------------------
@@ -33,11 +33,13 @@ Before you submit to PLOS:
   2. Recompile — the manuscript PDF will now show only the captions, no images,
      matching what PLOS expects in the submitted manuscript file.
   3. Upload each file in figures/ separately through PLOS's Editorial Manager as
-     individual Figure / Supporting Information files, using the same Fig1-Fig6 /
+     individual Figure / Supporting Information files, using the same Fig1-Fig9 /
      S1_Fig-S9_Fig numbering already used in the captions.
 
-All 14 figures are already high-resolution PNGs (300 DPI) generated directly from
-the notebooks' own output, so they should pass PLOS's figure-quality checks as-is.
+All 18 figures are already high-resolution PNGs (300 DPI), generated directly from
+the notebooks' own output (Fig2-7, S1-S9) or custom-built from the same verified
+numbers (Fig1 architecture diagram, Fig8-9 literature comparison charts), so they
+should pass PLOS's figure-quality checks as-is.
 
 FIELDS THAT GO INTO THE PLOS SUBMISSION SYSTEM, NOT INTO main.tex
 ----------------------------------------------------------------------
@@ -60,9 +62,7 @@ The complete analysis code (Jupyter notebooks for all experiments reported in th
 study) is available at: https://github.com/NoorAbdullah02/plant-disease-three-datasets
 
 --- Funding Statement ---
-[Not yet specified — if this work was unfunded, PLOS accepts "The author(s) received
-no specific funding for this work." If any grant, scholarship, or institutional
-funding supported this project, state the funder and grant number here instead.]
+The author(s) received no specific funding for this work.
 
 --- Competing Interests ---
 The authors have declared that no competing interests exist.
@@ -88,6 +88,12 @@ OUTSTANDING ITEMS BEFORE YOU SUBMIT
    independently confirmed from available search results — also flagged with a
    `note` in references.bib.
 
-Everything else (all numeric results, table values, and the other 15 references)
-has already been cross-checked against the underlying notebooks and verified
-against the original publications.
+Everything else (all numeric results, table values, and the other 18 references,
+including the 3 added for literature review breadth: Johnson & Khoshgoftaar 2019 on
+class imbalance, Shoaib et al. 2023 review, and Ergün et al. 2026 on calibration
+in agriculture) has already been cross-checked against the underlying notebooks
+and verified against the original publications.
+
+FUNDING
+---------
+This work received no specific funding.
