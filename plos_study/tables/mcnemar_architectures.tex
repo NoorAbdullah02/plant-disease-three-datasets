@@ -1,0 +1,22 @@
+\begin{table}[!ht]
+\centering
+\caption{\textbf{McNemar's exact test: ResNet50+SE+CW vs.\ the four other architecture families.}}
+\begin{tabular}{|l|l|l|}
+\hline
+\textbf{Dataset} & \textbf{ResNet50+SE+CW vs.} & \textbf{p-value} \\ \thickhline
+PlantVillage-15 & MobileNetV3-Large & 0.007* \\ \hline
+PlantVillage-15 & EfficientNet-B0 & 0.002* \\ \hline
+PlantVillage-15 & ConvNeXt-Tiny & 7.8e-24* \\ \hline
+PlantVillage-15 & ViT-S/16 & 1.3e-11* \\ \hline
+Corn/Maize & MobileNetV3-Large & 1.2e-04* \\ \hline
+Corn/Maize & EfficientNet-B0 & 0.001* \\ \hline
+Corn/Maize & ConvNeXt-Tiny & 0.027* \\ \hline
+Corn/Maize & ViT-S/16 & 3.0e-04* \\ \hline
+Mango & MobileNetV3-Large & 0.791 \\ \hline
+Mango & EfficientNet-B0 & 0.664 \\ \hline
+Mango & ConvNeXt-Tiny & 0.791 \\ \hline
+Mango & ViT-S/16 & 0.146 \\ \hline
+\end{tabular}
+\begin{flushleft}*$p<0.05$.\end{flushleft}
+\label{table_mcnemar_arch}
+\end{table}

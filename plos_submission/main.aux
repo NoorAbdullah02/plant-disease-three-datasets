@@ -1,0 +1,164 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\bibstyle{plos2025}
+\citation{pan2010transferlearning}
+\citation{ferentinos2018deep}
+\citation{mohanty2016plantvillage}
+\citation{krizhevsky2012alexnet}
+\citation{simonyan2015vgg}
+\citation{szegedy2015googlenet}
+\citation{huang2017densenet}
+\citation{he2016resnet}
+\citation{shoaib2023review}
+\citation{ferentinos2018deep}
+\citation{too2019comparative}
+\citation{barbedo2018impact}
+\citation{solihin2023svmknn}
+\citation{pratama2023mobilenet}
+\citation{pamungkas2023efficientnet}
+\citation{oli2025resnet18,gopalan2025resnet152}
+\citation{shandilya2025cnnvit}
+\citation{prabhu2025mangotransfer}
+\citation{jakir2025mangoleafxnet}
+\citation{alamri2025vitconvnext,kant2025resvggnet}
+\citation{koli2026agrimind}
+\citation{hu2018senet}
+\citation{woo2018cbam}
+\citation{johnson2019classimbalance}
+\citation{liu2022convnext}
+\citation{dosovitskiy2021vit}
+\citation{vaswani2017attention}
+\citation{howard2019mobilenetv3}
+\citation{tan2019efficientnet}
+\citation{selvaraju2017gradcam}
+\citation{guo2017calibration}
+\citation{ergun2026grapecalibration}
+\citation{he2016resnet}
+\citation{hu2018senet}
+\citation{howard2019mobilenetv3}
+\citation{tan2019efficientnet}
+\citation{liu2022convnext}
+\citation{dosovitskiy2021vit}
+\citation{deng2009imagenet}
+\citation{wightman2019timm}
+\citation{ioffe2015batchnorm}
+\citation{liu2022convnext}
+\citation{shorten2019augmentation}
+\citation{loshchilov2019adamw}
+\citation{kingma2015adam}
+\citation{loshchilov2017sgdr}
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces \textbf  {Summary of the three datasets used in this study, after exact-duplicate removal.}}}{4}{table.caption.6}\protected@file@percent }
+\providecommand*\caption@xref[2]{\@setref\relax\@undefined{#1}}
+\newlabel{table1}{{1}{4}{\textbf {Summary of the three datasets used in this study, after exact-duplicate removal.}}{table.caption.6}{}}
+\citation{kohavi1995crossvalidation}
+\citation{mcnemar1947test}
+\citation{efron1979bootstrap}
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces \textbf  {ResNet50 + Squeeze-and-Excitation configuration, one of eight architectures evaluated under an identical protocol.} Squeeze: global average pooling. Excitation: a two-layer bottleneck (reduction ratio $r=16$) with ReLU and sigmoid activations. Scale: channel-wise re-weighting of the feature map. The other three ResNet50 variants (plain, class-weighted, class-weighted+SE) and the four other architecture families (MobileNetV3-Large, EfficientNet-B0, ConvNeXt-Tiny, ViT-S/16) replace this backbone+head combination while keeping every other part of the training protocol fixed.}}{5}{figure.caption.8}\protected@file@percent }
+\newlabel{fig1}{{1}{5}{\textbf {ResNet50 + Squeeze-and-Excitation configuration, one of eight architectures evaluated under an identical protocol.} Squeeze: global average pooling. Excitation: a two-layer bottleneck (reduction ratio $r=16$) with ReLU and sigmoid activations. Scale: channel-wise re-weighting of the feature map. The other three ResNet50 variants (plain, class-weighted, class-weighted+SE) and the four other architecture families (MobileNetV3-Large, EfficientNet-B0, ConvNeXt-Tiny, ViT-S/16) replace this backbone+head combination while keeping every other part of the training protocol fixed}{figure.caption.8}{}}
+\newlabel{sec:protocol}{{}{5}{Evaluation protocol: stratified 5-fold cross-validation}{section*.10}{}}
+\citation{guo2017calibration}
+\citation{niculescumizil2005calibration}
+\citation{selvaraju2017gradcam}
+\citation{zhou2016cam}
+\citation{ribeiro2016lime}
+\citation{lundberg2017shap}
+\newlabel{sec:baseline}{{}{6}{Main benchmark: do the proposed tweaks beat plain ResNet50?}{section*.17}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces \textbf  {8-architecture benchmark, 5-fold stratified CV (mean $\pm $ std macro-F1) across all three datasets.} Parameter counts and latency were each measured once per architecture, at 224$\times $224 resolution and batch size 1.}}{7}{table.caption.18}\protected@file@percent }
+\newlabel{table_main8}{{2}{7}{\textbf {8-architecture benchmark, 5-fold stratified CV (mean $\pm $ std macro-F1) across all three datasets.} Parameter counts and latency were each measured once per architecture, at 224$\times $224 resolution and batch size 1}{table.caption.18}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces \textbf  {Test macro-F1 (5-fold mean $\pm $ std) against measured single-image inference latency, all eight architectures, all three datasets.} Circles: ResNet50 variants. Triangles: ConvNeXt-Tiny, ViT-S/16. Squares: MobileNetV3-Large, EfficientNet-B0. ViT-S/16 sits furthest left, i.e.\ lowest latency, while also scoring highest or near-highest on PlantVillage-15 and Corn/Maize, and it manages this with the fewest parameters of the eight (21.7M).}}{7}{figure.caption.19}\protected@file@percent }
+\newlabel{fig2}{{2}{7}{\textbf {Test macro-F1 (5-fold mean $\pm $ std) against measured single-image inference latency, all eight architectures, all three datasets.} Circles: ResNet50 variants. Triangles: ConvNeXt-Tiny, ViT-S/16. Squares: MobileNetV3-Large, EfficientNet-B0. ViT-S/16 sits furthest left, i.e.\ lowest latency, while also scoring highest or near-highest on PlantVillage-15 and Corn/Maize, and it manages this with the fewest parameters of the eight (21.7M)}{figure.caption.19}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces \textbf  {McNemar's exact test: do the proposed SE-attention / class-weighting tweaks significantly change ResNet50's predictions?} Pooled over all 5 test folds per dataset. $n_{\text  {only }A}$/$n_{\text  {only }B}$: images only model $A$/$B$ got right.}}{7}{table.caption.21}\protected@file@percent }
+\newlabel{table_mcnemar_tweaks}{{3}{7}{\textbf {McNemar's exact test: do the proposed SE-attention / class-weighting tweaks significantly change ResNet50's predictions?} Pooled over all 5 test folds per dataset. $n_{\text {only }A}$/$n_{\text {only }B}$: images only model $A$/$B$ got right}{table.caption.21}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces \textbf  {McNemar's exact test: ResNet50+SE+CW vs.\ the four other architecture families.}}}{8}{table.caption.23}\protected@file@percent }
+\newlabel{table_mcnemar_arch}{{4}{8}{\textbf {McNemar's exact test: ResNet50+SE+CW vs.\ the four other architecture families.}}{table.caption.23}{}}
+\citation{koli2026agrimind}
+\@writefile{lot}{\contentsline {table}{\numberline {5}{\ignorespaces \textbf  {Ablation study on PlantVillage-15, 5-fold stratified CV (mean $\pm $ std macro-F1).}}}{9}{table.caption.26}\protected@file@percent }
+\newlabel{table_ablation}{{5}{9}{\textbf {Ablation study on PlantVillage-15, 5-fold stratified CV (mean $\pm $ std macro-F1).}}{table.caption.26}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces \textbf  {8-factor ablation study, PlantVillage-15, 5-fold CV mean $\pm $ std macro-F1.} The frozen-backbone condition's 32.8-point drop dwarfs every other factor tested.}}{9}{figure.caption.27}\protected@file@percent }
+\newlabel{fig3}{{3}{9}{\textbf {8-factor ablation study, PlantVillage-15, 5-fold CV mean $\pm $ std macro-F1.} The frozen-backbone condition's 32.8-point drop dwarfs every other factor tested}{figure.caption.27}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {6}{\ignorespaces \textbf  {Calibration of ResNet50+SE+CW on all three datasets} (pooled over 5 folds).}}{9}{table.caption.29}\protected@file@percent }
+\newlabel{table_calibration}{{6}{9}{\textbf {Calibration of ResNet50+SE+CW on all three datasets} (pooled over 5 folds)}{table.caption.29}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces \textbf  {Pooled 5-fold confusion matrices, ResNet50+SE+class-weighted, all three datasets}, row-normalized.}}{9}{figure.caption.30}\protected@file@percent }
+\newlabel{fig4}{{4}{9}{\textbf {Pooled 5-fold confusion matrices, ResNet50+SE+class-weighted, all three datasets}, row-normalized}{figure.caption.30}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces \textbf  {Reliability diagrams for all three datasets, ResNet50+SE+class-weighted, on pooled 5-fold predictions.} Most probability mass sits in the high-confidence bins, which are well calibrated; the sparsely populated low-confidence bins (few dozen images total, concentrated on the hardest classes) are correspondingly noisier, which the bin-mass-weighted ECE in Table~\ref {table_calibration} accounts for.}}{9}{figure.caption.31}\protected@file@percent }
+\newlabel{fig5}{{5}{9}{\textbf {Reliability diagrams for all three datasets, ResNet50+SE+class-weighted, on pooled 5-fold predictions.} Most probability mass sits in the high-confidence bins, which are well calibrated; the sparsely populated low-confidence bins (few dozen images total, concentrated on the hardest classes) are correspondingly noisier, which the bin-mass-weighted ECE in Table~\ref {table_calibration} accounts for}{figure.caption.31}{}}
+\citation{solihin2023svmknn}
+\citation{pratama2023mobilenet}
+\citation{pamungkas2023efficientnet}
+\citation{pamungkas2023efficientnet}
+\citation{tariq2024vgg16}
+\citation{oli2025resnet18}
+\citation{gopalan2025resnet152}
+\citation{shandilya2025cnnvit}
+\citation{prabhu2025mangotransfer}
+\citation{jakir2025mangoleafxnet}
+\citation{alamri2025vitconvnext}
+\citation{kant2025resvggnet}
+\@writefile{lot}{\contentsline {table}{\numberline {7}{\ignorespaces \textbf  {Three weakest classes per dataset by F1} (ResNet50+SE+CW, pooled 5-fold predictions).}}{10}{table.caption.32}\protected@file@percent }
+\newlabel{table_perclass_weak}{{7}{10}{\textbf {Three weakest classes per dataset by F1} (ResNet50+SE+CW, pooled 5-fold predictions)}{table.caption.32}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {8}{\ignorespaces \textbf  {Comparison with prior work on the Corn/Maize Leaf Disease dataset} (4{,}188 images, 4 classes).}}{10}{table.caption.34}\protected@file@percent }
+\newlabel{table_corn_lit}{{8}{10}{\textbf {Comparison with prior work on the Corn/Maize Leaf Disease dataset} (4{,}188 images, 4 classes)}{table.caption.34}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces \textbf  {Corn/Maize Leaf Disease: this study's baseline set against prior literature.} Bars are sorted by reported test accuracy, with this study highlighted in red.}}{10}{figure.caption.35}\protected@file@percent }
+\newlabel{fig6}{{6}{10}{\textbf {Corn/Maize Leaf Disease: this study's baseline set against prior literature.} Bars are sorted by reported test accuracy, with this study highlighted in red}{figure.caption.35}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {7}{\ignorespaces \textbf  {Mango Leaf Disease (MangoLeafBD): this study's results set against prior literature.} Bars are plotted on a 0--100\% scale so it is clear how tightly all compared methods, this study included, cluster near the achievable ceiling on this dataset; this study is highlighted in red.}}{10}{figure.caption.37}\protected@file@percent }
+\newlabel{fig7}{{7}{10}{\textbf {Mango Leaf Disease (MangoLeafBD): this study's results set against prior literature.} Bars are plotted on a 0--100\% scale so it is clear how tightly all compared methods, this study included, cluster near the achievable ceiling on this dataset; this study is highlighted in red}{figure.caption.37}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {9}{\ignorespaces \textbf  {Comparison with prior work on the Mango Leaf Disease (MangoLeafBD) dataset} (4{,}000 images, 8 classes).}}{11}{table.caption.36}\protected@file@percent }
+\newlabel{table_mango_lit}{{9}{11}{\textbf {Comparison with prior work on the Mango Leaf Disease (MangoLeafBD) dataset} (4{,}000 images, 8 classes)}{table.caption.36}{}}
+\bibdata{references}
+\bibcite{pan2010transferlearning}{1}
+\bibcite{ferentinos2018deep}{2}
+\bibcite{mohanty2016plantvillage}{3}
+\bibcite{krizhevsky2012alexnet}{4}
+\newlabel{S1_Fig}{{}{12}{S1 Fig}{section*.42}{}}
+\newlabel{S2_Fig}{{}{12}{S2 Fig}{section*.43}{}}
+\newlabel{S3_Fig}{{}{12}{S3 Fig}{section*.44}{}}
+\bibcite{simonyan2015vgg}{5}
+\bibcite{szegedy2015googlenet}{6}
+\bibcite{huang2017densenet}{7}
+\bibcite{he2016resnet}{8}
+\bibcite{shoaib2023review}{9}
+\bibcite{too2019comparative}{10}
+\bibcite{barbedo2018impact}{11}
+\bibcite{solihin2023svmknn}{12}
+\bibcite{pratama2023mobilenet}{13}
+\bibcite{pamungkas2023efficientnet}{14}
+\bibcite{oli2025resnet18}{15}
+\bibcite{gopalan2025resnet152}{16}
+\bibcite{shandilya2025cnnvit}{17}
+\bibcite{prabhu2025mangotransfer}{18}
+\bibcite{jakir2025mangoleafxnet}{19}
+\bibcite{alamri2025vitconvnext}{20}
+\bibcite{kant2025resvggnet}{21}
+\bibcite{koli2026agrimind}{22}
+\bibcite{hu2018senet}{23}
+\bibcite{woo2018cbam}{24}
+\bibcite{johnson2019classimbalance}{25}
+\bibcite{liu2022convnext}{26}
+\bibcite{dosovitskiy2021vit}{27}
+\bibcite{vaswani2017attention}{28}
+\bibcite{howard2019mobilenetv3}{29}
+\bibcite{tan2019efficientnet}{30}
+\bibcite{selvaraju2017gradcam}{31}
+\bibcite{guo2017calibration}{32}
+\bibcite{ergun2026grapecalibration}{33}
+\bibcite{deng2009imagenet}{34}
+\bibcite{wightman2019timm}{35}
+\bibcite{ioffe2015batchnorm}{36}
+\bibcite{shorten2019augmentation}{37}
+\bibcite{loshchilov2019adamw}{38}
+\bibcite{kingma2015adam}{39}
+\bibcite{loshchilov2017sgdr}{40}
+\bibcite{kohavi1995crossvalidation}{41}
+\bibcite{mcnemar1947test}{42}
+\bibcite{efron1979bootstrap}{43}
+\bibcite{niculescumizil2005calibration}{44}
+\bibcite{zhou2016cam}{45}
+\bibcite{ribeiro2016lime}{46}
+\bibcite{lundberg2017shap}{47}
+\bibcite{tariq2024vgg16}{48}
+\newlabel{LastPage}{{}{15}{S3 Fig.}{page.15}{}}
+\gdef\lastpage@lastpage{15}
+\gdef\lastpage@lastpageHy{15}
+\gdef \@abspage@last{15}

@@ -1,0 +1,17 @@
+\begin{table}[!ht]
+\centering
+\caption{\textbf{8-architecture benchmark, 5-fold stratified CV (mean $\pm$ std macro-F1) across all three datasets.} Parameter counts and latency were each measured once per architecture, at 224$\times$224 resolution and batch size 1.}
+\begin{tabular}{|l|r|r|l|l|l|}
+\hline
+\textbf{Architecture} & \textbf{Params (M)} & \textbf{Latency (ms)} & \textbf{PlantVillage-15} & \textbf{Corn/Maize} & \textbf{Mango} \\ \thickhline
+ResNet50 & 23.54 & 2.62 & 99.34 $\pm$ 0.22 & 95.99 $\pm$ 0.58 & 99.80 $\pm$ 0.17 \\ \hline
+ResNet50+SE & 24.07 & 2.69 & 99.39 $\pm$ 0.16 & 95.42 $\pm$ 0.54 & 99.77 $\pm$ 0.22 \\ \hline
+ResNet50+CW & 23.54 & 2.62 & 99.37 $\pm$ 0.08 & 95.67 $\pm$ 0.44 & 99.75 $\pm$ 0.25 \\ \hline
+ResNet50+SE+CW & 24.07 & 2.69 & 99.33 $\pm$ 0.15 & 95.67 $\pm$ 0.84 & 99.77 $\pm$ 0.16 \\ \hline
+MobileNetV3-Large & 4.22 & 3.11 & 99.39 $\pm$ 0.09 & 94.17 $\pm$ 0.93 & 99.72 $\pm$ 0.16 \\ \hline
+EfficientNet-B0 & 4.03 & 3.70 & 99.48 $\pm$ 0.13 & 94.51 $\pm$ 0.35 & 99.70 $\pm$ 0.07 \\ \hline
+ConvNeXt-Tiny & 27.83 & 2.82 & 99.88 $\pm$ 0.03 & 96.40 $\pm$ 0.53 & 99.82 $\pm$ 0.11 \\ \hline
+ViT-S/16 & 21.67 & 2.48 & 99.72 $\pm$ 0.05 & 96.80 $\pm$ 0.47 & 99.92 $\pm$ 0.11 \\ \hline
+\end{tabular}
+\label{table_main8}
+\end{table}

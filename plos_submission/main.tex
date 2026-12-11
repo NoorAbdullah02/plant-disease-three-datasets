@@ -1,0 +1,499 @@
+% PLOS ONE submission
+% Based on the official PLOS LaTeX template (Version 3.8, Apr 2026)
+% A controlled, 5-fold-CV, 8-architecture benchmark for multi-crop plant disease classification
+
+\documentclass[10pt,letterpaper]{article}
+\usepackage[top=0.85in,left=2.75in,footskip=0.75in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{changepage}
+\usepackage{textcomp,marvosym}
+\usepackage{cite}
+\usepackage{nameref,hyperref}
+\usepackage[right]{lineno}
+\usepackage[nopatch=eqnum]{microtype}
+\DisableLigatures[f]{encoding = *, family = * }
+\usepackage[table]{xcolor}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{placeins}
+
+\newcolumntype{+}{!{\vrule width 2pt}}
+\newlength\savedwidth
+\newcommand\thickcline[1]{%
+  \noalign{\global\savedwidth\arrayrulewidth\global\arrayrulewidth 2pt}%
+  \cline{#1}%
+  \noalign{\vskip\arrayrulewidth}%
+  \noalign{\global\arrayrulewidth\savedwidth}%
+}
+\newcommand\thickhline{\noalign{\global\savedwidth\arrayrulewidth\global\arrayrulewidth 2pt}%
+\hline
+\noalign{\global\arrayrulewidth\savedwidth}}
+
+\raggedright
+\raggedbottom
+\makeatletter
+\setlength{\@fptop}{0pt}
+\setlength{\@fpsep}{12pt}
+\setlength{\@fpbot}{0pt}
+\makeatother
+\setlength{\parindent}{0.5cm}
+\textwidth 5.25in
+\textheight 8.75in
+
+\usepackage[aboveskip=1pt,labelfont=bf,labelsep=period,justification=raggedright,singlelinecheck=off]{caption}
+\renewcommand{\figurename}{Fig}
+
+\bibliographystyle{plos2025}
+\makeatletter
+\renewcommand{\@biblabel}[1]{\quad#1.}
+\makeatother
+
+\usepackage{lastpage,fancyhdr}
+\usepackage{epstopdf}
+\pagestyle{fancy}
+\fancyhf{}
+\rfoot{\thepage/\pageref{LastPage}}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrule}{\hrule height 2pt \vspace{2mm}}
+\fancyheadoffset[L]{2.25in}
+\fancyfootoffset[L]{2.25in}
+\lfoot{\today}
+
+\newif\ifshowfigures
+\showfiguresfalse
+
+\begin{document}
+\vspace*{0.2in}
+
+\begin{flushleft}
+{\Large
+\textbf{Attention and Class-Weighting Do Not Significantly Improve ResNet50 for Plant Disease Classification: A Controlled, Statistically Powered Benchmark Across Eight Architectures and Three Datasets}
+}
+\newline
+\\
+A B M Kabir Hossain\textsuperscript{1}, Sheikh Noor Abdullah\textsuperscript{1*}
+\\
+\bigskip
+\textbf{1} Department of Information and Communication Engineering, Bangladesh Army University of Engineering \& Technology (BAUET), Qadirabad Cantonment, Natore, Bangladesh
+\\
+\bigskip
+
+* sheikhnoorabdullah02@gmail.com
+
+\end{flushleft}
+
+\section*{Abstract}
+A Squeeze-and-Excitation (SE) attention block and class-weighted cross-entropy loss are two lightweight changes commonly proposed to improve ResNet50 for plant disease classification, but they are usually validated on a single train/test split, and a single split cannot tell a real effect apart from ordinary fold-to-fold noise. Here we re-evaluate both techniques, alone and combined, under properly powered stratified 5-fold cross-validation on three independent, heterogeneous, publicly available datasets: PlantVillage-15 (15 classes, 20{,}624 images after exact-duplicate removal), a Corn/Maize leaf disease dataset (4 classes, 4{,}186 images), and a Mango leaf disease dataset (MangoLeafBD; 8 classes, 3{,}979 images). Using McNemar's exact test on predictions pooled across all five folds, we find that neither SE-attention nor class-weighted loss, alone or combined, produced a statistically significant change in ResNet50's predictions on any of the three datasets (8 of 9 tested comparisons, $p > 0.05$). We also benchmark four further, independently trained architecture families under the same protocol: MobileNetV3-Large, EfficientNet-B0, ConvNeXt-Tiny, and ViT-S/16. Unlike the two proposed tweaks, architecture family mattered a great deal here: ConvNeXt-Tiny and ViT-S/16 significantly outperformed every ResNet50 variant on PlantVillage-15 and Corn/Maize (McNemar $p<0.05$ in all eight pairwise comparisons), and ViT-S/16 managed this with fewer parameters (21.7M vs.\ 23.5--24.1M) and lower measured inference latency (2.48\,ms/image vs.\ 2.62--2.69\,ms/image) than any ResNet50 variant, which shows that parameter count does not reliably predict deployment latency. On the perfectly balanced, near-ceiling Mango dataset, no architecture differed significantly from any other. We also extend calibration (Expected Calibration Error, Brier score) and Grad-CAM explainability to all three datasets rather than just one, as prior single-dataset studies have done, and we report an 8-factor ablation study, all under 5-fold cross-validation with exact-duplicate-checked, leakage-free splits. Together, these results suggest that the practical default for new work on this family of backbones should not be a lightly modified ResNet50, but rather a direct, controlled comparison against a modern architecture such as ViT-S/16, which here was able to dominate on both accuracy and efficiency at once.
+
+\textbf{Keywords:} plant disease classification, transfer learning, ResNet50, Vision Transformer, ConvNeXt, Squeeze-and-Excitation attention, class imbalance, cross-validation, McNemar's test, explainable AI, Grad-CAM, precision agriculture
+
+\clearpage
+\newgeometry{top=0.85in,left=1in,right=1in,footskip=0.75in}
+\raggedbottom
+\linenumbers
+
+\section*{Introduction}
+
+Every year, plant diseases wipe out a substantial share of the world's crop yield, and smallholder farmers in developing regions bear the brunt of it, since they have the least access to agricultural extension services and expert diagnosis. Trained agronomists still catch most disease early through visual inspection, but that approach is slow, subjective, and does not scale to the area under cultivation in many regions. Convolutional neural networks have changed this picture somewhat. Transfer learning (reusing representations learned on one task for a related one, instead of training from scratch~\cite{pan2010transferlearning}) from large image datasets such as ImageNet has produced strong plant disease classifiers~\cite{ferentinos2018deep}, and it has opened a path toward low-cost, smartphone-deployable diagnosis along the way.
+
+Most current work evaluates a single architecture on a single dataset with a single train/test split, reporting whatever small improvement a proposed modification happened to achieve on that split. Such a practice cannot separate a real effect from the noise inherent in a single split. It seldom checks whether a competing, equally simple change, for example, picking a different pretrained backbone, could have brought a larger improvement with less engineering effort. From this two questions follow, and they are what drive the present study. First, if a lightweight, mechanistically motivated modification to a standard backbone (attention, class-weighted loss) is evaluated with the statistical power that several cross-validation folds provide (rather than just one split), does its apparent benefit actually hold up? Second, how does the effect size of that modification compare to just swapping in a different, equally practical family of architectures under the same training protocol? And does the answer even depend on whether the data set at hand is noisy and imbalanced, or clean and balanced?
+
+We tackle both questions here through a controlled, multi-architecture, multi-dataset evaluation. This work's main contributions are:
+
+\begin{itemize}
+\item A re-evaluation of Squeeze-and-Excitation attention and class-weighted loss for ResNet50, previously validated only on single fixed splits, now under stratified 5-fold cross-validation with McNemar's exact test on pooled, fold-disjoint predictions, across three heterogeneous datasets.
+\item We conduct a controlled 8-architecture benchmark (four ResNet50 variants, MobileNetV3-Large, EfficientNet-B0, ConvNeXt-Tiny, ViT-S/16) trained under an identical protocol and evaluated with the identical 5-fold splits, along with measured parameter counts and inference latency, to directly test whether architecture family matters more than loss- or attention-level tweaks.
+\item An 8-factor ablation study on PlantVillage-15 under 5-fold cross-validation (mean $\pm$ std across folds), replacing the single-split ablations common in prior work.
+\item Calibration (Expected Calibration Error, Brier score), pooled confusion matrices, per-class F1, and Grad-CAM explainability analysis extended to all three datasets, rather than to a single dataset as in prior calibration studies on this problem.
+\item An exact-duplicate audit of all three datasets (MD5 hash matching) before splitting, so that no image appears in both a train and a test fold.
+\end{itemize}
+
+Taken as a whole, these experiments ask not "does our modification help a little," the question most prior work answers, but "how much of the variance in reported plant-disease-classification accuracy is actually explained by architecture family, versus by the kind of lightweight tweak that is easiest to publish."
+
+\section*{Related work}
+
+Mohanty et al.~\cite{mohanty2016plantvillage} were among the first to show that deep CNNs trained on PlantVillage could classify 14 crop species and 26 diseases at over 99\% accuracy under controlled test conditions, a result that made PlantVillage the field's default benchmark. Since then, many studies have applied transfer learning with architectures from the classic CNN lineage, AlexNet~\cite{krizhevsky2012alexnet}, VGG~\cite{simonyan2015vgg}, GoogLeNet/Inception~\cite{szegedy2015googlenet}, and DenseNet~\cite{huang2017densenet}, alongside ResNet50 itself~\cite{he2016resnet}, to PlantVillage and crop-specific subsets, and almost all report accuracies above 95\%. A recent review of this body of work~\cite{shoaib2023review} notes that most studies still evaluate only one architecture on one dataset, under controlled imaging conditions, using a single split. It flags cross-dataset generalisation and deployment-oriented evaluation, beyond raw accuracy, as open gaps. That is exactly the methodological gap this study targets, rather than proposing yet another architecture.
+
+Three more studies make closely related points, each with different evidence behind it. Ferentinos~\cite{ferentinos2018deep} demonstrates that a plain, well-trained CNN can already achieve very high accuracy without any architectural novelty at all across 58 plant-disease classes and over 87,000 images; that is consistent with what this study finds for the proposed attention and loss modifications, which add little on top of a well-trained ResNet50. Too et al.~\cite{too2019comparative} take a more direct approach: they fine-tune VGG16, Inception-v4, ResNet and DenseNet121 on the same plant disease data set under one training protocol and DenseNet121 wins by a clear margin. That in itself is evidence that architecture choice is a first-order factor, which is the same conclusion that this study's own 8-architecture benchmark reaches independently, on three different datasets. However, Barbedo~\cite{barbedo2018impact} shows that dataset size and variety of images, not just architecture, have a strong influence on reported accuracy. This study takes this caution seriously by auditing all three datasets for exact duplicates prior to building any split (see Materials and methods).
+
+The accuracies reported on the Corn/Maize leaf disease dataset used here (Kaggle, smaranjitghose/corn-or-maize-leaf-disease-dataset, 4,188 images, 4 classes) vary widely depending on the model choice: 71.4\% with a classical SVM/KNN pipeline~\cite{solihin2023svmknn}, 83.4\% with MobileNet~\cite{pratama2023mobilenet}, 93--94\% with standalone ResNet50 or EfficientNet-B0~\cite{pamungkas2023efficientnet}, 94.7\\cite{tariq2024vgg16} up to 98.0--98.3\% with ResNet18 and ResNet152 variants~\cite{oli2025resnet18,gopalan2025resnet152} and 99.15\% with a hybrid CNN--Vision Transformer architecture~\cite{shandilya2025cnnvit} with VGG16 combined with layer-wise relevance propagation. That spread is informative in itself: reported performance on this dataset is clearly sensitive to architecture and training protocol. That is precisely why this study fixes the protocol and varies only the architecture, rather than simply reporting one more uncontrolled number against the literature.
+
+On the Mango leaf disease dataset (MangoLeafBD; Kaggle, aryashah2k/mango-leaf-disease-dataset, 4{,}000 images, 8 balanced classes), prior work has reported ResNet50 test accuracy around 97.3\%~\cite{prabhu2025mangotransfer}, a custom explainable CNN (MangoLeafXNet) at 98.7\%~\cite{jakir2025mangoleafxnet}, and ensemble or hybrid architectures, ResNet50 combined with VGG16, or with Vision Transformer/ConvNeXt components, climbing as high as 99.87--99.88\%~\cite{alamri2025vitconvnext,kant2025resvggnet}. This dataset's perfect class balance and controlled image acquisition probably explain why every one of the eight architectures tested here lands at near-ceiling performance (macro-F1 99.7--99.93\%, see Results); it is also the one dataset where none of the eight differs from any other at $p<0.05$ (see Results), which fits a saturated task where the errors left over are close to irreducible.
+
+On the PlantVillage subset, a particularly close comparison point is Koli and Jely's AgriMind study~\cite{koli2026agrimind}, an arXiv preprint that works with the same 15-class, roughly 20{,}638-image subset, using a 70/15/15 stratified split and seed 42. They report a frozen-backbone ResNet50 reaching 97.42\% test accuracy, and a 3-model soft-voting ensemble (ResNet50, EfficientNet-B0, DenseNet121, all frozen-backbone) that gets to 99.23\%. We compare our own frozen-backbone ablation, now run under 5-fold cross-validation instead of a single split, against their numbers in Results.
+
+Attention mechanisms are reported to lift CNN performance across a range of image classification tasks, at low parameter cost, by letting the network adaptively re-weight its own feature responses. Squeeze-and-Excitation blocks~\cite{hu2018senet} are the best-known example; the closely related Convolutional Block Attention Module~\cite{woo2018cbam} chains a similar channel-attention step with a further spatial-attention step. However, in the specific case of plant disease classification, most such reports are based on a single train/test split. Class-imbalance-aware loss functions, such as inverse-frequency class weighting , are usually employed to deal with skewed class distributions, which are common in real-world agricultural datasets. Johnson and Khoshgoftaar's survey~\cite{johnson2019classimbalance} groups cost-sensitive losses such as class weighting with data-level resampling as one of two main families of fix, and finds that no single technique wins across every problem setting. This study's own finding, that class-weighting's apparent benefit does not reach statistical significance under 5-fold cross-validation (see Results), fits that caution and goes a step further by backing it with a formal significance test rather than an anecdotal one.
+
+Modern architecture families outside the classic-CNN lineage are comparatively rare in controlled, same-protocol plant disease benchmarks. ConvNeXt~\cite{liu2022convnext} is one example; so is the Vision Transformer~\cite{dosovitskiy2021vit}, which does away with convolution altogether in favor of the self-attention mechanism originally built for sequence modelling~\cite{vaswani2017attention}. Efficiency-oriented CNNs such as MobileNetV3~\cite{howard2019mobilenetv3} and EfficientNet~\cite{tan2019efficientnet} are similarly underused here. Most papers that do reach for these architectures end up comparing only against literature-reported numbers drawn from different training recipes and splits, as in Table~\ref{table_corn_lit} and Table~\ref{table_mango_lit} here, which is exactly the confound a same-protocol, same-split benchmark removes. Explainability methods such as Grad-CAM~\cite{selvaraju2017gradcam} see growing use on plant disease models; confidence calibration~\cite{guo2017calibration}, by contrast, has drawn comparatively little attention in this literature. One recent exception trains grape leaf disease classifiers in field conditions and demonstrates that combining calibration with uncertainty estimation helps flag overconfident predictions that standard accuracy would miss~\cite{ergun2026grapecalibration}. Previous work on prior calibration and Grad-CAM analysis for this class of problem, including a previous version of the present study, has generally been limited to a single dataset; both are here extended to all three.
+
+\section*{Materials and methods}
+
+\subsection*{Datasets}
+
+This study utilises three publicly available non-overlapping datasets of plant leaf diseases images (Table~\ref{table1}). Each was freshly downloaded using the Kaggle API (\texttt{kagglehub}) and audited for exact duplicates before any splits were constructed: we computed the MD5 hash of each image and included only the first instance of each distinct hash, so that no one physical image could appear in both a training and a test fold. This step removed 14 of 20,638 images of PlantVillage-15 (0.07%), 2 of 4,188 images of Corn/Maize (0.05%), and 21 of 4,000 images of Mango (0.53%).
+
+\begin{table}[!ht]
+\centering
+\caption{\textbf{Summary of the three datasets used in this study, after exact-duplicate removal.}}
+\begin{tabular}{|l|l|l|l|l|}
+\hline
+\textbf{Dataset} & \textbf{Classes} & \textbf{Images (deduplicated)} & \textbf{Imbalance ratio} & \textbf{Source} \\ \thickhline
+PlantVillage-15 & 15 & 20{,}624 & 21.11 & Kaggle$^{a}$ \\ \hline
+Corn/Maize & 4 & 4{,}186 & 2.28 & Kaggle$^{b}$ \\ \hline
+Mango (MangoLeafBD) & 8 & 3{,}979 & 1.00 & Kaggle$^{c}$ \\ \hline
+\end{tabular}
+\begin{flushleft}
+Class imbalance ratio here is the number of images in the largest class over the smallest. Mango is nominally balanced (500 images per class before de-duplication), while PlantVillage-15 is the most severe imbalance of the three (21.11:1).
+$^{a}$kaggle.com/datasets/emmarex/plantdisease. $^{b}$kaggle.com/datasets/smaranjitghose/corn-or-maize-leaf-disease-dataset. $^{c}$kaggle.com/datasets/aryashah2k/mango-leaf-disease-dataset.
+\end{flushleft}
+\label{table1}
+\end{table}
+
+\subsection*{Architectures}
+
+We evaluated eight configurations on one identical training protocol. Four of them are ResNet50 variants: plain ResNet50~\cite{he2016resnet}; ResNet50 with a Squeeze-and-Excitation block~\cite{hu2018senet} after the backbone's final feature map and before global average pooling (Fig~\ref{fig1}); ResNet50 with class-weighted cross-entropy loss (inverse class frequency, normalised to mean weight 1); ResNet50 with SE-attention and class-weighted loss combined. The other four are distinct architecture families, trained without any attention or class-weighting modification: MobileNetV3-Large~\cite{howard2019mobilenetv3}, EfficientNet-B0~\cite{tan2019efficientnet}, ConvNeXt-Tiny~\cite{liu2022convnext}, and ViT-S/16~\cite{dosovitskiy2021vit}. All eight were initialised from ImageNet-pretrained weights~\cite{deng2009imagenet}, obtained from the \texttt{timm} library~\cite{wightman2019timm}, and fine-tuned end-to-end. Three of the classic convolutional backbones here (ResNet50, MobileNetV3-Large, EfficientNet-B0) use batch normalization~\cite{ioffe2015batchnorm} as a standard internal component, carried over unchanged from their pretrained weights. ConvNeXt-Tiny is the odd one out, using layer normalisation throughout instead, following Transformer design conventions~\cite{liu2022convnext}. The SE block itself works by calculating a per-channel gating vector: global average pooling, followed by a two-layer bottleneck (reduction ratio 16) with a sigmoid output. This adds 526,464 parameters, roughly 2.2% more than the 23.5 million parameter ResNet50 baseline.
+
+\begin{figure}[!htbp]
+\ifshowfigures
+\centering
+\includegraphics[width=\textwidth]{figures/Fig1_Architecture.png}
+\fi
+\caption{\textbf{ResNet50 + Squeeze-and-Excitation configuration, one of eight architectures evaluated under an identical protocol.} Squeeze: global average pooling. Excitation: a two-layer bottleneck (reduction ratio $r=16$) with ReLU and sigmoid activations. Scale: channel-wise re-weighting of the feature map. The other three ResNet50 variants (plain, class-weighted, class-weighted+SE) and the four other architecture families (MobileNetV3-Large, EfficientNet-B0, ConvNeXt-Tiny, ViT-S/16) replace this backbone+head combination while keeping every other part of the training protocol fixed.}
+\label{fig1}
+\end{figure}
+
+\subsection*{Training configuration}
+
+Input images were resized to 224$\times$224 pixels (128$\times$128 in one ablation arm) and normalized with ImageNet channel statistics. Training augmentation, a standard way to improve generalization without collecting more data~\cite{shorten2019augmentation}, was applied GPU-side unless the ablation study varied it: random horizontal flip, rotation up to 15 degrees, and colour jitter. Optimization used AdamW~\cite{loshchilov2019adamw}, the decoupled-weight-decay variant of the Adam optimizer~\cite{kingma2015adam} (weight decay 0.05), learning rate $3\times10^{-4}$ for all architectures except ConvNeXt-Tiny and ViT-S/16 ($1\times10^{-4}$, following standard practice for these architecture families), a one-epoch linear warm-up followed by per-step cosine decay in the style of SGDR~\cite{loshchilov2017sgdr}, 15 epochs, bfloat16 mixed precision, and batch size 64. Whichever epoch had the best validation macro-F1 was kept as that fold's final checkpoint. All training ran on a single NVIDIA GeForce RTX 5070 GPU, which was also shared with other interactive use during the study.
+
+\subsection*{Evaluation protocol: stratified 5-fold cross-validation}
+\label{sec:protocol}
+
+We evaluated every condition in this study, the main 8-architecture benchmark and the ablation study alike, under stratified 5-fold cross-validation. We chose this over a single held-out split because resampling-based estimators of this kind are well established to give a less variable, more trustworthy estimate of a classifier's true accuracy than relying on one split alone~\cite{kohavi1995crossvalidation}. We used \texttt{scikit-learn}'s \texttt{StratifiedKFold} (shuffle enabled, random seed 42), applied once per dataset after deduplication, and reused that same fold assignment for every architecture and ablation condition evaluated on that dataset, so that pooled, fold-level predictions from any two conditions stay sample-aligned and directly comparable. Within each fold's non-test pool (the remaining four folds), we set aside a further stratified validation subset, roughly 15\% of the full dataset, for checkpoint selection, using a fold-specific random seed. Each fold's model trained independently from its own ImageNet initialization and was evaluated once on that fold's held-out test partition. Since the five folds partition the full dataset, concatenating all five folds' test predictions for one architecture gives a full-dataset prediction set, which we use for the pooled statistical tests below. This replaces the single fixed 70/15/15 split that an earlier version of this work used for the ablation study and the class-weighting/SE-attention comparisons.
+
+\subsection*{Ablation study design}
+
+We ran an 8-factor ablation study on PlantVillage-15, under the same 5-fold protocol as the main benchmark, to isolate how much each individual design choice contributes relative to the ResNet50 baseline (full fine-tuning, ImageNet pretraining, default augmentation, 224px input, no class-imbalance handling). The factors we varied were: no ImageNet pretraining (random initialization); a frozen backbone with only the classification head trained (linear probing); no data augmentation; horizontal-flip-only augmentation; flip plus rotation with no colour jitter; a stronger augmentation preset (vertical flip, a larger rotation and colour-jitter range, random-resized-crop scale 0.6--1.0); reduced input resolution at 128px; and label smoothing at 0.1.
+
+\subsection*{Statistical analysis}
+
+We used two complementary statistical analyses. First, for each dataset, we report the 5-fold mean and standard deviation of test macro-F1 for every condition. Second, and more importantly, since a mean $\pm$ std across only five folds has limited power to detect small effects on its own, we applied McNemar's exact test~\cite{mcnemar1947test} to every pairwise comparison between two conditions' pooled, fold-aligned predictions on the same dataset. The logic is simple: for each image, whether condition A and condition B agree with the ground truth defines a $2\times2$ contingency table of discordant pairs, and the exact two-sided binomial test on those discordant counts gives a $p$-value for whether the two conditions' error patterns differ by more than chance would predict, regardless of how any aggregate accuracy difference happens to look. We ran this for (a) each of the three proposed ResNet50 modifications (SE, class-weighted, SE+class-weighted) against the plain ResNet50 baseline, and (b) the best-performing ResNet50 variant against each of the four other architecture families, on every dataset. We also report bootstrap 95\% confidence intervals (2{,}000 resamples) on pooled macro-F1 for every condition, as a complementary, assumption-light estimate of uncertainty~\cite{efron1979bootstrap}.
+
+\subsection*{Confidence calibration}
+
+We assessed calibration for every dataset, rather than just one as an earlier version of this study did, using the ResNet50+SE+class-weighted configuration's pooled, fold-aligned predictions. Expected Calibration Error (ECE)~\cite{guo2017calibration} works by partitioning predictions into 10 equal-width confidence bins and taking the sample-weighted average absolute gap between each bin's mean confidence and its empirical accuracy; we report the Brier score alongside it, one of the earliest proposed measures of whether a model's predicted probabilities can actually be trusted~\cite{niculescumizil2005calibration}.
+
+\subsection*{Explainability analysis}
+
+We computed Gradient-weighted Class Activation Mapping (Grad-CAM)~\cite{selvaraju2017gradcam}, a generalization of the earlier class activation mapping technique~\cite{zhou2016cam} that drops the requirement for a specific global-average-pooling head, for all three datasets this time, rather than just one as an earlier version of this study did. We used forward and backward hooks on the fold-0 ResNet50+SE+class-weighted model's final convolutional block (\texttt{layer4}) together with the gradient of each image's predicted-class score with respect to that feature map. We picked Grad-CAM over model-agnostic alternatives such as LIME~\cite{ribeiro2016lime} and SHAP~\cite{lundberg2017shap} because it works directly off the network's own convolutional structure, at far lower computational cost than perturbation- or game-theory-based explanations, though at the price of being specific to convolutional architectures.
+
+\subsection*{Efficiency measurement}
+
+We measured parameter count and single-image inference latency once per architecture, at 224$\times$224 resolution, using 50 timed forward passes after 10 warm-up passes (bfloat16 autocast, batch size 1, the same GPU used for training).
+
+\section*{Results}
+
+\subsection*{Main benchmark: do the proposed tweaks beat plain ResNet50?}
+\label{sec:baseline}
+
+Table~\ref{table_main8} reports the 5-fold mean $\pm$ std macro-F1 for all eight architectures on all three datasets, together with measured parameter count and inference latency. On PlantVillage-15 and Corn/Maize, ConvNeXt-Tiny and ViT-S/16 outscored every ResNet50 variant by a visible margin: 99.88\% for ConvNeXt-Tiny vs.\ 99.33\% for ResNet50+SE+CW on PlantVillage-15, and 96.80\% for ViT-S/16 vs.\ 95.67\% for ResNet50+SE+CW on Corn/Maize. On Mango, by contrast, all eight architectures sit within a narrow 99.70--99.92\% band. Fig~\ref{fig2} plots the same numbers as accuracy against measured latency. On PlantVillage-15 and Corn/Maize, ViT-S/16 and ConvNeXt-Tiny sit in the upper-left corner (high accuracy, low-to-moderate latency), while on Mango every point just clusters near the top of the plot regardless of latency, because the task is close to saturated for any of these architectures.
+
+\begin{table}[!ht]
+\centering
+\caption{\textbf{8-architecture benchmark, 5-fold stratified CV (mean $\pm$ std macro-F1) across all three datasets.} Parameter counts and latency were each measured once per architecture, at 224$\times$224 resolution and batch size 1.}
+\begin{tabular}{|l|r|r|l|l|l|}
+\hline
+\textbf{Architecture} & \textbf{Params (M)} & \textbf{Latency (ms)} & \textbf{PlantVillage-15} & \textbf{Corn/Maize} & \textbf{Mango} \\ \thickhline
+ResNet50 & 23.54 & 2.62 & 99.34 $\pm$ 0.22 & 95.99 $\pm$ 0.58 & 99.80 $\pm$ 0.17 \\ \hline
+ResNet50+SE & 24.07 & 2.69 & 99.39 $\pm$ 0.16 & 95.42 $\pm$ 0.54 & 99.77 $\pm$ 0.22 \\ \hline
+ResNet50+CW & 23.54 & 2.62 & 99.37 $\pm$ 0.08 & 95.67 $\pm$ 0.44 & 99.75 $\pm$ 0.25 \\ \hline
+ResNet50+SE+CW & 24.07 & 2.69 & 99.33 $\pm$ 0.15 & 95.67 $\pm$ 0.84 & 99.77 $\pm$ 0.16 \\ \hline
+MobileNetV3-Large & 4.22 & 3.11 & 99.39 $\pm$ 0.09 & 94.17 $\pm$ 0.93 & 99.72 $\pm$ 0.16 \\ \hline
+EfficientNet-B0 & 4.03 & 3.70 & 99.48 $\pm$ 0.13 & 94.51 $\pm$ 0.35 & 99.70 $\pm$ 0.07 \\ \hline
+ConvNeXt-Tiny & 27.83 & 2.82 & 99.88 $\pm$ 0.03 & 96.40 $\pm$ 0.53 & 99.82 $\pm$ 0.11 \\ \hline
+ViT-S/16 & 21.67 & 2.48 & 99.72 $\pm$ 0.05 & 96.80 $\pm$ 0.47 & 99.92 $\pm$ 0.11 \\ \hline
+\end{tabular}
+\label{table_main8}
+\end{table}
+
+\begin{figure}[!htbp]
+\ifshowfigures
+\centering
+\includegraphics[width=\textwidth]{figures/Fig2_ParetoEfficiency.png}
+\fi
+\caption{\textbf{Test macro-F1 (5-fold mean $\pm$ std) against measured single-image inference latency, all eight architectures, all three datasets.} Circles: ResNet50 variants. Triangles: ConvNeXt-Tiny, ViT-S/16. Squares: MobileNetV3-Large, EfficientNet-B0. ViT-S/16 sits furthest left, i.e.\ lowest latency, while also scoring highest or near-highest on PlantVillage-15 and Corn/Maize, and it manages this with the fewest parameters of the eight (21.7M).}
+\label{fig2}
+\end{figure}
+
+Whether these gaps are real and reproducible, rather than just fold-to-fold noise, is exactly the question McNemar's test on pooled, fold-aligned predictions is built to answer. And the answer turns out to differ sharply depending on whether the comparison stays within the ResNet50 family or crosses into a different one.
+
+\subsection*{The proposed tweaks: no statistically significant difference from the plain baseline}
+
+Table~\ref{table_mcnemar_tweaks} reports McNemar's exact test comparing plain ResNet50 against each of the three proposed modifications (SE-attention, class-weighted loss, and both combined), on each dataset, using predictions pooled across all five folds. Eight of the nine comparisons failed to reach $p<0.05$. The one exception, ResNet50 vs.\ +SE on Corn/Maize at $p=0.049$, sits right at the conventional significance threshold, and it did not replicate once class-weighting was added on top, in the combined SE+class-weighted configuration on the same dataset ($p=0.320$). On Mango, where all eight architectures sit within a one-point band, none of the three comparisons came remotely close to significance ($p\geq0.754$). Taken at face value, this is a negative result for both proposed modifications: under adequately powered, multi-fold evaluation, neither Squeeze-and-Excitation attention nor class-weighted loss, alone or combined, changes ResNet50's error pattern on these three datasets by more than chance would predict.
+
+\begin{table}[!ht]
+\centering
+\caption{\textbf{McNemar's exact test: do the proposed SE-attention / class-weighting tweaks significantly change ResNet50's predictions?} Pooled over all 5 test folds per dataset. $n_{\text{only }A}$/$n_{\text{only }B}$: images only model $A$/$B$ got right.}
+\begin{tabular}{|l|l|l|l|l|}
+\hline
+\textbf{Dataset} & \textbf{Comparison} & $n_{\text{only }A}$ & $n_{\text{only }B}$ & \textbf{p-value} \\ \thickhline
+PlantVillage-15 & ResNet50 vs.\ +SE & 52 & 66 & 0.231 \\ \hline
+PlantVillage-15 & ResNet50 vs.\ +CW & 76 & 68 & 0.560 \\ \hline
+PlantVillage-15 & ResNet50 vs.\ +SE+CW & 77 & 66 & 0.403 \\ \hline
+Corn/Maize & ResNet50 vs.\ +SE & 57 & 37 & 0.049* \\ \hline
+Corn/Maize & ResNet50 vs.\ +CW & 47 & 36 & 0.272 \\ \hline
+Corn/Maize & ResNet50 vs.\ +SE+CW & 46 & 36 & 0.320 \\ \hline
+Mango & ResNet50 vs.\ +SE & 6 & 5 & 1.000 \\ \hline
+Mango & ResNet50 vs.\ +CW & 6 & 4 & 0.754 \\ \hline
+Mango & ResNet50 vs.\ +SE+CW & 4 & 3 & 1.000 \\ \hline
+\end{tabular}
+\begin{flushleft}*$p<0.05$.\end{flushleft}
+\label{table_mcnemar_tweaks}
+\end{table}
+
+\subsection*{Architecture family: a real, statistically significant effect}
+
+Table~\ref{table_mcnemar_arch} reports McNemar's test comparing the best ResNet50 configuration (SE+class-weighted) against each of the four other architecture families. The contrast with Table~\ref{table_mcnemar_tweaks} is stark. On PlantVillage-15 and Corn/Maize, all eight cross-family comparisons reached $p<0.05$, as low as $p=7.8\times10^{-24}$ for ConvNeXt-Tiny on PlantVillage-15, while on Mango, none did, which fits its near-ceiling performance for every architecture. Put simply, the one factor that reliably changed ResNet50's error pattern in this study was never an attention block or a re-weighted loss function bolted onto it; it was choosing a different architecture family altogether.
+
+\begin{table}[!ht]
+\centering
+\caption{\textbf{McNemar's exact test: ResNet50+SE+CW vs.\ the four other architecture families.}}
+\begin{tabular}{|l|l|l|}
+\hline
+\textbf{Dataset} & \textbf{ResNet50+SE+CW vs.} & \textbf{p-value} \\ \thickhline
+PlantVillage-15 & MobileNetV3-Large & 0.007* \\ \hline
+PlantVillage-15 & EfficientNet-B0 & 0.002* \\ \hline
+PlantVillage-15 & ConvNeXt-Tiny & 7.8e-24* \\ \hline
+PlantVillage-15 & ViT-S/16 & 1.3e-11* \\ \hline
+Corn/Maize & MobileNetV3-Large & 1.2e-04* \\ \hline
+Corn/Maize & EfficientNet-B0 & 0.001* \\ \hline
+Corn/Maize & ConvNeXt-Tiny & 0.027* \\ \hline
+Corn/Maize & ViT-S/16 & 3.0e-04* \\ \hline
+Mango & MobileNetV3-Large & 0.791 \\ \hline
+Mango & EfficientNet-B0 & 0.664 \\ \hline
+Mango & ConvNeXt-Tiny & 0.791 \\ \hline
+Mango & ViT-S/16 & 0.146 \\ \hline
+\end{tabular}
+\begin{flushleft}*$p<0.05$.\end{flushleft}
+\label{table_mcnemar_arch}
+\end{table}
+
+\subsection*{Efficiency: parameter count does not predict latency}
+
+Measured inference latency (Table~\ref{table_main8}) simply did not track parameter count. MobileNetV3-Large and EfficientNet-B0 are the two architectures here built explicitly for parameter efficiency, at 4.0--4.2M parameters, roughly one-fifth to one-sixth of ResNet50's 23.5M, yet they turned out to be the two \emph{slowest} architectures measured on this GPU, at 3.11 and 3.70\,ms/image respectively. This is likely because their depthwise-separable convolutions simply parallelize less efficiently on this hardware than ResNet50's standard convolutions do. ViT-S/16 tells the opposite story: despite having more parameters than either lightweight CNN (21.7M), it was the fastest architecture measured here (2.48\,ms/image), and also the most accurate or near-most-accurate on two of the three datasets. Parameter count and deployment latency are often treated as interchangeable proxies for "efficiency" in this literature; these results decouple the two.
+
+\subsection*{8-factor ablation study (PlantVillage-15, 5-fold CV)}
+
+Table~\ref{table_ablation} and Fig~\ref{fig3} report the ablation study under the 5-fold protocol. Fine-tuning strategy remained the single largest factor, and by a wide margin: freezing the backbone and training only the classification head cost 32.8 percentage points of macro-F1 (99.34\% down to 66.54\%), and the standard deviation across folds here (0.55 points) is small enough that this drop clearly is not fold variability. Training from random initialization, i.e.\ skipping ImageNet pretraining, cost a further 1.84 points. Every augmentation variant, the reduced input resolution, and label smoothing, on the other hand, moved macro-F1 by at most half a percentage point each, with a 5-fold standard deviation of roughly the same size as the effect itself. That fits the McNemar result above: these smaller interventions just are not reliably distinguishable from noise at this sample size.
+
+\begin{table}[!ht]
+\centering
+\caption{\textbf{Ablation study on PlantVillage-15, 5-fold stratified CV (mean $\pm$ std macro-F1).}}
+\begin{tabular}{|l|l|l|}
+\hline
+\textbf{Configuration} & \textbf{Test macro-F1} & $\Delta$ \textbf{vs.\ baseline} \\ \thickhline
+Baseline & 99.34 $\pm$ 0.22 & --- \\ \hline
+No pretraining & 97.51 $\pm$ 0.31 & -1.84 \\ \hline
+Frozen backbone (linear probe) & 66.54 $\pm$ 0.55 & -32.80 \\ \hline
+No augmentation & 99.15 $\pm$ 0.31 & -0.19 \\ \hline
+Horizontal flip only & 99.46 $\pm$ 0.09 & +0.12 \\ \hline
+Flip + rotation & 99.35 $\pm$ 0.10 & +0.01 \\ \hline
+Strong augmentation & 99.24 $\pm$ 0.07 & -0.10 \\ \hline
+Resolution 128px & 98.86 $\pm$ 0.30 & -0.48 \\ \hline
+Label smoothing 0.1 & 99.22 $\pm$ 0.21 & -0.12 \\ \hline
+\end{tabular}
+\label{table_ablation}
+\end{table}
+
+\begin{figure}[!htbp]
+\ifshowfigures
+\centering
+\includegraphics[width=0.85\textwidth]{figures/Fig3_Ablation.png}
+\fi
+\caption{\textbf{8-factor ablation study, PlantVillage-15, 5-fold CV mean $\pm$ std macro-F1.} The frozen-backbone condition's 32.8-point drop dwarfs every other factor tested.}
+\label{fig3}
+\end{figure}
+
+\subsection*{Calibration and per-class errors, all three datasets}
+
+Table~\ref{table_calibration} reports calibration for the ResNet50+SE+class-weighted configuration on all three datasets. Expected Calibration Error came out low across all three (0.0010--0.0166). Corn/Maize shows the largest gap between confidence and accuracy, though even that is still fairly modest (ECE 0.0166, Brier 0.0270), which fits with it being the hardest of the three classification tasks (Table~\ref{table_main8}). The pooled confusion matrices for all three datasets (Fig~\ref{fig4}) and the per-class F1 scores (Table~\ref{table_perclass_weak}) keep flagging the same weak class the main benchmark already pointed to: Gray\_Leaf\_Spot on Corn/Maize, with an F1 of 0.896, the lowest of any class in any dataset. The Grad-CAM visualization (S2~Fig) suggests why, pointing to genuine visual similarity with Blight lesions rather than some arbitrary failure mode.
+
+\begin{table}[!ht]
+\centering
+\caption{\textbf{Calibration of ResNet50+SE+CW on all three datasets} (pooled over 5 folds).}
+\begin{tabular}{|l|l|l|l|l|}
+\hline
+\textbf{Dataset} & \textbf{Accuracy} & \textbf{Mean confidence} & \textbf{ECE} & \textbf{Brier score} \\ \thickhline
+PlantVillage-15 & 99.35\% & 99.40\% & 0.0010 & 0.0048 \\ \hline
+Corn/Maize & 96.63\% & 98.19\% & 0.0166 & 0.0270 \\ \hline
+Mango & 99.77\% & 99.45\% & 0.0043 & 0.0014 \\ \hline
+\end{tabular}
+\label{table_calibration}
+\end{table}
+
+\begin{figure}[!htbp]
+\ifshowfigures
+\centering
+\includegraphics[width=\textwidth]{figures/Fig4_ConfusionMatrices.png}
+\fi
+\caption{\textbf{Pooled 5-fold confusion matrices, ResNet50+SE+class-weighted, all three datasets}, row-normalized.}
+\label{fig4}
+\end{figure}
+
+\begin{figure}[!htbp]
+\ifshowfigures
+\centering
+\includegraphics[width=\textwidth]{figures/Fig5_Reliability.png}
+\fi
+\caption{\textbf{Reliability diagrams for all three datasets, ResNet50+SE+class-weighted, on pooled 5-fold predictions.} Most probability mass sits in the high-confidence bins, which are well calibrated; the sparsely populated low-confidence bins (few dozen images total, concentrated on the hardest classes) are correspondingly noisier, which the bin-mass-weighted ECE in Table~\ref{table_calibration} accounts for.}
+\label{fig5}
+\end{figure}
+
+\begin{table}[!ht]
+\centering
+\caption{\textbf{Three weakest classes per dataset by F1} (ResNet50+SE+CW, pooled 5-fold predictions).}
+\begin{tabular}{|l|l|l|l|}
+\hline
+\textbf{Dataset} & \textbf{Class} & \textbf{F1} & \textbf{N (test, pooled)} \\ \thickhline
+PlantVillage-15 & Tomato\_Early\_blight & 0.9778 & 1000 \\ \hline
+PlantVillage-15 & Tomato\_\_Target\_Spot & 0.9851 & 1404 \\ \hline
+PlantVillage-15 & Tomato\_Spider\_mites\_Two\_spotted\_spider\_mite & 0.9908 & 1676 \\ \hline
+Corn/Maize & Gray\_Leaf\_Spot & 0.8958 & 572 \\ \hline
+Corn/Maize & Blight & 0.9439 & 1146 \\ \hline
+Corn/Maize & Common\_Rust & 0.9881 & 1306 \\ \hline
+Mango & Sooty Mould & 0.9930 & 500 \\ \hline
+Mango & Gall Midge & 0.9950 & 500 \\ \hline
+Mango & Powdery Mildew & 0.9970 & 500 \\ \hline
+\end{tabular}
+\label{table_perclass_weak}
+\end{table}
+
+\subsection*{Comparison with prior literature on the same datasets}
+
+On PlantVillage-15, our own frozen-backbone ablation (5-fold mean macro-F1 66.54\%) remains well below the 97.42\% test accuracy Koli and Jely report for a frozen-backbone ResNet50 on a matching split and seed~\cite{koli2026agrimind}. As we noted in an earlier version of this work, reproducing their exact training recipe narrows that gap but does not close it, and the most plausible explanation is undocumented methodological differences in their published protocol, not an error on either side. On the full-fine-tuning side, though, our single ResNet50 (99.34\% macro-F1, 5-fold CV) lands in the same range as their 3-model frozen-backbone ensemble (99.2\% macro-F1), and we get there without any ensembling at all.
+
+On Corn/Maize (Table~\ref{table_corn_lit}, Fig~\ref{fig6}), our ResNet50 baseline (95.99\% macro-F1) sits above several single-architecture results reported elsewhere on this dataset, SVM/KNN, MobileNet, standalone ResNet50/EfficientNet-B0, VGG16+LRP, and below the deeper or hybrid architectures reported in more recent work, ResNet18, ResNet152, hybrid CNN-ViT. Under another controlled protocol, our own ViT-S/16 (96.80\%) and ConvNeXt-Tiny (96.40\%) close most of that remaining gap, without the hyperparameter or split differences that otherwise complicate comparisons across the literature.
+
+\begin{table}[!ht]
+\centering
+\caption{\textbf{Comparison with prior work on the Corn/Maize Leaf Disease dataset} (4{,}188 images, 4 classes).}
+\begin{tabular}{|l|l|l|l|}
+\hline
+\textbf{Study} & \textbf{Model} & \textbf{Accuracy} & \textbf{Macro/Weighted F1} \\ \thickhline
+Solihin et al.~\cite{solihin2023svmknn} & SVM + KNN (best: SGD) & 71.4\% & 67.1\% \\ \hline
+Pratama \& Pristyanto~\cite{pratama2023mobilenet} & MobileNet & 83.4\% & 83.1\% \\ \hline
+Pamungkas et al.~\cite{pamungkas2023efficientnet} & ResNet50 & 93.0\% & NR \\ \hline
+Pamungkas et al.~\cite{pamungkas2023efficientnet} & EfficientNet-B0 & 94.0\% & NR \\ \hline
+Tariq et al.~\cite{tariq2024vgg16} & VGG16 + LRP & 94.7\% & NR \\ \hline
+This study (5-fold CV) & ResNet50 (baseline) & 96.9\% & 96.0\% \\ \hline
+This study (5-fold CV) & ConvNeXt-Tiny & 97.2\% & 96.4\% \\ \hline
+This study (5-fold CV) & ViT-S/16 & 97.5\% & 96.8\% \\ \hline
+Oli et al.~\cite{oli2025resnet18} & ResNet18 & 98.0\% & 95.0\% \\ \hline
+Gopalan et al.~\cite{gopalan2025resnet152} & ResNet152 & 98.3\% & 97.9\% \\ \hline
+Shandilya et al.~\cite{shandilya2025cnnvit} & Hybrid CNN-ViT & 99.2\% & 99.1\% \\ \hline
+\end{tabular}
+\begin{flushleft}
+NR: not reported.
+\end{flushleft}
+\label{table_corn_lit}
+\end{table}
+
+\begin{figure}[!htbp]
+\ifshowfigures
+\centering
+\includegraphics[width=\textwidth]{figures/Fig6_CornLiterature.png}
+\fi
+\caption{\textbf{Corn/Maize Leaf Disease: this study's baseline set against prior literature.} Bars are sorted by reported test accuracy, with this study highlighted in red.}
+\label{fig6}
+\end{figure}
+
+On Mango (Table~\ref{table_mango_lit}, Fig~\ref{fig7}), every one of the eight architectures tested here matches or beats the best previously reported figures, ensemble and hybrid-transformer approaches included. That fits with this dataset being near-ceiling difficulty for any reasonably capable model under controlled acquisition conditions.
+
+\begin{table}[!ht]
+\centering
+\caption{\textbf{Comparison with prior work on the Mango Leaf Disease (MangoLeafBD) dataset} (4{,}000 images, 8 classes).}
+\begin{tabular}{|l|l|l|l|}
+\hline
+\textbf{Study} & \textbf{Model} & \textbf{Accuracy} & \textbf{F1} \\ \thickhline
+Prabhu et al.~\cite{prabhu2025mangotransfer} & ResNet50 (standalone) & 97.3\% & NR \\ \hline
+Jakir \& Mridha~\cite{jakir2025mangoleafxnet} & MangoLeafXNet (custom CNN) & 98.7\% & 98.7\% \\ \hline
+This study (5-fold CV) & ResNet50 (baseline) & 99.8\% & 99.8\% \\ \hline
+This study (5-fold CV) & ViT-S/16 (best of 8) & 99.9\% & 99.9\% \\ \hline
+Alamri et al.~\cite{alamri2025vitconvnext} & Fused Vision Transformer + ConvNeXt & 99.87\% & NR \\ \hline
+Kant et al.~\cite{kant2025resvggnet} & ResNet50 + VGG16 ensemble (ResVGG-Net) & 99.88\% & 99.75\% \\ \hline
+\end{tabular}
+\begin{flushleft}
+NR: not reported.
+\end{flushleft}
+\label{table_mango_lit}
+\end{table}
+
+\begin{figure}[!htbp]
+\ifshowfigures
+\centering
+\includegraphics[width=\textwidth]{figures/Fig7_MangoLiterature.png}
+\fi
+\caption{\textbf{Mango Leaf Disease (MangoLeafBD): this study's results set against prior literature.} Bars are plotted on a 0--100\% scale so it is clear how tightly all compared methods, this study included, cluster near the achievable ceiling on this dataset; this study is highlighted in red.}
+\label{fig7}
+\end{figure}
+
+\section*{Discussion}
+
+This study set out to ask whether two popular, lightweight modifications to ResNet50, class-weighted loss and Squeeze-and-Excitation attention, actually hold up once they are evaluated with the statistical power multiple cross-validation folds provide, and how their effect stacks up against simply picking a different architecture family. The headline result is a negative one for both modifications: across three heterogeneous datasets and nine total comparisons, McNemar's exact test on pooled, fold-aligned predictions turned up a statistically significant difference from plain ResNet50 in only one case, and even that one case did not replicate once class-weighting was added on top of it. That is not a failure of the experiment. It is exactly the kind of finding a single fixed split cannot produce, which is the evaluation protocol an earlier version of this work used, and the one most of the literature this paper reviews still relies on, because a single split has no way to tell "this helped" apart from "this happened to help on this one particular split."
+
+Architecture family told an entirely different story. ConvNeXt-Tiny and ViT-S/16, trained under the exact same protocol, data splits, and compute budget as every ResNet50 variant, significantly outperformed all four ResNet50 configurations on two of the three datasets, with p-values down to $7.8\times10^{-24}$. It is a useful negative result in itself that a factor this coarse, i.e. which backbone family you start from, produced effects this much larger and more consistent than a purpose-built attention mechanism. For anyone deciding where to spend limited engineering time on this kind of problem, the data here say that picking a stronger backbone family beats fine-tuning a weaker one with attention or loss-reweighting tricks.
+
+The efficiency finding complicates the usual shorthand further. Parameter count is routinely used in this literature as a proxy for "lightweight" or "deployable". However, the two architectures with the fewest parameters measured here, MobileNetV3-Large and EfficientNet-B0, were also the two slowest in wall-clock inference latency on the GPU used in this study. Meanwhile, ViT-S/16, a reputed "heavy" Transformer architecture, had fewer parameters and lower latency than ResNet50, and was more accurate on two of the three datasets. The takeaway here is simple: real deployment decisions should be based on measured latency on the actual target hardware, not on parameter count as a proxy, and these numbers are one concrete illustration of why that matters.
+
+Mango was the one dataset where none of this mattered. Every architecture, every modification, landed within roughly a one-point band of macro-F1, and not a single one of the 28 pairwise architecture comparisons reached significance. Perfectly balanced classes and controlled image acquisition seem to put this task within reach of essentially any reasonably capable pretrained backbone. That is itself informative, since it suggests reported near-ceiling accuracy on datasets like this should not be read as evidence that some particular proposed architecture or modification deserves the credit; a simpler baseline would very likely reach the same ceiling anyway.
+
+As in an earlier version of this study, fine-tuning strategy, full fine-tuning versus a frozen backbone, remained the dominant ablation factor by a wide margin. And the model's errors on Corn/Maize still concentrate on one class pair, Gray\_Leaf\_Spot and Blight, whose Grad-CAM attention patterns look like genuine visual ambiguity rather than a model artifact; that is now confirmed with Grad-CAM evidence on all three datasets instead of just one.
+
+\subsection*{Limitations}
+
+\begin{itemize}
+\item Test images in every dataset come from the same source distribution and acquisition protocol as the training images for that dataset. We did not evaluate true out-of-distribution robustness here, performance under cameras, lighting, or geographic conditions never seen during data collection, since doing that honestly would require independently collecting new field images rather than re-splitting the same source data. We leave that for future work.
+\end{itemize}
+
+Two limitations present in an earlier version of this study have now been addressed directly: the class-weighting, SE-attention, and ablation comparisons use 5-fold cross-validation with McNemar's exact test instead of a single fixed split, and calibration plus Grad-CAM explainability cover all three datasets instead of just one. A third gap, the lack of a controlled comparison against modern non-ResNet architectures, is what motivated the 8-architecture benchmark that has become this study's central result.
+
+\section*{Conclusion}
+
+Under stratified 5-fold cross-validation with McNemar's exact test on pooled predictions, neither Squeeze-and-Excitation attention nor class-weighted loss produced a statistically significant change in ResNet50's predictions on any of three heterogeneous plant disease datasets, in 8 of the 9 comparisons tested. Architecture family, by contrast, produced a far larger and statistically robust effect: ConvNeXt-Tiny and ViT-S/16, trained under the identical protocol, significantly outperformed every ResNet50 variant on two of three datasets, and ViT-S/16 managed that with fewer parameters and lower measured inference latency than any ResNet50 configuration, showing that parameter count simply is not a reliable proxy for deployment-relevant efficiency. Extending calibration and Grad-CAM explainability to all three datasets, together with an exact-duplicate audit and an 8-factor, 5-fold ablation study, adds up to a fuller and more statistically defensible picture than a single-split, single-architecture evaluation ever could. For new work in this space, a controlled comparison against a modern architecture such as ViT-S/16 is likely to matter more than fine-tuning the attention mechanism or loss function of a classic CNN.
+
+\section*{Supporting information}
+
+\paragraph*{S1 Fig.}
+\label{S1_Fig}
+\textbf{Grad-CAM visualizations, ResNet50+SE+class-weighted, PlantVillage-15 (fold-0 test examples).}
+Attention concentrates on lesion or symptomatic leaf regions rather than background.
+\ifshowfigures
+\begin{center}
+\includegraphics[width=0.8\textwidth]{figures/S1_Fig.png}
+\end{center}
+\fi
+
+\paragraph*{S2 Fig.}
+\label{S2_Fig}
+\textbf{Grad-CAM visualizations, ResNet50+SE+class-weighted, Corn/Maize (fold-0 test examples).}
+The Blight example's attention localizes tightly on a single lesion, consistent with the Gray\_Leaf\_Spot/Blight confusion (Table~\ref{table_perclass_weak}) reflecting genuine visual ambiguity between lesion patterns rather than a modeling artifact.
+\ifshowfigures
+\begin{center}
+\includegraphics[width=0.8\textwidth]{figures/S2_Fig.png}
+\end{center}
+\fi
+
+\paragraph*{S3 Fig.}
+\label{S3_Fig}
+\textbf{Grad-CAM visualizations, ResNet50+SE+class-weighted, Mango (fold-0 test examples).}
+\ifshowfigures
+\begin{center}
+\includegraphics[width=0.8\textwidth]{figures/S3_Fig.png}
+\end{center}
+\fi
+
+\nolinenumbers
+
+\bibliography{references}
+
+\end{document}

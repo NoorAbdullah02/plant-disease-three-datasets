@@ -1,0 +1,118 @@
+PLOS ONE SUBMISSION CHECKLIST — resubmission after desk rejection of PONE-D-26-55757
+=====================================================================================
+Everything below is ready to copy-paste directly into PLOS's Editorial Manager (EM)
+submission form. Values were computed/verified directly from the final compiled
+manuscript on 2026-12-09.
+
+1. MANUSCRIPT METADATA
+-----------------------
+Title:
+  Attention and Class-Weighting Do Not Significantly Improve ResNet50 for Plant
+  Disease Classification: A Controlled, Statistically Powered Benchmark Across
+  Eight Architectures and Three Datasets
+
+Short/running title (suggested, EM limit ~60 characters — edit if needed):
+  Architecture vs. Attention in Plant Disease Classification
+
+Article type: Research Article
+
+Authors (in order):
+  1. A B M Kabir Hossain, Assistant Professor
+     Department of Information and Communication Engineering, Bangladesh Army
+     University of Engineering & Technology (BAUET), Qadirabad Cantonment, Natore,
+     Bangladesh
+     ORCID: 0000-0002-7069-7494 (enter this in EM's author metadata step — PLOS
+     collects ORCID through Editorial Manager, not in the manuscript file itself)
+  2. Sheikh Noor Abdullah (Corresponding author)
+     Department of Information and Communication Engineering, Bangladesh Army
+     University of Engineering & Technology (BAUET), Qadirabad Cantonment, Natore,
+     Bangladesh
+     ORCID: 0009-0002-7193-4284 (enter this in EM's author metadata step)
+
+Corresponding author: Sheikh Noor Abdullah
+Email: sheikhnoorabdullah02@gmail.com
+
+Abstract word count: 299 (PLOS ONE house style: keep to ~300 words — already fits)
+Main body word count (Introduction through Conclusion, excluding abstract/refs):
+  approx. 4,800 words
+Number of references: 48
+Number of figures: 7 main-text (Fig1-Fig7) + 3 supporting information (S1_Fig-S3_Fig)
+Number of tables: 9 (Table 1-9, all in-text, LaTeX \input of plos_study/tables/*.tex
+  for Tables 2-7; Tables 1, 8, 9 hand-authored directly in main.tex)
+
+2. FILES TO UPLOAD, IN ORDER
+-----------------------------
+  a. Manuscript.pdf              <- the manuscript file itself (figures OFF, captions
+                                     only, per PLOS convention — this is the correct
+                                     file for the "Manuscript" upload slot)
+  b. figures/Fig1.png ... Fig7.png   <- upload each separately as "Figure" files
+  c. figures/S1_Fig.png, S2_Fig.png, S3_Fig.png <- upload each separately as
+                                     "Supporting Information" files
+  d. cover_letter.txt (or paste its text directly into EM's cover letter field)
+
+  Do NOT upload main.tex / references.bib / plos2025.bst to Editorial Manager at
+  initial submission — those are source files for your own Overleaf use and for
+  production if/when the paper is accepted. Keep them in this folder for your
+  records and in case the journal asks for them later.
+
+  manuscript_preview_with_figures_NOT_FOR_UPLOAD.pdf is only for your own
+  proofreading convenience (figures embedded inline) — do not upload this version.
+
+3. FIELDS TYPED DIRECTLY INTO THE EM FORM (not files)
+--------------------------------------------------------
+--- Author Contributions (CRediT taxonomy) ---
+[TODO — confirm A B M Kabir Hossain's actual roles before submitting; the split
+below is a placeholder guess, not verified with him]
+A B M Kabir Hossain: Supervision, Project administration, Writing - review & editing.
+Sheikh Noor Abdullah: Conceptualization, Methodology, Software, Validation, Formal
+analysis, Investigation, Data curation, Writing - original draft, Writing - review
+& editing, Visualization.
+
+--- Data Availability Statement ---
+All three datasets used in this study are publicly available on Kaggle: PlantVillage
+(https://www.kaggle.com/datasets/emmarex/plantdisease, 15-class subset, 20,638 images
+before deduplication), Corn/Maize Leaf Disease
+(https://www.kaggle.com/datasets/smaranjitghose/corn-or-maize-leaf-disease-dataset,
+4 classes, 4,188 images before deduplication), and Mango Leaf Disease
+(https://www.kaggle.com/datasets/aryashah2k/mango-leaf-disease-dataset, 8 classes,
+4,000 images before deduplication). Exact-duplicate images (identified by MD5 hash)
+were removed before analysis; deduplicated counts (20,624 / 4,186 / 3,979) and the
+stratified 5-fold split procedure (scikit-learn StratifiedKFold, seed 42) are
+documented in Materials and Methods. The complete analysis code (dataset
+verification, training, statistical analysis, and figure/table generation scripts
+for every experiment reported in this study) is available from the corresponding
+author upon reasonable request.
+
+--- Funding Statement ---
+The author(s) received no specific funding for this work.
+
+--- Competing Interests ---
+The authors have declared that no competing interests exist.
+
+4. KNOWN OPEN ITEMS (decide before clicking submit)
+-------------------------------------------------------
+- Author Contributions (CRediT) split above is an unverified placeholder guess for
+  A B M Kabir Hossain — confirm his actual roles with him before submitting.
+- kant2025resvggnet (references.bib): only first author "Kant V." confirmed; full
+  co-author list worth a final check against the publisher's page (Applied Fruit
+  Science, DOI 10.1007/s10341-025-01667-2) before submission.
+- jakir2025mangoleafxnet (references.bib): first author's given name ("Jakir")
+  could not be independently confirmed from available search results.
+- Three figures (Fig1, Fig6, Fig7) were built outside the plos_study/ pipeline
+  scripts in this project and are not regeneratable by re-running a saved script;
+  they are already high enough resolution/DPI (300 DPI confirmed), so no action
+  needed unless you want to rebuild them from scratch for some other reason.
+
+5. VERIFICATION ALREADY DONE (so you don't have to re-check these)
+------------------------------------------------------------------
+- Manuscript.pdf and the full-figures preview both compile cleanly with
+  pdflatex + bibtex (2 extra passes), 0 errors, 0 undefined references.
+- All 10 figure files confirmed at 300 DPI (checked with Pillow), consistent
+  with common journal figure-quality minimums.
+- All \cite{} keys in main.tex have a matching entry in references.bib (checked
+  by diffing the used-keys list against the defined-keys list).
+- All \ref{} calls to tables/figures resolve (checked against the compiled .aux
+  file's \newlabel entries) and the table/figure numbers quoted in cover_letter.txt
+  match the actual compiled numbering (Table 2, 3, 4, 8, 9 as cited).
+- Abstract trimmed to 299 words (was 304) to stay within PLOS ONE's house-style
+  ~300-word guideline.

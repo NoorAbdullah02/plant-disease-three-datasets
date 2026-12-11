@@ -1,0 +1,28 @@
+dataset,class_name,f1,n_test
+plantvillage15,Pepper__bell___Bacterial_spot,0.9979939819458375,997
+plantvillage15,Pepper__bell___healthy,0.9972954699121027,1478
+plantvillage15,Potato___Early_blight,0.999000999000999,1000
+plantvillage15,Potato___Late_blight,0.9974937343358395,1000
+plantvillage15,Potato___healthy,0.993421052631579,152
+plantvillage15,Tomato_Bacterial_spot,0.993905297702766,2127
+plantvillage15,Tomato_Early_blight,0.9778002018163471,1000
+plantvillage15,Tomato_Late_blight,0.9910901467505241,1901
+plantvillage15,Tomato_Leaf_Mold,0.995260663507109,952
+plantvillage15,Tomato_Septoria_leaf_spot,0.9932088285229203,1771
+plantvillage15,Tomato_Spider_mites_Two_spotted_spider_mite,0.9907710628163143,1676
+plantvillage15,Tomato__Target_Spot,0.9850958126330731,1404
+plantvillage15,Tomato__Tomato_YellowLeaf__Curl_Virus,0.9964034401876466,3208
+plantvillage15,Tomato__Tomato_mosaic_virus,0.9946524064171123,373
+plantvillage15,Tomato_healthy,0.9962240402769037,1585
+corn4,Blight,0.9439088518843121,1146
+corn4,Common_Rust,0.9880998080614204,1306
+corn4,Gray_Leaf_Spot,0.8957795004306632,572
+corn4,Healthy,0.9991394148020654,1162
+mango8,Anthracnose,0.9979423868312757,486
+mango8,Bacterial Canker,1.0,500
+mango8,Cutting Weevil,1.0,500
+mango8,Die Back,1.0,493
+mango8,Gall Midge,0.994994994994995,500
+mango8,Healthy,0.999000999000999,500
+mango8,Powdery Mildew,0.996996996996997,500
+mango8,Sooty Mould,0.993006993006993,500

@@ -1,0 +1,18 @@
+\begin{table}[!ht]
+\centering
+\caption{\textbf{Ablation study on PlantVillage-15, 5-fold stratified CV (mean $\pm$ std macro-F1).}}
+\begin{tabular}{|l|l|l|}
+\hline
+\textbf{Configuration} & \textbf{Test macro-F1} & $\Delta$ \textbf{vs.\ baseline} \\ \thickhline
+Baseline & 99.34 $\pm$ 0.22 & --- \\ \hline
+No pretraining & 97.51 $\pm$ 0.31 & -1.84 \\ \hline
+Frozen backbone (linear probe) & 66.54 $\pm$ 0.55 & -32.80 \\ \hline
+No augmentation & 99.15 $\pm$ 0.31 & -0.19 \\ \hline
+Horizontal flip only & 99.46 $\pm$ 0.09 & +0.12 \\ \hline
+Flip + rotation & 99.35 $\pm$ 0.10 & +0.01 \\ \hline
+Strong augmentation & 99.24 $\pm$ 0.07 & -0.10 \\ \hline
+Resolution 128px & 98.86 $\pm$ 0.30 & -0.48 \\ \hline
+Label smoothing 0.1 & 99.22 $\pm$ 0.21 & -0.12 \\ \hline
+\end{tabular}
+\label{table_ablation}
+\end{table}

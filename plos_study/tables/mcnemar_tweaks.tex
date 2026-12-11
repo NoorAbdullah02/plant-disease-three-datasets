@@ -1,0 +1,19 @@
+\begin{table}[!ht]
+\centering
+\caption{\textbf{McNemar's exact test: do the proposed SE-attention / class-weighting tweaks significantly change ResNet50's predictions?} Pooled over all 5 test folds per dataset. $n_{\text{only }A}$/$n_{\text{only }B}$: images only model $A$/$B$ got right.}
+\begin{tabular}{|l|l|l|l|l|}
+\hline
+\textbf{Dataset} & \textbf{Comparison} & $n_{\text{only }A}$ & $n_{\text{only }B}$ & \textbf{p-value} \\ \thickhline
+PlantVillage-15 & ResNet50 vs.\ +SE & 52 & 66 & 0.231 \\ \hline
+PlantVillage-15 & ResNet50 vs.\ +CW & 76 & 68 & 0.560 \\ \hline
+PlantVillage-15 & ResNet50 vs.\ +SE+CW & 77 & 66 & 0.403 \\ \hline
+Corn/Maize & ResNet50 vs.\ +SE & 57 & 37 & 0.049* \\ \hline
+Corn/Maize & ResNet50 vs.\ +CW & 47 & 36 & 0.272 \\ \hline
+Corn/Maize & ResNet50 vs.\ +SE+CW & 46 & 36 & 0.320 \\ \hline
+Mango & ResNet50 vs.\ +SE & 6 & 5 & 1.000 \\ \hline
+Mango & ResNet50 vs.\ +CW & 6 & 4 & 0.754 \\ \hline
+Mango & ResNet50 vs.\ +SE+CW & 4 & 3 & 1.000 \\ \hline
+\end{tabular}
+\begin{flushleft}*$p<0.05$.\end{flushleft}
+\label{table_mcnemar_tweaks}
+\end{table}
