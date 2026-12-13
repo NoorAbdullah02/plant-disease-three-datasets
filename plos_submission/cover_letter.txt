@@ -91,4 +91,3 @@ for full peer review. Thank you for your time and consideration.
 
 Sincerely, on behalf of all authors,
 Sheikh Noor Abdullah (Corresponding author)
-A B M Kabir Hossain
