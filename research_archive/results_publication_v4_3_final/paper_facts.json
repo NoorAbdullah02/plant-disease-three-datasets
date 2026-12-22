@@ -1,0 +1,48 @@
+{
+  "protocol_version": "publication_master_v4_3_npz_unicode_leafid",
+  "run_signature": "4a75ca08a64af093",
+  "split_policy": "auto_safe",
+  "primary_split_kind": "custom_leaf_grouped_80_20",
+  "primary_split_reason": "AUTO_SAFE fallback because predefined audit was not usable: manifest_exact=True, crossing_leaf_groups=227.",
+  "official_manifest_exact": true,
+  "official_group_overlap_count": 227,
+  "n_full": 54305,
+  "n_official_train": 43596,
+  "n_official_test": 10709,
+  "n_primary_development": 43446,
+  "n_primary_test": 10859,
+  "n_training_pool": 36931,
+  "n_main_train": 36931,
+  "n_val": 6515,
+  "n_test_used": 10859,
+  "main_train_fraction_pool": 1.0,
+  "main_train_fraction_full": 0.6800662922382837,
+  "direct_leaf_map_match_fraction": 0.7570389466899917,
+  "effective_group_assignment_fraction": 1.0,
+  "split_fingerprint": "d04b93f73ba3f686",
+  "official_train_split_sha256": "c43e0205b321d1c929116f5df1842348ac1e5c4861306e081416785d3c439dbd",
+  "official_test_split_sha256": "7a7257dcb5f9456feae6ae81248d29c28f45dc4cd41a00c13a5c5c198c5f2f8b",
+  "leaf_map_sha256": "3b4b253683c6911744959a3870a92509b1faa1ee34e9f8585e21d0fe6337a25b",
+  "models": [
+    "resnet18",
+    "resnet50",
+    "mobilenetv3_large_100",
+    "efficientnet_b0",
+    "convnext_tiny",
+    "vit_small_patch16_224"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "epochs_max": 20,
+  "early_stopping_patience": 6,
+  "external_primary_protocol": "unrestricted 38-way PlantVillage classifier",
+  "external_secondary_protocol": "known-label-space/oracle-restricted",
+  "external_sizes": {
+    "PlantDoc": 2922,
+    "PlantPath2020": 1730
+  },
+  "segmented_ablation_available": true
+}

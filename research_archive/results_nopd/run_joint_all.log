@@ -1,0 +1,101 @@
+[12:07:49] joint model for all three datasets | convnext_small.in12k_ft_in1k | 288 px | batch 16 | 25 epochs
+    skipped 1 unreadable image(s)
+[12:07:53] label space: 43 classes (38 PlantVillage + 5 coffee)
+[12:07:53] training images: PV 9229 | PP2020 1177 | BRACOL 913
+[12:07:53] test images:     PV 10858 | PP2020 345 | BRACOL 268
+[12:07:53] caching images ...
+[12:07:55]   PV train: 2000/9229
+[12:07:57]   PV train: 4000/9229
+[12:07:59]   PV train: 6000/9229
+[12:08:02]   PV train: 8000/9229
+[12:08:03]   PV train: 9229 images in 10s
+[12:08:05]   PV val: 1629 images in 2s
+[12:08:07]   PV test: 2000/10858
+[12:08:09]   PV test: 4000/10858
+[12:08:11]   PV test: 6000/10858
+[12:08:13]   PV test: 8000/10858
+[12:08:15]   PV test: 10000/10858
+[12:08:16]   PV test: 10858 images in 11s
+[12:08:25]   Plant Pathology 2020: 1730 images in 9s
+[12:08:45]   BRACOL: 1342 images in 20s
+[12:09:40]   seed 0 epoch  1: loss 1.252 val-F1 87.26 (0.9 min)
+[12:10:32]   seed 0 epoch  2: loss 0.845 val-F1 92.50 (1.8 min)
+[12:11:23]   seed 0 epoch  3: loss 0.806 val-F1 94.58 (2.6 min)
+[12:12:15]   seed 0 epoch  4: loss 0.797 val-F1 90.39 (3.5 min)
+[12:13:07]   seed 0 epoch  5: loss 0.783 val-F1 92.39 (4.3 min)
+[12:13:58]   seed 0 epoch  6: loss 0.779 val-F1 95.70 (5.2 min)
+[12:14:50]   seed 0 epoch  7: loss 0.753 val-F1 94.90 (6.1 min)
+[12:15:41]   seed 0 epoch  8: loss 0.754 val-F1 94.86 (6.9 min)
+[12:16:33]   seed 0 epoch  9: loss 0.748 val-F1 97.07 (7.8 min)
+[12:17:24]   seed 0 epoch 10: loss 0.737 val-F1 96.75 (8.6 min)
+[12:18:16]   seed 0 epoch 11: loss 0.739 val-F1 97.29 (9.5 min)
+[12:19:07]   seed 0 epoch 12: loss 0.710 val-F1 96.15 (10.3 min)
+[12:19:59]   seed 0 epoch 13: loss 0.714 val-F1 96.44 (11.2 min)
+[12:20:51]   seed 0 epoch 14: loss 0.709 val-F1 97.39 (12.1 min)
+[12:21:42]   seed 0 epoch 15: loss 0.699 val-F1 98.24 (12.9 min)
+[12:22:34]   seed 0 epoch 16: loss 0.701 val-F1 98.16 (13.8 min)
+[12:23:26]   seed 0 epoch 17: loss 0.691 val-F1 98.75 (14.7 min)
+[12:24:18]   seed 0 epoch 18: loss 0.693 val-F1 98.43 (15.5 min)
+[12:25:09]   seed 0 epoch 19: loss 0.689 val-F1 98.58 (16.4 min)
+[12:26:01]   seed 0 epoch 20: loss 0.688 val-F1 98.74 (17.2 min)
+[12:26:53]   seed 0 epoch 21: loss 0.687 val-F1 98.67 (18.1 min)
+[12:27:44]   seed 0 epoch 22: loss 0.686 val-F1 98.44 (19.0 min)
+[12:28:36]   seed 0 epoch 23: loss 0.686 val-F1 98.29 (19.8 min)
+[12:29:28]   seed 0 epoch 24: loss 0.686 val-F1 98.50 (20.7 min)
+[12:30:19]   seed 0 epoch 25: loss 0.686 val-F1 98.50 (21.5 min)
+[12:30:52]   seed 0: PV 99.24 | PP2020 98.22 | BRACOL 93.07
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[12:31:44]   seed 1 epoch  1: loss 1.266 val-F1 85.77 (0.9 min)
+[12:32:35]   seed 1 epoch  2: loss 0.855 val-F1 95.22 (1.7 min)
+[12:33:27]   seed 1 epoch  3: loss 0.799 val-F1 92.51 (2.6 min)
+[12:34:19]   seed 1 epoch  4: loss 0.803 val-F1 94.71 (3.4 min)
+[12:35:10]   seed 1 epoch  5: loss 0.790 val-F1 95.28 (4.3 min)
+[12:36:02]   seed 1 epoch  6: loss 0.781 val-F1 95.92 (5.2 min)
+[12:36:54]   seed 1 epoch  7: loss 0.757 val-F1 96.05 (6.0 min)
+[12:37:46]   seed 1 epoch  8: loss 0.761 val-F1 95.60 (6.9 min)
+[12:38:38]   seed 1 epoch  9: loss 0.744 val-F1 96.50 (7.8 min)
+[12:39:29]   seed 1 epoch 10: loss 0.732 val-F1 96.45 (8.6 min)
+[12:40:21]   seed 1 epoch 11: loss 0.743 val-F1 96.61 (9.5 min)
+[12:41:13]   seed 1 epoch 12: loss 0.722 val-F1 98.07 (10.3 min)
+[12:42:04]   seed 1 epoch 13: loss 0.721 val-F1 96.53 (11.2 min)
+[12:42:56]   seed 1 epoch 14: loss 0.710 val-F1 98.28 (12.1 min)
+[12:43:48]   seed 1 epoch 15: loss 0.698 val-F1 98.04 (12.9 min)
+[12:44:39]   seed 1 epoch 16: loss 0.696 val-F1 98.14 (13.8 min)
+[12:45:31]   seed 1 epoch 17: loss 0.692 val-F1 98.34 (14.6 min)
+[12:46:23]   seed 1 epoch 18: loss 0.694 val-F1 98.10 (15.5 min)
+[12:47:14]   seed 1 epoch 19: loss 0.689 val-F1 98.47 (16.4 min)
+[12:48:06]   seed 1 epoch 20: loss 0.687 val-F1 98.57 (17.2 min)
+[12:48:58]   seed 1 epoch 21: loss 0.688 val-F1 98.77 (18.1 min)
+[12:49:49]   seed 1 epoch 22: loss 0.686 val-F1 98.86 (18.9 min)
+[12:50:41]   seed 1 epoch 23: loss 0.686 val-F1 98.91 (19.8 min)
+[12:51:33]   seed 1 epoch 24: loss 0.686 val-F1 98.95 (20.7 min)
+[12:52:24]   seed 1 epoch 25: loss 0.686 val-F1 98.95 (21.5 min)
+[12:52:55]   seed 1: PV 99.17 | PP2020 99.09 | BRACOL 91.73
+[12:53:48]   seed 2 epoch  1: loss 1.239 val-F1 94.86 (0.9 min)
+[12:54:39]   seed 2 epoch  2: loss 0.847 val-F1 95.46 (1.7 min)
+[12:55:31]   seed 2 epoch  3: loss 0.810 val-F1 93.90 (2.6 min)
+[12:56:22]   seed 2 epoch  4: loss 0.785 val-F1 96.55 (3.4 min)
+[12:57:14]   seed 2 epoch  5: loss 0.778 val-F1 94.82 (4.3 min)
+[12:58:06]   seed 2 epoch  6: loss 0.785 val-F1 94.88 (5.2 min)
+[12:58:57]   seed 2 epoch  7: loss 0.756 val-F1 94.41 (6.0 min)
+[12:59:49]   seed 2 epoch  8: loss 0.753 val-F1 90.71 (6.9 min)
+[13:00:41]   seed 2 epoch  9: loss 0.749 val-F1 96.54 (7.7 min)
+[13:01:32]   seed 2 epoch 10: loss 0.741 val-F1 96.36 (8.6 min)
+[13:02:24]   seed 2 epoch 11: loss 0.721 val-F1 97.59 (9.5 min)
+[13:03:15]   seed 2 epoch 12: loss 0.725 val-F1 97.67 (10.3 min)
+[13:04:07]   seed 2 epoch 13: loss 0.714 val-F1 98.22 (11.2 min)
+[13:04:58]   seed 2 epoch 14: loss 0.709 val-F1 98.02 (12.0 min)
+[13:05:50]   seed 2 epoch 15: loss 0.699 val-F1 93.53 (12.9 min)
+[13:06:42]   seed 2 epoch 16: loss 0.704 val-F1 98.28 (13.8 min)
+[13:07:33]   seed 2 epoch 17: loss 0.693 val-F1 98.28 (14.6 min)
+[13:08:25]   seed 2 epoch 18: loss 0.688 val-F1 98.52 (15.5 min)
+[13:09:11]   seed 2 epoch 19: loss 0.689 val-F1 97.62 (16.2 min)
+[13:09:56]   seed 2 epoch 20: loss 0.688 val-F1 98.13 (17.0 min)
+[13:10:41]   seed 2 epoch 21: loss 0.687 val-F1 98.29 (17.7 min)
+[13:11:25]   seed 2 epoch 22: loss 0.686 val-F1 98.47 (18.5 min)
+[13:12:10]   seed 2 epoch 23: loss 0.686 val-F1 98.60 (19.2 min)
+[13:12:55]   seed 2 epoch 24: loss 0.686 val-F1 98.62 (20.0 min)
+[13:13:40]   seed 2 epoch 25: loss 0.686 val-F1 98.62 (20.7 min)
+[13:14:07]   seed 2: PV 99.25 | PP2020 98.50 | BRACOL 91.51
+[13:14:07] ENSEMBLE: PV F1 99.33 acc 99.57 | PP2020 F1 98.80 acc 98.84 | BRACOL F1 91.55 acc 93.66
+[13:14:07] done -> /Research/Plant/results_nopd/runs_joint_all.jsonl

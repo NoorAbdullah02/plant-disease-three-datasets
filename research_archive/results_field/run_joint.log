@@ -1,0 +1,195 @@
+[12:41:46] joint best-effort run | model convnext_small.in12k_ft_in1k | 288 px | batch 64 | 25 epochs
+[12:41:47] caching images ...
+[12:41:48]   PV train: 2000/9229
+[12:41:50]   PV train: 4000/9229
+[12:41:51]   PV train: 6000/9229
+[12:41:53]   PV train: 8000/9229
+[12:41:54]   PV train: 9229 images in 7s
+[12:41:55]   PV val: 1629 images in 1s
+[12:41:56]   PV test: 2000/10858
+[12:41:58]   PV test: 4000/10858
+[12:41:59]   PV test: 6000/10858
+[12:42:01]   PV test: 8000/10858
+[12:42:03]   PV test: 10000/10858
+[12:42:04]   PV test: 10858 images in 9s
+[12:42:17]   PlantDoc train pool: 2000/2670
+[12:42:21]   PlantDoc train pool: 2670 images in 16s
+[12:42:22]   PlantDoc test: 252 images in 2s
+[12:42:31]   Plant Pathology 2020: 1730 images in 8s
+[12:42:32] joint training set: 12675 images (PV 9229, PlantDoc 2269, PP2020 1177) | val 2238
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[W1001 12:42:33.563369291 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 16777216 bytes (free: 47120384, total: 12343050240).
+[W1001 12:42:33.563442221 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 16777216 bytes (free: 47120384, total: 12343050240).
+Traceback (most recent call last):
+  File "/Research/Plant/experiment_joint_best.py", line 227, in <module>
+    main()
+  File "/Research/Plant/experiment_joint_best.py", line 188, in main
+    loss = crit(net(xb), yb)
+                ^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/timm/models/convnext.py", line 629, in forward
+    x = self.forward_features(x)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/timm/models/convnext.py", line 611, in forward_features
+    x = self.stages(x)
+        ^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/container.py", line 253, in forward
+    input = module(input)
+            ^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/timm/models/convnext.py", line 307, in forward
+    x = self.blocks(x)
+        ^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/container.py", line 253, in forward
+    input = module(input)
+            ^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/timm/models/convnext.py", line 208, in forward
+    x = self.mlp(x)
+        ^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/timm/layers/mlp.py", line 52, in forward
+    x = self.fc2(x)
+        ^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/linear.py", line 134, in forward
+    return F.linear(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 16.00 MiB. GPU 0 has a total capacity of 11.50 GiB of which 44.94 MiB is free. Process 13747 has 24.09 MiB memory in use. Process 211326 has 23.59 MiB memory in use. Process 335989 has 94.34 MiB memory in use. Process 336051 has 17.47 MiB memory in use. Process 599897 has 814.00 MiB memory in use. Including non-PyTorch memory, this process has 10.03 GiB memory in use. Of the allocated memory 9.66 GiB is allocated by PyTorch, and 108.22 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+[12:45:52] joint best-effort run | model convnext_small.in12k_ft_in1k | 288 px | batch 24 | 25 epochs
+[12:45:52] caching images ...
+[12:45:54]   PV train: 2000/9229
+[12:45:56]   PV train: 4000/9229
+[12:45:58]   PV train: 6000/9229
+[12:45:59]   PV train: 8000/9229
+[12:46:00]   PV train: 9229 images in 8s
+[12:46:02]   PV val: 1629 images in 1s
+[12:46:04]   PV test: 2000/10858
+[12:46:05]   PV test: 4000/10858
+[12:46:07]   PV test: 6000/10858
+[12:46:09]   PV test: 8000/10858
+[12:46:10]   PV test: 10000/10858
+[12:46:11]   PV test: 10858 images in 9s
+[12:46:24]   PlantDoc train pool: 2000/2670
+[12:46:28]   PlantDoc train pool: 2670 images in 17s
+[12:46:30]   PlantDoc test: 252 images in 2s
+[12:46:39]   Plant Pathology 2020: 1730 images in 9s
+[12:46:39] joint training set: 12675 images (PV 9229, PlantDoc 2269, PP2020 1177) | val 2238
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[12:47:32]   seed 0 epoch  1: loss 1.358 val-F1 88.25 (0.9 min)
+[12:48:21]   seed 0 epoch  2: loss 0.912 val-F1 90.24 (1.7 min)
+[12:49:11]   seed 0 epoch  3: loss 0.840 val-F1 89.79 (2.5 min)
+[12:50:00]   seed 0 epoch  4: loss 0.830 val-F1 90.99 (3.3 min)
+[12:50:49]   seed 0 epoch  5: loss 0.794 val-F1 93.55 (4.1 min)
+[12:51:38]   seed 0 epoch  6: loss 0.768 val-F1 92.57 (5.0 min)
+[12:52:28]   seed 0 epoch  7: loss 0.780 val-F1 92.62 (5.8 min)
+[12:53:17]   seed 0 epoch  8: loss 0.750 val-F1 91.98 (6.6 min)
+[12:54:06]   seed 0 epoch  9: loss 0.740 val-F1 92.89 (7.4 min)
+[12:54:55]   seed 0 epoch 10: loss 0.730 val-F1 93.73 (8.2 min)
+[12:55:44]   seed 0 epoch 11: loss 0.709 val-F1 94.19 (9.1 min)
+[12:56:33]   seed 0 epoch 12: loss 0.713 val-F1 93.61 (9.9 min)
+[12:57:23]   seed 0 epoch 13: loss 0.704 val-F1 93.90 (10.7 min)
+[12:58:12]   seed 0 epoch 14: loss 0.694 val-F1 94.90 (11.5 min)
+[12:59:02]   seed 0 epoch 15: loss 0.686 val-F1 94.18 (12.4 min)
+[12:59:52]   seed 0 epoch 16: loss 0.684 val-F1 94.57 (13.2 min)
+[13:00:41]   seed 0 epoch 17: loss 0.680 val-F1 94.23 (14.0 min)
+[13:01:30]   seed 0 epoch 18: loss 0.682 val-F1 94.22 (14.8 min)
+[13:02:19]   seed 0 epoch 19: loss 0.676 val-F1 94.80 (15.7 min)
+[13:03:08]   seed 0 epoch 20: loss 0.674 val-F1 95.38 (16.5 min)
+[13:03:58]   seed 0 epoch 21: loss 0.674 val-F1 95.45 (17.3 min)
+[13:04:47]   seed 0 epoch 22: loss 0.674 val-F1 95.52 (18.1 min)
+[13:05:36]   seed 0 epoch 23: loss 0.673 val-F1 95.46 (18.9 min)
+[13:06:25]   seed 0 epoch 24: loss 0.673 val-F1 95.61 (19.7 min)
+[13:07:14]   seed 0 epoch 25: loss 0.673 val-F1 95.56 (20.6 min)
+[13:07:42]   seed 0: PV F1 99.09 | PlantDoc F1 67.42 acc 67.86 | PP2020 F1 97.90 acc 97.97
+[13:08:31]   seed 1 epoch  1: loss 1.346 val-F1 88.97 (0.8 min)
+[13:09:21]   seed 1 epoch  2: loss 0.899 val-F1 91.60 (1.6 min)
+[13:10:10]   seed 1 epoch  3: loss 0.831 val-F1 91.77 (2.5 min)
+[13:11:00]   seed 1 epoch  4: loss 0.816 val-F1 92.44 (3.3 min)
+[13:11:50]   seed 1 epoch  5: loss 0.802 val-F1 92.83 (4.1 min)
+[13:12:39]   seed 1 epoch  6: loss 0.787 val-F1 92.94 (4.9 min)
+[13:13:28]   seed 1 epoch  7: loss 0.764 val-F1 92.89 (5.8 min)
+[13:14:17]   seed 1 epoch  8: loss 0.751 val-F1 91.71 (6.6 min)
+[13:15:07]   seed 1 epoch  9: loss 0.746 val-F1 94.46 (7.4 min)
+[13:15:56]   seed 1 epoch 10: loss 0.723 val-F1 93.10 (8.2 min)
+[13:16:45]   seed 1 epoch 11: loss 0.723 val-F1 93.83 (9.0 min)
+[13:17:34]   seed 1 epoch 12: loss 0.712 val-F1 94.95 (9.9 min)
+[13:18:23]   seed 1 epoch 13: loss 0.697 val-F1 93.10 (10.7 min)
+[13:19:12]   seed 1 epoch 14: loss 0.694 val-F1 92.68 (11.5 min)
+[13:20:01]   seed 1 epoch 15: loss 0.688 val-F1 94.83 (12.3 min)
+[13:20:51]   seed 1 epoch 16: loss 0.686 val-F1 94.16 (13.1 min)
+[13:21:40]   seed 1 epoch 17: loss 0.681 val-F1 94.92 (14.0 min)
+[13:22:29]   seed 1 epoch 18: loss 0.677 val-F1 95.21 (14.8 min)
+[13:23:18]   seed 1 epoch 19: loss 0.676 val-F1 95.25 (15.6 min)
+[13:24:08]   seed 1 epoch 20: loss 0.675 val-F1 95.52 (16.4 min)
+[13:24:57]   seed 1 epoch 21: loss 0.673 val-F1 95.42 (17.2 min)
+[13:25:47]   seed 1 epoch 22: loss 0.675 val-F1 94.78 (18.1 min)
+[13:26:36]   seed 1 epoch 23: loss 0.673 val-F1 94.79 (18.9 min)
+[13:27:26]   seed 1 epoch 24: loss 0.673 val-F1 95.01 (19.7 min)
+[13:28:16]   seed 1 epoch 25: loss 0.673 val-F1 94.91 (20.6 min)
+[13:28:43]   seed 1: PV F1 99.18 | PlantDoc F1 70.96 acc 71.83 | PP2020 F1 98.49 acc 98.55
+[13:29:33]   seed 2 epoch  1: loss 1.350 val-F1 84.17 (0.8 min)
+[13:30:23]   seed 2 epoch  2: loss 0.909 val-F1 92.85 (1.6 min)
+[13:31:12]   seed 2 epoch  3: loss 0.842 val-F1 88.77 (2.5 min)
+[13:32:01]   seed 2 epoch  4: loss 0.811 val-F1 91.79 (3.3 min)
+[13:32:50]   seed 2 epoch  5: loss 0.809 val-F1 92.74 (4.1 min)
+[13:33:40]   seed 2 epoch  6: loss 0.773 val-F1 91.44 (4.9 min)
+[13:34:29]   seed 2 epoch  7: loss 0.766 val-F1 92.69 (5.8 min)
+[13:35:18]   seed 2 epoch  8: loss 0.748 val-F1 94.05 (6.6 min)
+[13:36:07]   seed 2 epoch  9: loss 0.748 val-F1 93.09 (7.4 min)
+[13:36:56]   seed 2 epoch 10: loss 0.730 val-F1 94.12 (8.2 min)
+[13:37:45]   seed 2 epoch 11: loss 0.721 val-F1 93.21 (9.0 min)
+[13:38:34]   seed 2 epoch 12: loss 0.707 val-F1 93.25 (9.8 min)
+[13:39:23]   seed 2 epoch 13: loss 0.705 val-F1 92.83 (10.7 min)
+[13:40:12]   seed 2 epoch 14: loss 0.696 val-F1 93.57 (11.5 min)
+[13:41:01]   seed 2 epoch 15: loss 0.687 val-F1 94.65 (12.3 min)
+[13:41:51]   seed 2 epoch 16: loss 0.682 val-F1 94.28 (13.1 min)
+[13:42:40]   seed 2 epoch 17: loss 0.684 val-F1 94.53 (13.9 min)
+[13:43:29]   seed 2 epoch 18: loss 0.678 val-F1 94.91 (14.7 min)
+[13:44:18]   seed 2 epoch 19: loss 0.676 val-F1 94.75 (15.6 min)
+[13:45:07]   seed 2 epoch 20: loss 0.675 val-F1 94.52 (16.4 min)
+[13:45:56]   seed 2 epoch 21: loss 0.674 val-F1 94.87 (17.2 min)
+[13:46:45]   seed 2 epoch 22: loss 0.673 val-F1 94.87 (18.0 min)
+[13:47:34]   seed 2 epoch 23: loss 0.673 val-F1 94.84 (18.8 min)
+[13:48:23]   seed 2 epoch 24: loss 0.673 val-F1 94.89 (19.6 min)
+[13:49:12]   seed 2 epoch 25: loss 0.673 val-F1 94.95 (20.5 min)
+[13:49:39]   seed 2: PV F1 99.13 | PlantDoc F1 69.35 acc 70.24 | PP2020 F1 99.10 acc 99.13
+[13:49:39] ENSEMBLE: PV F1 99.28 | PlantDoc F1 70.77 acc 71.43 | PP2020 F1 99.10 acc 99.13
+[13:49:39] done -> /Research/Plant/results_field/runs_joint.jsonl

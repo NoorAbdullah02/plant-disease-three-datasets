@@ -1,0 +1,19 @@
+2026-09-29 15:09:13 supervisor started (pid 408923)
+2026-09-29 20:16:06 supervisor started (pid 435506)
+2026-09-29 20:25:06 GPU partly free (3610 MiB) -> shared mode, batch 16, memory cap 0.197
+2026-09-29 20:25:06 attempt 1 with batch 16 (mem cap 0.197)
+2026-09-29 20:26:38 attempt 1 failed (exit 143)
+2026-09-29 20:26:38 non-OOM failure, retrying in 2 min
+2026-09-29 20:37:38 GPU partly free (3610 MiB) -> shared mode, batch 16, memory cap 0.197
+2026-09-29 20:37:38 attempt 2 with batch 16 (mem cap 0.197)
+2026-09-29 20:48:13 attempt 2 failed (exit 1)
+2026-09-29 20:48:13 OOM -> retrying with batch 8
+2026-09-29 20:49:39 supervisor started (pid 437781)
+2026-09-29 20:53:39 GPU partly free (3609 MiB) -> shared mode, ResNet-18 only, batch 16, cap 0.213
+2026-09-29 20:53:39 attempt 1: mode=shared models=resnet18 batch=16 cap=0.213 (runs so far: 3)
+2026-09-29 21:03:34 attempt 1 exit=0, runs now 27 (+24)
+2026-09-29 21:03:34 partial pass finished (ResNet-18 done?); waiting for a free GPU for ConvNeXt-T
+2026-09-30 02:43:45 GPU free (10770 MiB) -> full mode, both models, batch 64
+2026-09-30 02:43:45 attempt 2: mode=full models=resnet18,convnext_tiny batch=64 cap=0 (runs so far: 27)
+2026-09-30 03:06:44 attempt 2 exit=0, runs now 54 (+27)
+2026-09-30 03:06:44 all runs complete

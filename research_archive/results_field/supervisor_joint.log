@@ -1,0 +1,10 @@
+2026-10-01 12:39:44 supervisor started (pid 608733)
+2026-10-01 12:41:44 GPU free (10321 MiB) -> full mode, both models, batch 64
+2026-10-01 12:41:44 attempt 1: mode=full models=resnet18,convnext_tiny batch=64 cap=0 (runs so far: 0)
+2026-10-01 12:42:34 attempt 1 exit=1, runs now 0 (+0)
+2026-10-01 12:42:34 OOM -> waiting for more GPU memory
+2026-10-01 12:44:50 supervisor started (pid 609081), batch 24
+2026-10-01 12:45:50 GPU free (11205 MiB)
+2026-10-01 12:45:50 attempt 1 with batch 24 (runs so far: 0)
+2026-10-01 13:49:40 attempt 1 exit=0, runs now 4
+2026-10-01 13:49:40 finished

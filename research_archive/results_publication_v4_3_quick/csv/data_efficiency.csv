@@ -1,0 +1,4 @@
+,,test_acc,test_acc,test_f1,test_f1,PlantDoc_f1_all38,PlantDoc_f1_all38,PlantPath2020_f1_all38,PlantPath2020_f1_all38,train_fraction_full,train_fraction_full
+,,mean,std,mean,std,mean,std,mean,std,mean,std
+model,frac,,,,,,,,,,
+resnet18,0.2,0.045662100456621,,0.028986941036802532,,0.011318047032332747,,0.044444444444444446,,0.007273731700580057,

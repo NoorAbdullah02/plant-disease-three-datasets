@@ -1,0 +1,9 @@
+dataset,index,key,label
+PlantVillage,34151,squash___powdery_mildew/c8ddc62b-0dbc-4012-b762-1dda0aa04693___umd_powd.m 0008.jpg,Squash___Powdery_mildew
+PlantVillage,18262,orange___haunglongbing_(citrus_greening)/ac23c8e7-5320-4440-acef-04f67d53a8b3___crec_hlb 7611.jpg,Orange___Haunglongbing_(Citrus_greening)
+PlantVillage,20924,peach___bacterial_spot/69a3388d-6f13-4a46-8a09-5afc83df9675___rut._bact.s 1199.jpg,Peach___Bacterial_spot
+PlantVillage,44935,tomato___spider_mites two-spotted_spider_mite/a0229f31-ff4c-43fb-92f0-932716d1756b___com.g_spm_fl 9599.jpg,Tomato___Spider_mites Two-spotted_spider_mite
+Cropped-PlantDoc,2714,/Research/Plant/archive/test/Bell_pepper_leaf_spot/test_Bell_pepper leaf spot_8.jpg,"Pepper,_bell___Bacterial_spot"
+Cropped-PlantDoc,1306,/Research/Plant/archive/train/Potato_leaf_late_blight/train_Potato leaf late blight_87.jpg,Potato___Late_blight
+Cropped-PlantDoc,2865,/Research/Plant/archive/test/Tomato_leaf_late_blight/test_Tomato leaf late blight_4.jpg,Tomato___Late_blight
+Cropped-PlantDoc,2805,/Research/Plant/archive/test/Soyabean_leaf/test_Soyabean leaf_5.jpg,Soybean___healthy

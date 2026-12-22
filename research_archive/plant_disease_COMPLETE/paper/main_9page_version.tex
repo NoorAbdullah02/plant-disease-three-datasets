@@ -1,0 +1,453 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+% The preceding line is only needed to identify funding in the first footnote. If that is unneeded, please comment it out.
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{url}
+\usepackage{iftex}
+\ifXeTeX % only for XeLaTeX builds; pdfLaTeX (IEEE/Overleaf default) already uses Times via IEEEtran
+  \usepackage{fontspec}\setmainfont{texgyretermes}[Extension=.otf, UprightFont=*-regular, BoldFont=*-bold, ItalicFont=*-italic, BoldItalicFont=*-bolditalic]
+\fi
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit,backgrounds,calc}
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+\newcommand{\pmv}[2]{#1{\scriptsize$\pm$#2}}
+\begin{document}
+
+\title{Near-Perfect in the Lab, Unreliable in the Field: A Controlled Study of Lab-to-Field Generalization in Plant Disease Classification}
+
+% ---- Replace the red placeholders with your own details before submission ----
+\author{\IEEEauthorblockN{\textcolor{red}{First Author}}
+\IEEEauthorblockA{\textcolor{red}{Department, University}\\
+\textcolor{red}{City, Country}\\
+\textcolor{red}{email address}}
+\and
+\IEEEauthorblockN{\textcolor{red}{Second Author}}
+\IEEEauthorblockA{\textcolor{red}{Department, University}\\
+\textcolor{red}{City, Country}\\
+\textcolor{red}{email address}}
+}
+
+\maketitle
+
+\begin{abstract}
+Deep networks routinely exceed 99 percent accuracy on the PlantVillage leaf disease benchmark, yet such numbers say little about how the same models behave on photographs taken outside the laboratory. We present a controlled study that separates these two questions. Six ImageNet-pretrained architectures, ranging from MobileNetV3 to ConvNeXt and a Vision Transformer, are fine-tuned on only 20 percent of PlantVillage under an identical protocol and evaluated both on a held-out PlantVillage test set and, without any fine-tuning, on two field datasets, PlantDoc and Plant Pathology 2020. All models reach between 97.9 and 99.0 percent macro-F1 on PlantVillage, but macro-F1 falls to between 17 and 30 percent on PlantDoc and between 52 and 67 percent on Plant Pathology 2020, and the in-domain ranking of the models does not predict their ranking on field images. An ablation study with ten settings shows that ImageNet pre-training and full fine-tuning matter most, while augmentation choices change in-domain scores by less than one point. A model trained on background-removed images loses more than 18 points on the original images, which points to a strong dependence on acquisition conditions. Increasing the PlantVillage training data from 5 to 80 percent raises in-domain macro-F1 from about 90 to 99.5 percent but leaves PlantDoc performance essentially unchanged. We conclude that more lab data cannot replace field data and that PlantVillage accuracy should not be reported as evidence of field readiness.
+\end{abstract}
+
+\begin{IEEEkeywords}
+plant disease classification, transfer learning, domain shift, cross-dataset generalization, vision transformer, ablation study
+\end{IEEEkeywords}
+
+% =====================================================================
+\section{Introduction}
+Plant pathogens and pests cause substantial losses in the world's major food crops \cite{savary2019global}, and much of the damage could be limited if diseases were identified early. Diagnosis still depends largely on visual inspection by trained experts, who are scarce in many farming regions. Image-based recognition on mobile phones is therefore an attractive complement, and deep learning has made it technically feasible \cite{kamilaris2018deep}.
+
+Most of this progress has been measured on PlantVillage \cite{hughes2015open}, a public collection of more than 54{,}000 images of individual leaves from 14 crops. Since the early work of Mohanty \textit{et al.} \cite{mohanty2016using}, convolutional networks have reached accuracies above 99\% on this dataset \cite{ferentinos2018deep,too2019comparative}, and the benchmark is now close to saturated. The difficulty is that PlantVillage images were taken in controlled conditions: one detached leaf, a plain background, and consistent lighting. Photographs taken in a field contain several leaves, soil, shadows, hands, and variable focus. Several authors have warned that models trained under lab conditions degrade sharply on such images \cite{mohanty2016using,barbedo2018factors,singh2020plantdoc}, and it has been shown that PlantVillage contains background cues correlated with the labels \cite{noyan2022uncovering}.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/fig1_lab_vs_field.pdf}
+  \caption{Top: the same disease (apple scab) as it appears in PlantVillage, PlantDoc and Plant Pathology 2020. Bottom: macro-F1 of the six architectures studied here, all trained only on PlantVillage. Every model is close to perfect on the lab test set but loses 32--81 points on field images.}
+  \label{fig:teaser}
+\end{figure}
+
+Despite these warnings, new architectures are still compared mainly on PlantVillage, often with different splits, training budgets and pre-training sources, so it is hard to know whether a better score reflects a better model or a different setup. It also remains unclear which design choices matter once a strong pretrained backbone is used, and whether collecting more lab images would help with field images. Fig.~\ref{fig:teaser} summarizes the gap that motivates this work.
+
+We address these questions with a single, controlled protocol. Our contributions are:
+\begin{itemize}
+  \item A comparison of six ImageNet-pretrained architectures (ResNet-18/50, MobileNetV3-L, EfficientNet-B0, ConvNeXt-T and ViT-S/16) trained on 20\% of PlantVillage with identical data, schedule and seeds, reported together with model size, latency and throughput, and backed by paired significance tests.
+  \item A cross-dataset evaluation on two field datasets, PlantDoc \cite{singh2020plantdoc} and Plant Pathology 2020 \cite{thapa2020plant}, without any fine-tuning, which shows a drop of 32 to 81 macro-F1 points and a model ranking that differs from the in-domain one.
+  \item A ten-setting ablation study covering pre-training, fine-tuning strategy, augmentation, background removal, input resolution and label smoothing, evaluated on lab and field data.
+  \item A training-set size study (5--80\% of PlantVillage) showing that more lab data improves lab accuracy but not field accuracy.
+\end{itemize}
+
+% =====================================================================
+\section{Related Work}
+\textbf{Deep learning on PlantVillage.} Mohanty \textit{et al.} \cite{mohanty2016using} trained AlexNet and GoogLeNet on PlantVillage and reported 99.35\% accuracy, while noting a large drop on images from other sources. Later studies compared deeper networks and fine-tuning strategies and reported similar or higher accuracies \cite{sladojevic2016deep,ferentinos2018deep,too2019comparative,brahimi2017deep}. More recently, Vision Transformers and hybrid CNN--transformer models have also been applied to the task \cite{borhani2022deep}. Because these studies use different splits and training budgets, their numbers are difficult to compare directly. Our study keeps the protocol fixed and changes one factor at a time.
+
+\textbf{Field images and dataset bias.} PlantDoc \cite{singh2020plantdoc} was collected from the web to provide leaves in realistic settings, and its authors showed that models trained on PlantVillage perform poorly on it. Plant Pathology 2020 \cite{thapa2020plant} contains apple leaves photographed in orchards. Picon \textit{et al.} \cite{picon2019deep} and Arsenovic \textit{et al.} \cite{arsenovic2019solving} trained models directly on images taken under real conditions and stressed the need for such data. Barbedo \cite{barbedo2018factors} discussed how capture conditions, background and symptom variability limit generalization. Noyan \cite{noyan2022uncovering} showed that a classifier using only eight background pixels of PlantVillage images reaches 49\% accuracy, far above chance, which is a clear example of shortcut learning \cite{geirhos2020shortcut}.
+
+\textbf{Transfer learning and data size.} ImageNet pre-training \cite{deng2009imagenet} is the standard starting point for plant disease models, and better ImageNet models tend to transfer better \cite{kornblith2019better}. Barbedo \cite{barbedo2018impact} studied the effect of dataset size and variety on transfer learning for plant diseases and found that variety matters as much as size. We extend this line of work by measuring the effect of training-set size on both lab and field test sets for modern architectures.
+
+% =====================================================================
+\section{Datasets and Evaluation Protocol}
+
+\begin{table}[t]
+\caption{Datasets used in this study}
+\label{tab:datasets}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}llrrl@{}}
+\toprule
+Dataset & Conditions & Cl. & Images & Usage \\
+\midrule
+PlantVillage \cite{hughes2015open} & Lab, plain background & 38 & 54{,}305 & Train / val / test \\
+PlantDoc \cite{singh2020plantdoc} & Field and web & 28 & 2{,}922 & Test only \\
+Plant Path. 2020 \cite{thapa2020plant} & Apple orchard & 3 & 1{,}730 & Test only \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig_dataset_samples.pdf}
+  \caption{Example images. Top: PlantVillage (single detached leaf, plain background). Middle: PlantDoc images of the same six classes (web and field photographs). Bottom: Plant Pathology 2020 (apple leaves in an orchard). The shift in background, scale, number of leaves and lighting is the central challenge studied in this paper.}
+  \label{fig:samples}
+\end{figure*}
+
+\subsection{Datasets}
+Table~\ref{tab:datasets} lists the three datasets and Fig.~\ref{fig:samples} shows examples. \textbf{PlantVillage} \cite{hughes2015open} (color version) has 54{,}305 images in 38 classes of healthy and diseased leaves from 14 crops. A background-removed (segmented) version of the same images is also available, and we match every color image to its segmented counterpart by file name, which lets us evaluate the same leaves with and without background.
+
+\textbf{PlantDoc} \cite{singh2020plantdoc} contains leaf images collected from the web in uncontrolled settings. All 28 of its class folders (train and test splits combined, 2{,}922 images) correspond to one of the PlantVillage classes; we map them by name, for example \textit{Corn\_rust\_leaf} to \textit{Corn: Common rust}. \textbf{Plant Pathology 2020} \cite{thapa2020plant} contains apple leaves photographed in an orchard. We use the 1{,}730 labeled training images of the classes \textit{healthy} (516), \textit{rust} (622) and \textit{scab} (592), mapped to the corresponding PlantVillage apple classes, and exclude the 91 images with multiple diseases. Both external datasets are used only for testing.
+
+\subsection{Splits}
+For each PlantVillage class, 20\% of the images (10{,}858 in total) form a fixed test set (split seed 42) that is shared by all experiments. Training subsets are drawn from the remaining 80\% in a fixed per-class order, so every smaller subset is contained in every larger one. Within a subset, 15\% of the images per class are held out for validation and used only to select the best epoch. Unless stated otherwise, models use 20\% of the full dataset, i.e.\ 9{,}229 training and 1{,}629 validation images.
+
+\subsection{External evaluation}
+The models always have 38 outputs. On an external dataset, which covers only some of these classes, we take the arg-max over the classes present in that dataset (28 for PlantDoc, 3 for Plant Pathology 2020), so that a model is not penalized for predicting a class that cannot occur. Macro-F1 is averaged over the present classes. Chance level is about 3.6\% accuracy on PlantDoc and 33.3\% on Plant Pathology 2020. We also report the unrestricted 38-way results in Section~\ref{sec:cross}.
+
+% =====================================================================
+\section{Method}
+
+\begin{figure*}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+  node distance=3.5mm and 7mm,
+  every node/.style={font=\footnotesize},
+  box/.style={draw=black!55, rounded corners=2pt, fill=#1, align=center, inner sep=3.5pt, text width=3.75cm, minimum height=0.9cm},
+  box/.default=white,
+  lbl/.style={font=\footnotesize\bfseries, align=center, text width=4.2cm},
+  arr/.style={-{Stealth[length=2.2mm]}, thick, black!65},
+  exp/.style={draw=black!55, rounded corners=2pt, fill=#1, align=left, inner sep=3pt, text width=3.95cm, minimum height=1.05cm},
+]
+% --- column 1: data
+\node[box=blue!8, anchor=north] (pv) at (0,0) {\textbf{PlantVillage (color)}\\54{,}305 images, 38 classes};
+\node[box=blue!8, anchor=north] (split) at (0,-1.35) {Stratified split per class\\(fixed seed 42)};
+\node[box=blue!15, anchor=north, text width=1.7cm] (test) at (-1.03,-2.7) {\textbf{Test} 20\%\\10{,}858 img.\\(fixed)};
+\node[box=blue!15, anchor=north, text width=1.7cm] (pool) at (1.03,-2.7) {\textbf{Pool} 80\%\\subsets\\5--80\%};
+\node[box=blue!8, anchor=north] (tv) at (0,-4.35) {Each subset: 85\% train /\\15\% validation (per class)};
+% --- column 2: input pipeline
+\node[box=orange!10, anchor=north] (cache) at (4.75,0) {Resize to 224$\times$224\\uint8 image cache};
+\node[box=orange!10, anchor=north] (aug) at (4.75,-1.35) {GPU augmentation\\h-flip, rotation $\pm15^\circ$,\\color jitter $\pm20\%$};
+\node[box=orange!10, anchor=north] (norm) at (4.75,-2.95) {ImageNet normalization};
+\node[box=orange!4, draw=black!40, dashed, anchor=north] (opt) at (4.75,-4.2) {AdamW, batch 64, 15 epochs\\warm-up + cosine LR, BF16\\best epoch by val.\ macro-F1};
+% --- column 3: model
+\node[box=green!8, anchor=north, minimum height=3.3cm] (bb) at (9.5,0) {\textbf{ImageNet-pretrained backbone}\\[3pt]
+  ResNet-18 \;$\cdot$\; ResNet-50\\MobileNetV3-L\\EfficientNet-B0\\ConvNeXt-T \;$\cdot$\; ViT-S/16\\[3pt]
+  \textit{full fine-tuning}\\\textit{(ablations: frozen, scratch)}};
+\node[box=green!16, anchor=north] (head) at (9.5,-3.9) {Global pooling + linear\\classifier (38 classes)};
+% --- column 4: evaluation
+\node[box=red!7, anchor=north] (ind) at (14.25,0) {\textbf{In-domain test}\\PlantVillage test set\\accuracy, macro P / R / F1\\exact McNemar test};
+\node[box=red!7, anchor=north] (xd) at (14.25,-1.95) {\textbf{Cross-dataset}, no fine-tuning\\PlantDoc: 28 cl., 2{,}922 img.\\Plant Path.\ 2020: 3 cl., 1{,}730 img.\\arg-max over present classes};
+\node[box=red!7, anchor=north] (cam) at (14.25,-4.4) {\textbf{Grad-CAM} inspection\\color- vs.\ segmented-trained};
+% --- column titles
+\foreach \x/\t in {0/Data, 4.75/Input pipeline and training, 9.5/Model, 14.25/Evaluation}
+  \node[lbl, anchor=south] at (\x,0.12) {\t};
+% --- arrows
+\draw[arr] (pv) -- (split);
+\draw[arr] (split.south -| test.north) -- (test.north);
+\draw[arr] (split.south -| pool.north) -- (pool.north);
+\draw[arr] (pool.south) -- (pool.south |- tv.north);
+\draw[arr] (pool.east) -- (2.6,0 |- pool.east) |- (cache.west);
+\draw[arr] (cache) -- (aug);
+\draw[arr] (aug) -- (norm);
+\draw[arr] (norm.east) -- (7.35,0 |- norm.east) |- (bb.west);
+\draw[arr] (bb) -- (head);
+\draw[arr] (head.east) -- (12.1,0 |- head.east) |- (ind.west);
+\draw[arr] (12.1,0 |- head.east) |- (xd.west);
+\draw[arr] (12.1,0 |- head.east) |- (cam.west);
+% --- experiments strip
+\coordinate (ybot) at (0,-6.15);
+\node[exp=gray!8, anchor=north west] (ea) at (ybot -| pv.west) {\textbf{A. Architectures}\\6 models $\times$ 3 seeds, 20\% data\\+ size, latency, throughput};
+\node[exp=gray!8, right=3mm of ea] (eb) {\textbf{B. Ablation} (ResNet-18)\\10 settings $\times$ 3 seeds:\\pre-training, augmentation, \dots};
+\node[exp=gray!8, right=3mm of eb] (ec) {\textbf{C. Training-set size}\\5, 10, 20, 50, 80\% of the data\\2 models $\times$ 3 seeds};
+\node[exp=gray!8, right=3mm of ec] (ed) {\textbf{D. Cross-validation}\\stratified 5-fold on the\\20\% subset, 2 models};
+\begin{scope}[on background layer]
+  \node[draw=black!30, fill=gray!3, rounded corners=3pt, inner sep=4pt, fit=(ea)(ed)] (strip) {};
+\end{scope}
+\node[font=\footnotesize\itshape, anchor=south west] at ([yshift=0.5mm]strip.north west) {Experiments (88 training runs in total)};
+\end{tikzpicture}}
+\caption{Overview of the study. PlantVillage is split once into a fixed test set, used by all experiments, and a training pool from which nested training subsets are drawn. Each backbone is fine-tuned with the same pipeline and schedule. Trained models are evaluated on the PlantVillage test set and, without fine-tuning, on two field datasets. The bottom row lists the four groups of experiments.}
+\label{fig:overview}
+\end{figure*}
+
+Fig.~\ref{fig:overview} gives an overview of the pipeline and the experiments.
+
+\subsection{Models}
+We compare two residual networks, ResNet-18 and ResNet-50 \cite{he2016deep}; two mobile-oriented networks, MobileNetV3-Large \cite{howard2019searching} and EfficientNet-B0 \cite{tan2019efficientnet}; a modern convolutional network, ConvNeXt-Tiny \cite{liu2022convnet}; and a Vision Transformer, ViT-S/16 \cite{dosovitskiy2021image}. All weights come from the timm library \cite{wightman2019timm}. The ResNets use the improved ImageNet-1k recipe of \cite{wightman2021resnet}, and MobileNetV3-L and EfficientNet-B0 are also trained on ImageNet-1k only. The ConvNeXt-T and ViT-S weights, however, were first pretrained on larger corpora (ImageNet-12k, a subset of ImageNet-21k, and ImageNet-21k, respectively \cite{ridnik2021imagenet21k,steiner2022train}) and then fine-tuned on ImageNet-1k. We keep these widely used default weights but take the difference into account when interpreting the results. In every case the classifier is replaced by a 38-way linear layer and the whole network is fine-tuned.
+
+\begin{table}[t]
+\caption{Training configuration (identical for all runs unless changed by an ablation)}
+\label{tab:hparams}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Setting & Value \\
+\midrule
+Input size & $224\times224$ (bilinear resize, no crop) \\
+Augmentation & h-flip, rotation $\pm15^\circ$, color jitter $\pm20\%$ \\
+Optimizer & AdamW, weight decay 0.05 \\
+Learning rate & $3\times10^{-4}$ ($10^{-4}$ for ConvNeXt-T, ViT-S) \\
+Schedule & 1-epoch linear warm-up, cosine decay \\
+Epochs / batch size & 15 / 64 \\
+Precision & bfloat16 mixed precision \\
+Model selection & best validation macro-F1 \\
+Seeds & 0, 1, 2 (same data split) \\
+Hardware & 1$\times$ NVIDIA GeForce RTX 5070 (12 GB) \\
+Software & PyTorch 2.13, timm 1.0.29 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Training}
+Table~\ref{tab:hparams} summarizes the configuration. Images are resized to $224\times224$ pixels once and stored as an 8-bit cache. During training, augmentation runs on the GPU with independent parameters per image: random horizontal flip, rotation within $\pm15^\circ$, and brightness, contrast and saturation jitter of $\pm20\%$. We use AdamW \cite{loshchilov2019decoupled} with weight decay 0.05 and batch size 64. The learning rate is $3\times10^{-4}$, or $10^{-4}$ for ConvNeXt-T and ViT-S, with one epoch of linear warm-up followed by cosine decay \cite{loshchilov2017sgdr}, for 15 epochs. Training uses bfloat16 mixed precision \cite{micikevicius2018mixed} in PyTorch \cite{paszke2019pytorch} on a single NVIDIA GeForce RTX 5070 GPU (12 GB). The epoch with the highest validation macro-F1 is kept for testing. Every configuration is trained with three seeds (0, 1, 2) on the same data split, and we report mean $\pm$ standard deviation. One run takes between 1.0 and 3.5 minutes at the 20\% setting.
+
+\subsection{Evaluation and statistics}
+We report accuracy and macro-averaged precision, recall and F1. Macro-F1 is our main metric because the classes are imbalanced. To test whether the best model differs from another model on the same test images, we use the exact McNemar test \cite{mcnemar1947note}, which is recommended for comparing two classifiers on a single test set \cite{dietterich1998approximate}. We visualize the evidence used by the models with Grad-CAM \cite{selvaraju2017grad} on the last convolutional stage. Latency is measured at batch size 1 in FP32, and throughput at batch size 128 in BF16.
+
+\subsection{Experiments}
+The study consists of four groups of experiments (Fig.~\ref{fig:overview}, bottom). \textbf{A}: the six architectures, three seeds each, on 20\% of the data. \textbf{B}: ten ablation settings of ResNet-18, each changing one component of the baseline. \textbf{C}: ResNet-18 and EfficientNet-B0 trained on 5, 10, 20, 50 and 80\% of the data. \textbf{D}: stratified 5-fold cross-validation of the same two models on the 20\% subset. In total we trained 88 models.
+
+% =====================================================================
+\section{Results}
+
+\begin{table*}[t]
+\caption{Architecture comparison on the PlantVillage test set (10{,}858 images, 20\% of the data used for training) together with model complexity and speed. Mean $\pm$ std over three seeds; precision, recall and F1 are macro-averaged. Best value in bold.}
+\label{tab:main}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llccccrrrrr@{}}
+\toprule
+Model & Pre-training & Accuracy (\%) & Precision (\%) & Recall (\%) & Macro-F1 (\%) & Params (M) & GMACs & Latency (ms) & Throughput (img/s) & Train (min) \\
+\midrule
+ResNet-18 \cite{he2016deep} & IN-1k & \pmv{98.58}{0.05} & \pmv{98.21}{0.01} & \pmv{97.91}{0.08} & \pmv{98.03}{0.05} & 11.2 & 1.81 & \textbf{0.86} & 7{,}937 & 1.1 \\
+ResNet-50 \cite{he2016deep} & IN-1k & \pmv{98.87}{0.00} & \pmv{98.56}{0.02} & \pmv{98.30}{0.05} & \pmv{98.41}{0.04} & 23.6 & 4.09 & 1.66 & 2{,}773 & 2.8 \\
+MobileNetV3-L \cite{howard2019searching} & IN-1k & \pmv{98.51}{0.21} & \pmv{97.95}{0.27} & \pmv{97.86}{0.47} & \pmv{97.88}{0.39} & 4.3 & \textbf{0.22} & 1.82 & \textbf{11{,}655} & \textbf{1.0} \\
+EfficientNet-B0 \cite{tan2019efficientnet} & IN-1k & \pmv{98.89}{0.06} & \pmv{98.60}{0.11} & \pmv{98.38}{0.18} & \pmv{98.47}{0.11} & \textbf{4.1} & 0.38 & 2.32 & 6{,}679 & 1.7 \\
+ConvNeXt-T \cite{liu2022convnet} & IN-12k $\rightarrow$ 1k & \textbf{\pmv{99.33}{0.05}} & \pmv{99.01}{0.07} & \textbf{\pmv{98.96}{0.03}} & \textbf{\pmv{98.97}{0.04}} & 27.9 & 4.45 & 1.65 & 2{,}119 & 3.5 \\
+ViT-S/16 \cite{dosovitskiy2021image} & IN-21k $\rightarrow$ 1k & \pmv{99.23}{0.16} & \textbf{\pmv{99.04}{0.26}} & \pmv{98.69}{0.12} & \pmv{98.85}{0.19} & 21.7 & 4.24 & 1.43 & 3{,}852 & 2.2 \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\subsection{Architecture comparison}
+Table~\ref{tab:main} shows that all six architectures perform very well on the PlantVillage test set: macro-F1 ranges from 97.88\% (MobileNetV3-L) to 98.97\% (ConvNeXt-T), a spread of only 1.1 points, even though every model sees only 9{,}229 training images. ConvNeXt-T is the best model on accuracy, recall and F1, and ViT-S/16 is a close second. With seed 0, ConvNeXt-T misclassifies only 69 of the 10{,}858 test images.
+
+\begin{table}[t]
+\caption{Exact McNemar test between ConvNeXt-T and every other model on the PlantVillage test set (seed 0). $n_{01}$: images classified correctly only by ConvNeXt-T; $n_{10}$: images classified correctly only by the other model.}
+\label{tab:mcnemar}
+\centering
+\footnotesize
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Compared model & $n_{01}$ & $n_{10}$ & $p$-value \\
+\midrule
+ResNet-18 & 121 & 39 & $<$0.001 \\
+ResNet-50 & 94 & 40 & $<$0.001 \\
+MobileNetV3-L & 118 & 42 & $<$0.001 \\
+EfficientNet-B0 & 93 & 34 & $<$0.001 \\
+ViT-S/16 & 59 & 39 & 0.054 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The exact McNemar test (Table~\ref{tab:mcnemar}) confirms that ConvNeXt-T is significantly better than ResNet-18, ResNet-50, MobileNetV3-L and EfficientNet-B0 ($p<0.001$ in all four cases; for example, 121 images are classified correctly only by ConvNeXt-T and 39 only by ResNet-18). The difference between ConvNeXt-T and ViT-S/16 is not significant (59 vs.\ 39 discordant images, $p=0.054$). Results were also very stable across seeds, with standard deviations of at most 0.4 points.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/fig_training_curves.pdf}
+  \caption{Training loss (left, log scale) and validation macro-F1 (right, mean $\pm$ std over three seeds) of the six architectures. All models converge well within the 15-epoch budget.}
+  \label{fig:curves}
+\end{figure}
+
+Fig.~\ref{fig:curves} shows that all architectures converge well within the 15-epoch budget. ViT-S/16 and ConvNeXt-T exceed 97\% validation F1 after two and three epochs, respectively, whereas the ResNets and MobileNetV3-L need five to six. On average, validation F1 improves by only 0.15 points over the last five epochs, so a longer schedule would be unlikely to change the ranking.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/fig_f1_latency.pdf}
+  \caption{Test macro-F1 versus GPU latency at batch size 1. Marker area is proportional to the number of parameters.}
+  \label{fig:latency}
+\end{figure}
+
+Accuracy and cost do not line up in a simple way (Fig.~\ref{fig:latency}). MobileNetV3-L needs the fewest operations (0.22 GMACs) and has the highest batched throughput, but at batch size 1 it is slower than ResNet-18, because depthwise convolutions leave a GPU underused when there is little work per layer. For the same reason EfficientNet-B0 has the highest single-image latency (2.32 ms) despite its small size. On this GPU, ResNet-18 is the fastest single-image model, while ViT-S/16 offers a good balance of accuracy and latency. On mobile CPUs, where operation counts matter more, the ordering is likely to differ.
+
+\subsection{Cross-dataset generalization}
+\label{sec:cross}
+\begin{table}[t]
+\caption{Cross-dataset results (\%). Models trained on PlantVillage (PV) are tested without fine-tuning. Mean $\pm$ std over three seeds.}
+\label{tab:cross}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.4pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+ & PV & \multicolumn{2}{c}{PlantDoc} & \multicolumn{2}{c}{Plant Path.\ 2020} \\
+\cmidrule(lr){2-2}\cmidrule(lr){3-4}\cmidrule(l){5-6}
+Model & F1 & Acc. & F1 & Acc. & F1 \\
+\midrule
+ResNet-18       & 98.0 & \pmv{23.6}{0.7} & \pmv{18.9}{0.1} & \pmv{58.9}{2.5} & \pmv{57.6}{3.3} \\
+ResNet-50       & 98.4 & \pmv{27.6}{0.7} & \pmv{22.7}{0.4} & \pmv{59.6}{11.3} & \pmv{57.9}{12.7} \\
+MobileNetV3-L   & 97.9 & \pmv{21.1}{1.4} & \pmv{17.2}{0.5} & \pmv{60.9}{6.4} & \pmv{60.7}{6.3} \\
+EfficientNet-B0 & 98.5 & \pmv{22.0}{0.8} & \pmv{17.6}{0.4} & \pmv{53.3}{2.8} & \pmv{52.1}{3.0} \\
+ConvNeXt-T      & \textbf{99.0} & \textbf{\pmv{34.4}{1.7}} & \textbf{\pmv{30.0}{1.8}} & \textbf{\pmv{67.5}{5.3}} & \textbf{\pmv{66.9}{6.3}} \\
+ViT-S/16        & 98.8 & \pmv{30.9}{0.9} & \pmv{28.3}{0.9} & \pmv{66.9}{5.6} & \pmv{65.9}{6.4} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+Table~\ref{tab:cross} and Fig.~\ref{fig:teaser} show what happens when the same models meet field images. On PlantDoc, macro-F1 falls to between 17.2\% and 30.0\%, a loss of 69 to 81 points. On Plant Pathology 2020, which has only three apple classes, macro-F1 lies between 52.1\% and 66.9\%, a loss of 32 to 46 points; the chance level for this dataset is 33.3\% accuracy. Standard deviations are also much larger than in-domain, reaching 12.7 points for ResNet-50 on Plant Pathology 2020, so a single training run can give a misleading picture of field performance.
+
+Two further observations stand out. First, the spread between models grows by an order of magnitude: 1.1 F1 points in-domain but 12.8 points on PlantDoc and 14.7 points on Plant Pathology 2020. Second, the in-domain ranking does not carry over. EfficientNet-B0 is third on PlantVillage but last on Plant Pathology 2020, while MobileNetV3-L, the weakest model in-domain, is third on Plant Pathology 2020. ConvNeXt-T and ViT-S/16 generalize best on both field datasets, but they are also the only two models pretrained on more than ImageNet-1k. With our design we therefore cannot tell whether their advantage comes from the architecture or from the larger pre-training corpus; the result is consistent with the view that broader pre-training improves robustness \cite{kornblith2019better}.
+
+Restricting predictions to the classes present in each dataset matters mainly for Plant Pathology 2020. When all 38 classes are allowed, accuracy on this dataset drops to between 15.2\% (EfficientNet-B0) and 41.3\% (ViT-S/16), meaning that most orchard photographs of apple leaves are assigned to a non-apple class. On PlantDoc the unrestricted macro-F1 is close to the restricted one (for example 28.9\% vs.\ 30.0\% for ConvNeXt-T).
+
+\subsection{Ablation study}
+\begin{table*}[t]
+\caption{Ablation study with ResNet-18 (macro-F1, \%, mean $\pm$ std over three seeds). Each row changes one component of the baseline A0. PV-color and PV-segm.\ are the PlantVillage test set in its original and background-removed form (the same leaves). $\Delta$: change in PV-color F1 relative to A0. Best value per column in bold.}
+\label{tab:ablation}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llccccr@{}}
+\toprule
+ID & Setting & PV-color & PV-segm. & PlantDoc & Plant Path.\ 2020 & $\Delta$ PV-color \\
+\midrule
+A0 & Baseline (ImageNet init., full fine-tuning, default augmentation, 224 px) & \pmv{98.03}{0.05} & \pmv{77.89}{18.69} & \pmv{18.94}{0.13} & \pmv{57.60}{3.26} & -- \\
+\midrule
+A1 & No ImageNet pre-training (random initialization) & \pmv{90.72}{0.18} & \pmv{8.88}{0.13} & \pmv{7.91}{0.51} & \pmv{30.33}{1.63} & $-7.31$ \\
+A2 & Frozen backbone (linear probe) & \pmv{81.47}{0.28} & \pmv{60.47}{0.25} & \pmv{13.84}{0.35} & \pmv{18.31}{0.24} & $-16.56$ \\
+A3 & No data augmentation & \pmv{97.62}{0.04} & \pmv{81.37}{11.26} & \pmv{18.12}{1.88} & \pmv{55.80}{7.27} & $-0.41$ \\
+A4 & Horizontal flip only & \textbf{\pmv{98.14}{0.07}} & \pmv{76.33}{15.95} & \pmv{18.68}{0.88} & \pmv{55.99}{3.77} & $+0.10$ \\
+A5 & Flip + rotation (no color jitter) & \pmv{98.06}{0.17} & \pmv{74.89}{21.57} & \pmv{18.56}{0.62} & \pmv{54.30}{1.61} & $+0.03$ \\
+A6 & Strong augmentation (+ vertical flip, $\pm30^\circ$, jitter $\pm30\%$, random resized crop) & \pmv{97.31}{0.44} & \pmv{84.29}{4.02} & \textbf{\pmv{19.91}{0.31}} & \pmv{59.51}{7.23} & $-0.72$ \\
+A7 & Trained on segmented (background-removed) images & \pmv{79.57}{1.62} & \textbf{\pmv{97.26}{0.36}} & \pmv{17.40}{0.52} & \pmv{45.84}{2.09} & $-18.46$ \\
+A8 & Input resolution 128 px & \pmv{96.69}{0.13} & \pmv{70.69}{20.03} & \pmv{13.45}{1.54} & \pmv{59.16}{3.48} & $-1.34$ \\
+A9 & Label smoothing 0.1 \cite{szegedy2016rethinking} & \pmv{97.99}{0.08} & \pmv{79.50}{13.07} & \pmv{18.46}{0.73} & \textbf{\pmv{65.19}{3.01}} & $-0.04$ \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig_ablation_delta.pdf}
+  \caption{Change in macro-F1 of each ablation setting relative to the ResNet-18 baseline A0, on the four test sets. Error bars: std over three seeds of the ablated setting. The large error bars for PV-segm.\ reflect the strong seed dependence of color-trained models on background-removed images.}
+  \label{fig:ablation}
+\end{figure*}
+
+Table~\ref{tab:ablation} and Fig.~\ref{fig:ablation} summarize the ablation study. \textbf{Pre-training and fine-tuning} have by far the largest effect. Without ImageNet initialization (A1), PlantVillage F1 drops by 7.3 points and PlantDoc F1 falls to 7.9\%. We note that A1 was still improving at the end of the 15-epoch budget (validation F1 rose by 1.4 points over the last three epochs), so this gap is an upper bound on what training from scratch loses with a longer schedule. Freezing the backbone and training only the classifier (A2) costs 16.6 points in-domain and is the worst setting on Plant Pathology 2020, which shows that ImageNet features must be adapted to leaf images.
+
+\textbf{Augmentation} has a small in-domain effect. Removing it entirely (A3) costs 0.4 points, and the four augmentation settings (A3--A6) lie within 0.9 points of each other. Strong augmentation (A6) slightly lowers in-domain F1 but gives the best PlantDoc result (19.9\%) and the most stable performance on segmented images (84.3 $\pm$ 4.0\%). Reducing the resolution to 128 pixels (A8) costs 1.3 points in-domain and 5.5 points on PlantDoc, which is plausible since field images contain smaller, less distinct lesions. Label smoothing (A9) leaves in-domain F1 unchanged but raises Plant Pathology 2020 F1 from 57.6\% to 65.2\%. Given the seed variance on this dataset, we regard this as a promising but tentative effect.
+
+\textbf{Background} is where the lab-to-field problem shows most clearly. The baseline model, trained on color images, reaches 98.0\% on the color test set but only 77.9\% on the same leaves with the background removed, with a very large standard deviation of 18.7 points across seeds. Conversely, a model trained on segmented images (A7) reaches 97.3\% on segmented test images but drops to 79.6\% on the original ones. A model that relied only on leaf symptoms would be insensitive to removing a uniform background. These results therefore indicate that part of what the models learn is tied to acquisition conditions, in line with the background bias reported for PlantVillage \cite{noyan2022uncovering}. Training on segmented images, however, does not help on field data either (A7: 17.4\% on PlantDoc, 45.8\% on Plant Pathology 2020). Removing the lab background alone is therefore not sufficient.
+
+\subsection{Effect of training-set size}
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig_data_efficiency.pdf}
+  \caption{Macro-F1 versus the fraction of PlantVillage used for training (log scale). Left: PlantVillage test set. Middle and right: field datasets without fine-tuning. Error bars: std over three seeds. Note the different y-axis ranges.}
+  \label{fig:dataeff}
+\end{figure*}
+
+\begin{table}[t]
+\caption{Effect of training-set size (macro-F1, \%, mean $\pm$ std over three seeds). $N$: number of training images.}
+\label{tab:dataeff}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.8pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lrrccc@{}}
+\toprule
+Model & Data & $N$ & PlantVillage & PlantDoc & Plant Path.\ 2020 \\
+\midrule
+\multirow{5}{*}{ResNet-18} & 5\% & 2{,}311 & \pmv{90.12}{1.64} & \pmv{19.05}{1.45} & \pmv{44.96}{5.22} \\
+ & 10\% & 4{,}615 & \pmv{96.25}{0.43} & \pmv{19.08}{0.72} & \pmv{54.24}{1.84} \\
+ & 20\% & 9{,}229 & \pmv{98.03}{0.05} & \pmv{18.94}{0.13} & \pmv{57.60}{3.26} \\
+ & 50\% & 23{,}080 & \pmv{99.15}{0.05} & \pmv{18.71}{1.31} & \pmv{54.11}{6.21} \\
+ & 80\% & 36{,}929 & \pmv{99.52}{0.03} & \pmv{19.17}{1.15} & \pmv{56.35}{2.95} \\
+\midrule
+\multirow{5}{*}{EfficientNet-B0} & 5\% & 2{,}311 & \pmv{94.05}{1.05} & \pmv{15.54}{1.17} & \pmv{45.74}{5.30} \\
+ & 10\% & 4{,}615 & \pmv{96.99}{0.19} & \pmv{17.35}{1.04} & \pmv{52.21}{5.40} \\
+ & 20\% & 9{,}229 & \pmv{98.47}{0.11} & \pmv{17.63}{0.43} & \pmv{52.15}{3.00} \\
+ & 50\% & 23{,}080 & \pmv{99.28}{0.06} & \pmv{17.52}{2.05} & \pmv{57.16}{3.47} \\
+ & 80\% & 36{,}929 & \pmv{99.69}{0.03} & \pmv{17.25}{1.25} & \pmv{55.91}{5.10} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+Fig.~\ref{fig:dataeff} and Table~\ref{tab:dataeff} show how performance changes with the amount of PlantVillage training data. In-domain F1 rises steadily with more data, from 90.1\% to 99.5\% for ResNet-18 and from 94.1\% to 99.7\% for EfficientNet-B0. EfficientNet-B0 has a clear advantage in the low-data regime (4 points at 5\%), and the gap closes as data grow. Already at 20\%, both models are within 1.5 points of their 80\% result.
+
+The field datasets tell a different story. On PlantDoc, F1 stays flat for ResNet-18 (18.7--19.2\%) across a sixteen-fold increase in training data, and EfficientNet-B0 improves only from 15.5\% to about 17.5\%. On Plant Pathology 2020, F1 improves from 5\% to 10--20\% and then plateaus between 52\% and 58\%, within the seed variance. More images of the same kind make models better at PlantVillage, but not at field images. This agrees with Barbedo's observation that dataset variety matters as much as size \cite{barbedo2018impact}.
+
+\subsection{Cross-validation and per-class errors}
+\begin{table}[t]
+\caption{Stratified 5-fold cross-validation on the 20\% training subset (validation scores at the selected epoch, \%)}
+\label{tab:cv}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.6pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}llcccccc@{}}
+\toprule
+Model & Metric & Fold 1 & Fold 2 & Fold 3 & Fold 4 & Fold 5 & Mean $\pm$ std \\
+\midrule
+\multirow{2}{*}{ResNet-18} & Acc. & 98.62 & 98.39 & 98.85 & 98.62 & 98.34 & \pmv{98.56}{0.20} \\
+ & F1 & 98.09 & 97.76 & 98.35 & 98.17 & 97.53 & \pmv{97.98}{0.33} \\
+\midrule
+\multirow{2}{*}{EfficientNet-B0} & Acc. & 99.08 & 98.80 & 98.99 & 98.85 & 98.99 & \pmv{98.94}{0.11} \\
+ & F1 & 98.73 & 97.86 & 98.67 & 98.55 & 98.72 & \pmv{98.51}{0.37} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/fig_confusion.pdf}
+  \caption{Row-normalized confusion matrix of ConvNeXt-T (seed 0) on the PlantVillage test set (log color scale; empty cells are zero). Red boxes mark the two most frequent confusions: corn gray leaf spot predicted as northern leaf blight, and tomato target spot predicted as spider mites.}
+  \label{fig:confusion}
+\end{figure}
+
+Stratified 5-fold cross-validation on the 20\% subset (Table~\ref{tab:cv}) gives $98.56\pm0.20\%$ accuracy and $97.98\pm0.33\%$ macro-F1 for ResNet-18, and $98.94\pm0.11\%$ accuracy and $98.51\pm0.37\%$ macro-F1 for EfficientNet-B0. These values agree closely with the test-set results in Table~\ref{tab:main} (98.03\% and 98.47\% F1), so the fixed test split is representative. Errors of the best model are concentrated in a few visually similar pairs (Fig.~\ref{fig:confusion}). The hardest class is corn gray leaf spot (F1 91.8\%), and all 13 of its errors with ConvNeXt-T (seed 0) are predicted as corn northern leaf blight; the second most frequent confusion is tomato target spot predicted as spider mite damage (9 images).
+
+\subsection{Qualitative analysis}
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig_gradcam.pdf}
+  \caption{Grad-CAM maps of ResNet-18 trained on color images (A0) and on segmented images (A7), seed 0, for three random PlantVillage test images (left) and three random PlantDoc images (right). The column title gives the true class; the label above each map gives the prediction, in green if correct and red if wrong. For PlantDoc, predictions are restricted to the classes present in that dataset, as in the quantitative evaluation.}
+  \label{fig:gradcam}
+\end{figure*}
+
+Fig.~\ref{fig:gradcam} shows Grad-CAM maps for randomly chosen images. On PlantVillage, both models focus on the leaf, and the color-trained model classifies all three examples correctly. On PlantDoc images, attention often spreads to neighboring leaves, stems or the background, and most predictions are wrong. In the rightmost example, the color-trained model concentrates on a single lower leaf and predicts squash powdery mildew for a tomato plant with yellow leaf curl. A few examples cannot establish a general pattern, but they illustrate how cluttered scenes offer the model many regions that do not resemble a single centered leaf.
+
+% =====================================================================
+\section{Discussion and Limitations}
+Our results show that PlantVillage accuracy is a poor proxy for field performance. All six architectures reach about 98--99\% macro-F1 in the lab, yet none of them exceeds 30\% on PlantDoc, and the model ranking changes between datasets. Improvements of a few tenths of a point on PlantVillage, which are often the basis for claims of a better model, are therefore unlikely to matter in practice. For practitioners the results suggest three priorities: evaluate on field images before deployment, prefer backbones with broad pre-training, and collect even a small amount of labeled field data, because more lab data does not close the gap.
+
+The study has several limitations. (i) All models are trained on PlantVillage only; we do not test fine-tuning on field data or domain adaptation, which are the natural next steps. (ii) ConvNeXt-T and ViT-S/16 use weights pretrained on larger corpora than the other models, so their better generalization cannot be attributed to the architecture alone. (iii) The external datasets cover a subset of the 38 classes, the class mapping is based on names, and some PlantDoc classes are very small (two images of tomato spider mites), so per-class estimates on PlantDoc are noisy. (iv) All settings use the same 15-epoch budget, which is sufficient for fine-tuning (for the architecture runs, validation F1 rises by only 0.15 points on average over the last five epochs) but not for training from scratch. (v) We use three seeds and one fixed test split; cross-validation supports the stability of the in-domain results, but the field results have large seed variance. (vi) Latency was measured on a desktop GPU and does not reflect mobile hardware.
+
+% =====================================================================
+\section{Conclusion}
+We compared six pretrained architectures, ten training variations and five training-set sizes under a single protocol, and tested every model on two field datasets. Modern backbones reach near-perfect accuracy on PlantVillage with only 20\% of the data, and the differences between them are small, although statistically significant in most pairs. On field images, performance collapses to 17--30\% macro-F1 on PlantDoc and 52--67\% on Plant Pathology 2020, the model ranking changes, and adding more lab data does not help. Models pretrained on larger corpora, strong augmentation and label smoothing reduce the gap slightly, but none of them closes it. Future work should combine lab data with small amounts of labeled field images, study domain adaptation, and report field results alongside PlantVillage results as standard practice.
+
+\section*{Data and Code Availability}
+All datasets used are public. The training notebook, the exact data split and the per-run logs are available at \textcolor{red}{[repository URL]}.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

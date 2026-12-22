@@ -1,0 +1,120 @@
+[15:37:07] extended ablation | batch 64
+[15:37:07] PlantVillage 54305 images | train 9229 val 1629 test 10858 | segmented matched 100.00%
+[15:37:07] PlantDoc 2922 | Plant Pathology 2020 1730
+[15:37:07] caching images ...
+[15:37:09]   PV color train: 2000/9229
+[15:37:10]   PV color train: 4000/9229
+[15:37:12]   PV color train: 6000/9229
+[15:37:13]   PV color train: 8000/9229
+[15:37:14]   PV color train: 9229 images in 7s
+[15:37:16]   PV color val: 1629 images in 1s
+[15:37:17]   PV color test: 2000/10858
+[15:37:18]   PV color test: 4000/10858
+[15:37:20]   PV color test: 6000/10858
+[15:37:21]   PV color test: 8000/10858
+[15:37:23]   PV color test: 10000/10858
+[15:37:24]   PV color test: 10858 images in 8s
+[15:37:26]   PV segm train: 2000/9229
+[15:37:27]   PV segm train: 4000/9229
+[15:37:29]   PV segm train: 6000/9229
+[15:37:30]   PV segm train: 8000/9229
+[15:37:31]   PV segm train: 9229 images in 7s
+[15:37:33]   PV segm val: 1629 images in 1s
+[15:37:34]   PV segm test: 2000/10858
+[15:37:36]   PV segm test: 4000/10858
+[15:37:37]   PV segm test: 6000/10858
+[15:37:39]   PV segm test: 8000/10858
+[15:37:41]   PV segm test: 10000/10858
+[15:37:42]   PV segm test: 10858 images in 9s
+[15:37:54]   PlantDoc: 2000/2922
+[15:37:59]   PlantDoc: 2922 images in 17s
+[15:38:08]   Plant Path 2020: 1730 images in 9s
+[15:38:08] ABLEXT_convnext_A0_s0: convnext_tiny, Baseline (full setting), 15 epochs
+[15:44:13]   saved ABLEXT_convnext_A0_s0: PV-color 99.12 | PV-segm 88.09 | PlantDoc 31.10 | PP2020 66.33
+[15:44:13] ABLEXT_convnext_A0_s1: convnext_tiny, Baseline (full setting), 15 epochs
+[15:50:15]   saved ABLEXT_convnext_A0_s1: PV-color 98.96 | PV-segm 91.56 | PlantDoc 29.87 | PP2020 59.32
+[15:50:15] ABLEXT_convnext_A0_s2: convnext_tiny, Baseline (full setting), 15 epochs
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[15:56:11]   saved ABLEXT_convnext_A0_s2: PV-color 98.99 | PV-segm 92.12 | PlantDoc 31.50 | PP2020 77.29
+[15:56:11] ABLEXT_convnext_A1_s0: convnext_tiny, No ImageNet pre-training, 15 epochs
+[16:02:14]   saved ABLEXT_convnext_A1_s0: PV-color 71.33 | PV-segm 4.41 | PlantDoc 3.09 | PP2020 24.05
+[16:02:14] ABLEXT_convnext_A1_s1: convnext_tiny, No ImageNet pre-training, 15 epochs
+[16:08:18]   saved ABLEXT_convnext_A1_s1: PV-color 70.90 | PV-segm 4.00 | PlantDoc 2.45 | PP2020 25.47
+[16:08:18] ABLEXT_convnext_A1_s2: convnext_tiny, No ImageNet pre-training, 15 epochs
+[16:14:21]   saved ABLEXT_convnext_A1_s2: PV-color 71.47 | PV-segm 4.20 | PlantDoc 2.58 | PP2020 24.77
+[16:14:21] ABLEXT_convnext_A2_s0: convnext_tiny, Frozen backbone (linear probe), 15 epochs
+[16:17:04]   saved ABLEXT_convnext_A2_s0: PV-color 96.13 | PV-segm 86.30 | PlantDoc 37.74 | PP2020 58.49
+[16:17:04] ABLEXT_convnext_A2_s1: convnext_tiny, Frozen backbone (linear probe), 15 epochs
+[16:19:45]   saved ABLEXT_convnext_A2_s1: PV-color 96.18 | PV-segm 86.79 | PlantDoc 38.19 | PP2020 59.10
+[16:19:45] ABLEXT_convnext_A2_s2: convnext_tiny, Frozen backbone (linear probe), 15 epochs
+[16:22:26]   saved ABLEXT_convnext_A2_s2: PV-color 96.08 | PV-segm 86.30 | PlantDoc 37.27 | PP2020 61.66
+[16:22:26] ABLEXT_convnext_A3_s0: convnext_tiny, No data augmentation, 15 epochs
+[16:28:21]   saved ABLEXT_convnext_A3_s0: PV-color 99.19 | PV-segm 79.89 | PlantDoc 26.42 | PP2020 69.23
+[16:28:21] ABLEXT_convnext_A3_s1: convnext_tiny, No data augmentation, 15 epochs
+[16:34:06]   saved ABLEXT_convnext_A3_s1: PV-color 98.75 | PV-segm 80.36 | PlantDoc 29.90 | PP2020 65.18
+[16:34:06] ABLEXT_convnext_A3_s2: convnext_tiny, No data augmentation, 15 epochs
+[16:40:02]   saved ABLEXT_convnext_A3_s2: PV-color 98.78 | PV-segm 87.88 | PlantDoc 33.33 | PP2020 81.02
+[16:40:02] ABLEXT_convnext_A4_s0: convnext_tiny, Horizontal flip only, 15 epochs
+[16:45:59]   saved ABLEXT_convnext_A4_s0: PV-color 99.07 | PV-segm 82.21 | PlantDoc 28.71 | PP2020 56.05
+[16:45:59] ABLEXT_convnext_A4_s1: convnext_tiny, Horizontal flip only, 15 epochs
+[16:51:56]   saved ABLEXT_convnext_A4_s1: PV-color 99.00 | PV-segm 90.49 | PlantDoc 32.51 | PP2020 52.09
+[16:51:56] ABLEXT_convnext_A4_s2: convnext_tiny, Horizontal flip only, 15 epochs
+[16:57:52]   saved ABLEXT_convnext_A4_s2: PV-color 99.21 | PV-segm 78.62 | PlantDoc 29.80 | PP2020 68.21
+[16:57:52] ABLEXT_convnext_A5_s0: convnext_tiny, Flip + rotation (no color jitter), 15 epochs
+[17:02:16]   saved ABLEXT_convnext_A5_s0: PV-color 99.05 | PV-segm 83.54 | PlantDoc 31.62 | PP2020 61.98
+[17:02:16] ABLEXT_convnext_A5_s1: convnext_tiny, Flip + rotation (no color jitter), 15 epochs
+[17:06:10]   saved ABLEXT_convnext_A5_s1: PV-color 98.88 | PV-segm 92.72 | PlantDoc 33.23 | PP2020 60.63
+[17:06:10] ABLEXT_convnext_A5_s2: convnext_tiny, Flip + rotation (no color jitter), 15 epochs
+[17:09:46]   saved ABLEXT_convnext_A5_s2: PV-color 99.13 | PV-segm 89.84 | PlantDoc 31.57 | PP2020 75.65
+[17:09:46] ABLEXT_convnext_A6_s0: convnext_tiny, Strong augmentation, 15 epochs
+[17:13:26]   saved ABLEXT_convnext_A6_s0: PV-color 99.09 | PV-segm 90.88 | PlantDoc 34.81 | PP2020 65.77
+[17:13:26] ABLEXT_convnext_A6_s1: convnext_tiny, Strong augmentation, 15 epochs
+[17:17:05]   saved ABLEXT_convnext_A6_s1: PV-color 98.82 | PV-segm 92.58 | PlantDoc 37.20 | PP2020 74.42
+[17:17:05] ABLEXT_convnext_A6_s2: convnext_tiny, Strong augmentation, 15 epochs
+[17:20:44]   saved ABLEXT_convnext_A6_s2: PV-color 98.70 | PV-segm 89.34 | PlantDoc 33.06 | PP2020 69.61
+[17:20:44] ABLEXT_convnext_A7_s0: convnext_tiny, Segmented (background-removed) input, 15 epochs
+[17:24:23]   saved ABLEXT_convnext_A7_s0: PV-color 96.05 | PV-segm 98.52 | PlantDoc 35.03 | PP2020 57.39
+[17:24:23] ABLEXT_convnext_A7_s1: convnext_tiny, Segmented (background-removed) input, 15 epochs
+[17:28:02]   saved ABLEXT_convnext_A7_s1: PV-color 94.27 | PV-segm 98.24 | PlantDoc 33.38 | PP2020 41.87
+[17:28:02] ABLEXT_convnext_A7_s2: convnext_tiny, Segmented (background-removed) input, 15 epochs
+[17:31:41]   saved ABLEXT_convnext_A7_s2: PV-color 96.13 | PV-segm 98.62 | PlantDoc 34.39 | PP2020 50.86
+[17:31:41] ABLEXT_convnext_A8_s0: convnext_tiny, Input resolution 128 px, 15 epochs
+[17:32:59]   saved ABLEXT_convnext_A8_s0: PV-color 98.87 | PV-segm 86.53 | PlantDoc 24.59 | PP2020 55.10
+[17:32:59] ABLEXT_convnext_A8_s1: convnext_tiny, Input resolution 128 px, 15 epochs
+[17:34:15]   saved ABLEXT_convnext_A8_s1: PV-color 98.80 | PV-segm 85.17 | PlantDoc 27.78 | PP2020 68.36
+[17:34:15] ABLEXT_convnext_A8_s2: convnext_tiny, Input resolution 128 px, 15 epochs
+[17:35:30]   saved ABLEXT_convnext_A8_s2: PV-color 99.01 | PV-segm 80.02 | PlantDoc 28.41 | PP2020 70.22
+[17:35:30] ABLEXT_convnext_A9_s0: convnext_tiny, Label smoothing 0.1, 15 epochs
+[17:39:09]   saved ABLEXT_convnext_A9_s0: PV-color 99.23 | PV-segm 79.11 | PlantDoc 33.26 | PP2020 63.89
+[17:39:09] ABLEXT_convnext_A9_s1: convnext_tiny, Label smoothing 0.1, 15 epochs
+[17:42:48]   saved ABLEXT_convnext_A9_s1: PV-color 99.18 | PV-segm 90.23 | PlantDoc 35.36 | PP2020 52.73
+[17:42:48] ABLEXT_convnext_A9_s2: convnext_tiny, Label smoothing 0.1, 15 epochs
+[17:46:27]   saved ABLEXT_convnext_A9_s2: PV-color 99.11 | PV-segm 92.58 | PlantDoc 34.44 | PP2020 73.94
+[17:46:27] ABLEXT_long_A0_s0: resnet18, Baseline (full setting), 30 epochs
+[17:48:44]   saved ABLEXT_long_A0_s0: PV-color 97.91 | PV-segm 79.97 | PlantDoc 18.82 | PP2020 63.81
+[17:48:44] ABLEXT_long_A0_s1: resnet18, Baseline (full setting), 30 epochs
+[17:51:00]   saved ABLEXT_long_A0_s1: PV-color 98.55 | PV-segm 78.57 | PlantDoc 20.08 | PP2020 64.58
+[17:51:00] ABLEXT_long_A0_s2: resnet18, Baseline (full setting), 30 epochs
+[17:53:17]   saved ABLEXT_long_A0_s2: PV-color 98.33 | PV-segm 91.37 | PlantDoc 16.37 | PP2020 48.15
+[17:53:17] ABLEXT_long_A1_s0: resnet18, No ImageNet pre-training, 30 epochs
+[17:55:34]   saved ABLEXT_long_A1_s0: PV-color 95.61 | PV-segm 9.26 | PlantDoc 7.72 | PP2020 35.90
+[17:55:34] ABLEXT_long_A1_s1: resnet18, No ImageNet pre-training, 30 epochs
+[17:57:50]   saved ABLEXT_long_A1_s1: PV-color 95.41 | PV-segm 9.23 | PlantDoc 7.54 | PP2020 35.59
+[17:57:50] ABLEXT_long_A1_s2: resnet18, No ImageNet pre-training, 30 epochs
+[18:00:06]   saved ABLEXT_long_A1_s2: PV-color 95.94 | PV-segm 7.63 | PlantDoc 6.88 | PP2020 31.37
+                  pv_color_f1       pv_segmented_f1       PlantDoc_f1       PlantPath2020_f1       
+                         mean   std            mean   std        mean   std             mean    std
+tag      ablation                                                                                  
+convnext A0             99.02  0.09           90.59  2.18       30.82  0.85            67.65   9.06
+         A1             71.23  0.30            4.20  0.20        2.71  0.34            24.76   0.71
+         A2             96.13  0.05           86.47  0.28       37.73  0.46            59.75   1.69
+         A3             98.91  0.24           82.71  4.48       29.88  3.45            71.81   8.23
+         A4             99.09  0.11           83.77  6.09       30.34  1.96            58.78   8.40
+         A5             99.02  0.13           88.70  4.69       32.14  0.94            66.09   8.31
+         A6             98.87  0.20           90.93  1.62       35.02  2.07            69.93   4.33
+         A7             95.48  1.05           98.46  0.20       34.27  0.83            50.04   7.79
+         A8             98.89  0.11           83.91  3.43       26.93  2.05            64.56   8.24
+         A9             99.18  0.06           87.31  7.19       34.35  1.05            63.52  10.61
+long     A0             98.26  0.33           83.30  7.02       18.42  1.88            58.85   9.27
+         A1             95.65  0.27            8.71  0.93        7.38  0.44            34.29   2.53
+[18:00:06] done -> /Research/Plant/results_field/runs_ablation_ext.jsonl

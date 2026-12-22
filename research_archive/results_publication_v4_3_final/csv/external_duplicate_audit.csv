@@ -1,0 +1,3 @@
+dataset,n_images,unique_sha256,duplicate_instances
+PlantDoc,2922,2916,6
+PlantPath2020,1730,1730,0

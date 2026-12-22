@@ -1,0 +1,74 @@
+[
+ [
+  [
+   "train",
+   "Blueberry_leaf",
+   "train_Blueberry leaf_33.jpg"
+  ],
+  [
+   "test",
+   "Blueberry_leaf",
+   "test_Blueberry leaf_3.jpg"
+  ]
+ ],
+ [
+  [
+   "train",
+   "Corn_Gray_leaf_spot",
+   "train_Corn Gray leaf spot_16.jpg"
+  ],
+  [
+   "test",
+   "Corn_leaf_blight",
+   "test_Corn leaf blight_4.jpg"
+  ]
+ ],
+ [
+  [
+   "train",
+   "Corn_Gray_leaf_spot",
+   "train_Corn Gray leaf spot_19.jpg"
+  ],
+  [
+   "test",
+   "Corn_leaf_blight",
+   "test_Corn leaf blight_5.jpg"
+  ]
+ ],
+ [
+  [
+   "train",
+   "Corn_leaf_blight",
+   "train_Corn leaf blight_119.jpg"
+  ],
+  [
+   "test",
+   "Corn_Gray_leaf_spot",
+   "test_Corn Gray leaf spot_4.jpg"
+  ]
+ ],
+ [
+  [
+   "train",
+   "Potato_leaf_early_blight",
+   "train_Potato leaf early blight_68.jpg"
+  ],
+  [
+   "test",
+   "Potato_leaf_late_blight",
+   "test_Potato leaf late blight_5.jpg"
+  ]
+ ],
+ [
+  [
+   "train",
+   "Tomato_Septoria_leaf_spot",
+   "train_Tomato Septoria leaf spot_20.jpg"
+  ],
+  [
+   "test",
+   "Tomato_leaf_bacterial_spot",
+   "test_Tomato leaf bacterial spot_1.jpg"
+  ]
+ ]
+]

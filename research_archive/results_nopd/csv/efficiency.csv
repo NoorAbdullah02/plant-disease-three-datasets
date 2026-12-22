@@ -1,0 +1,7 @@
+model,params_m,gmacs,latency_ms,throughput,train_min
+ResNet-18,11.2,1.81,0.86,7937,1.1
+ResNet-50,23.59,4.09,1.66,2773,2.8
+MobileNetV3-L,4.25,0.22,1.82,11655,1.0
+EfficientNet-B0,4.06,0.38,2.32,6679,1.7
+ConvNeXt-T,27.85,4.45,1.65,2119,3.5
+ViT-S/16,21.68,4.24,1.43,3852,2.2

@@ -1,0 +1,8 @@
+{
+  "leaf_map_url": "https://huggingface.co/datasets/mohanty/PlantVillage/resolve/main/leaf_grouping/leaf-map.json",
+  "train_split_url": "https://huggingface.co/datasets/mohanty/PlantVillage/resolve/main/splits/color_train.txt",
+  "test_split_url": "https://huggingface.co/datasets/mohanty/PlantVillage/resolve/main/splits/color_test.txt",
+  "leaf_map_sha256": "3b4b253683c6911744959a3870a92509b1faa1ee34e9f8585e21d0fe6337a25b",
+  "train_split_sha256": "c43e0205b321d1c929116f5df1842348ac1e5c4861306e081416785d3c439dbd",
+  "test_split_sha256": "7a7257dcb5f9456feae6ae81248d29c28f45dc4cd41a00c13a5c5c198c5f2f8b"
+}

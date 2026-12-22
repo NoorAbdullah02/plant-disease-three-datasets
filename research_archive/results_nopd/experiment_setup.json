@@ -1,0 +1,162 @@
+{
+  "quick": false,
+  "torch": "2.13.0+cu132",
+  "timm": "1.0.29",
+  "gpu": "NVIDIA GeForce RTX 5070",
+  "amp": "BF16",
+  "split_fingerprint": "ec52714e60",
+  "split_seed": 42,
+  "test_frac": 0.2,
+  "val_frac": 0.15,
+  "img_size": 224,
+  "batch_size": 64,
+  "weight_decay": 0.05,
+  "default_lr": 0.0003,
+  "model_lr": {
+    "convnext_tiny": 0.0001,
+    "vit_small_patch16_224": 0.0001
+  },
+  "epochs": 15,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "optimizer": "AdamW",
+  "schedule": "1-epoch linear warm-up + cosine decay (per step)",
+  "aug_presets": {
+    "none": {
+      "hflip": false,
+      "vflip": false,
+      "rot": 0,
+      "color": 0.0,
+      "rrc": null
+    },
+    "flip": {
+      "hflip": true,
+      "vflip": false,
+      "rot": 0,
+      "color": 0.0,
+      "rrc": null
+    },
+    "flip_rot": {
+      "hflip": true,
+      "vflip": false,
+      "rot": 15,
+      "color": 0.0,
+      "rrc": null
+    },
+    "default": {
+      "hflip": true,
+      "vflip": false,
+      "rot": 15,
+      "color": 0.2,
+      "rrc": null
+    },
+    "strong": {
+      "hflip": true,
+      "vflip": true,
+      "rot": 30,
+      "color": 0.3,
+      "rrc": [
+        0.6,
+        1.0
+      ]
+    }
+  },
+  "models": [
+    "resnet18",
+    "resnet50",
+    "mobilenetv3_large_100",
+    "efficientnet_b0",
+    "convnext_tiny",
+    "vit_small_patch16_224"
+  ],
+  "ablations": [
+    [
+      "A0",
+      "Baseline (full setting)",
+      {}
+    ],
+    [
+      "A1",
+      "No ImageNet pre-training",
+      {
+        "pretrained": false
+      }
+    ],
+    [
+      "A2",
+      "Frozen backbone (linear probe)",
+      {
+        "freeze": true,
+        "lr": 0.001
+      }
+    ],
+    [
+      "A3",
+      "No data augmentation",
+      {
+        "aug": "none"
+      }
+    ],
+    [
+      "A4",
+      "Horizontal flip only",
+      {
+        "aug": "flip"
+      }
+    ],
+    [
+      "A5",
+      "Flip + rotation (no color jitter)",
+      {
+        "aug": "flip_rot"
+      }
+    ],
+    [
+      "A6",
+      "Strong augmentation",
+      {
+        "aug": "strong"
+      }
+    ],
+    [
+      "A7",
+      "Segmented (background-removed) input",
+      {
+        "variant": "segmented"
+      }
+    ],
+    [
+      "A8",
+      "Input resolution 128 px",
+      {
+        "img_size": 128
+      }
+    ],
+    [
+      "A9",
+      "Label smoothing 0.1",
+      {
+        "label_smoothing": 0.1
+      }
+    ]
+  ],
+  "fractions": [
+    0.05,
+    0.1,
+    0.2,
+    0.5,
+    0.8
+  ],
+  "n_pv": 54305,
+  "n_train": 9229,
+  "n_val": 1629,
+  "n_test": 10858,
+  "external": {
+    "PlantDoc": 2922,
+    "PlantPath2020": 1730
+  },
+  "pv_color_dir": "/Research/Plant/archive(1)/plantvillage dataset/color"
+}

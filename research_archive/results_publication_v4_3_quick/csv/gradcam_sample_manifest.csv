@@ -1,0 +1,9 @@
+dataset,index,key,label
+PlantVillage,28524,soybean___healthy/2c506116-f27d-4ae7-847d-1a81c0384abe___rs_hl 5623.jpg,Soybean___healthy
+PlantVillage,3611,blueberry___healthy/4d9b8e26-b835-4bfc-bbb8-bb5058923c10___rs_hl 2679.jpg,Blueberry___healthy
+PlantVillage,3845,blueberry___healthy/772177a1-1944-4360-a639-766c30840fd8___rs_hl 2677.jpg,Blueberry___healthy
+PlantVillage,41551,tomato___leaf_mold/6cda92fc-5b8b-47b5-803a-ed31c7a9106a___crnl_l.mold 8728.jpg,Tomato___Leaf_Mold
+Cropped-PlantDoc,25,/Research/Plant/archive/train/Blueberry_leaf/train_Blueberry leaf_12.jpg,Blueberry___healthy
+Cropped-PlantDoc,208,/Research/Plant/archive/train/Tomato_leaf_mosaic_virus/train_Tomato leaf mosaic virus_25.jpg,Tomato___Tomato_mosaic_virus
+Cropped-PlantDoc,122,/Research/Plant/archive/train/Raspberry_leaf/train_Raspberry leaf_108.jpg,Raspberry___healthy
+Cropped-PlantDoc,50,/Research/Plant/archive/train/Corn_rust_leaf/train_Corn rust leaf_40.jpg,Corn_(maize)___Common_rust_

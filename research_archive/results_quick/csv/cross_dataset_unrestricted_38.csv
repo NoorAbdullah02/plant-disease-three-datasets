@@ -1,0 +1,5 @@
+,PlantDoc_acc_all38,PlantDoc_acc_all38,PlantDoc_f1_all38,PlantDoc_f1_all38,PlantPath2020_acc_all38,PlantPath2020_acc_all38,PlantPath2020_f1_all38,PlantPath2020_f1_all38
+,mean,std,mean,std,mean,std,mean,std
+model,,,,,,,,
+mobilenetv3_large_100,0.12478632478632479,,0.09796981599588417,,0.031791907514450865,,0.05641025641025641,
+resnet18,0.08547008547008547,,0.027102974341910675,,0.002890173410404624,,0.005952380952380952,

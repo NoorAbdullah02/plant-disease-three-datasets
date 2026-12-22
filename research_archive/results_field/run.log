@@ -1,0 +1,309 @@
+[20:25:09] device: cuda NVIDIA GeForce RTX 5070 | batch 16 | mem cap 0.197
+[20:25:10] PlantVillage: 54305 images | train 9229 val 34218 test 10858
+[20:25:24] PlantDoc test images that duplicate a training image: 13 / 252
+[20:25:24] PlantDoc: train 2670 (28 classes), test 252 (27 classes)
+[20:25:24] caching images ...
+[20:25:30]   PV train: 2000/9229
+[20:25:40]   PV train: 4000/9229
+[20:25:49]   PV train: 6000/9229
+[20:25:54]   PV train: 8000/9229
+[20:25:55]   PV train: 9229 images in 31s
+[20:25:57]   PV val: 2000/34218
+[20:25:59]   PV val: 4000/34218
+[20:26:01]   PV val: 6000/34218
+[20:26:03]   PV val: 8000/34218
+[20:26:06]   PV val: 10000/34218
+[20:26:11]   PV val: 12000/34218
+[20:26:14]   PV val: 14000/34218
+[20:26:17]   PV val: 16000/34218
+[20:26:24]   PV val: 18000/34218
+[20:26:33]   PV val: 20000/34218
+[20:37:41] device: cuda NVIDIA GeForce RTX 5070 | batch 16 | mem cap 0.197
+[20:37:42] PlantVillage: 54305 images | train 9229 val 1629 test 10858
+[20:37:54] PlantDoc test images that duplicate a training image: 13 / 252
+[20:37:54] PlantDoc: train 2670 (28 classes), test 252 (27 classes)
+[20:37:54] caching images ...
+[20:37:56]   PV train: 2000/9229
+[20:37:58]   PV train: 4000/9229
+[20:37:59]   PV train: 6000/9229
+[20:38:01]   PV train: 8000/9229
+[20:38:02]   PV train: 9229 images in 8s
+[20:38:03]   PV val: 1629 images in 1s
+[20:38:05]   PV test: 2000/10858
+[20:38:06]   PV test: 4000/10858
+[20:38:08]   PV test: 6000/10858
+[20:38:10]   PV test: 8000/10858
+[20:38:11]   PV test: 10000/10858
+[20:38:12]   PV test: 10858 images in 9s
+[20:38:24]   PlantDoc train: 2000/2670
+[20:38:28]   PlantDoc train: 2670 images in 16s
+[20:38:30]   PlantDoc test: 252 images in 2s
+[20:38:30] training PlantVillage base model resnet18 seed 0
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[20:41:23]   saved E1_resnet18_s0 {'pd_acc': 0.2976, 'pd_f1': 0.2778, 'pd_prec': 0.3496, 'pd_rec': 0.303}
+[20:41:23] training PlantVillage base model resnet18 seed 1
+[20:44:15]   saved E1_resnet18_s1 {'pd_acc': 0.2817, 'pd_f1': 0.2461, 'pd_prec': 0.3047, 'pd_rec': 0.2931}
+[20:44:15] training PlantVillage base model resnet18 seed 2
+[20:47:08]   saved E1_resnet18_s2 {'pd_acc': 0.3135, 'pd_f1': 0.2769, 'pd_prec': 0.3016, 'pd_rec': 0.3199}
+[20:47:08] training PlantVillage base model convnext_tiny seed 0
+Traceback (most recent call last):
+  File "/Research/Plant/experiment_field_finetune.py", line 411, in <module>
+    main()
+  File "/Research/Plant/experiment_field_finetune.py", line 365, in main
+    net, info = train(model_name, len(classes), Xpv_tr, ypv_tr, Xpv_va, ypv_va, seed)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Research/Plant/experiment_field_finetune.py", line 289, in train
+    pv = predict(net, Xva)
+         ^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Research/Plant/experiment_field_finetune.py", line 238, in predict
+    logit = model(prep(X[i:i + bs], False)).float()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/timm/models/convnext.py", line 629, in forward
+    x = self.forward_features(x)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/timm/models/convnext.py", line 611, in forward_features
+    x = self.stages(x)
+        ^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/container.py", line 253, in forward
+    input = module(input)
+            ^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/timm/models/convnext.py", line 307, in forward
+    x = self.blocks(x)
+        ^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/container.py", line 253, in forward
+    input = module(input)
+            ^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/timm/models/convnext.py", line 208, in forward
+    x = self.mlp(x)
+        ^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/timm/layers/mlp.py", line 49, in forward
+    x = self.act(x)
+        ^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/timm/layers/activations.py", line 145, in forward
+    return F.gelu(input)
+           ^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 294.00 MiB. GPU 0 has a total capacity of 11.50 GiB of which 1.09 GiB is free. Process 13747 has 24.09 MiB memory in use. Process 211326 has 23.59 MiB memory in use. Process 335989 has 49.34 MiB memory in use. Process 336051 has 23.59 MiB memory in use. Process 336361 has 7.48 GiB memory in use. Including non-PyTorch memory, this process has 2.43 GiB memory in use. 2.26 GiB allowed; Of the allocated memory 1.24 GiB is allocated by PyTorch, and 867.62 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+[20:53:43] device: cuda NVIDIA GeForce RTX 5070 | batch 16 | mem cap 0.213
+[20:53:43] PlantVillage: 54305 images | train 9229 val 1629 test 10858
+[20:53:55] PlantDoc test images that duplicate a training image: 13 / 252
+[20:53:55] PlantDoc: train 2670 (28 classes), test 252 (27 classes)
+[20:53:55] caching images ...
+[20:53:57]   PV train: 2000/9229
+[20:53:58]   PV train: 4000/9229
+[20:54:00]   PV train: 6000/9229
+[20:54:02]   PV train: 8000/9229
+[20:54:03]   PV train: 9229 images in 7s
+[20:54:04]   PV val: 1629 images in 1s
+[20:54:06]   PV test: 2000/10858
+[20:54:07]   PV test: 4000/10858
+[20:54:08]   PV test: 6000/10858
+[20:54:10]   PV test: 8000/10858
+[20:54:11]   PV test: 10000/10858
+[20:54:12]   PV test: 10858 images in 8s
+[20:54:24]   PlantDoc train: 2000/2670
+[20:54:28]   PlantDoc train: 2670 images in 16s
+[20:54:30]   PlantDoc test: 252 images in 2s
+[20:54:30] E2_field_only_resnet18_f0.10_s0: 222 train / 44 val field images
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[20:54:38]   saved E2_field_only_resnet18_f0.10_s0 {'pd_acc': 0.1984, 'pd_f1': 0.1154, 'pd_prec': 0.1291, 'pd_rec': 0.1865}
+[20:54:38] E2_field_only_resnet18_f0.10_s1: 222 train / 44 val field images
+[20:54:46]   saved E2_field_only_resnet18_f0.10_s1 {'pd_acc': 0.2421, 'pd_f1': 0.149, 'pd_prec': 0.1658, 'pd_rec': 0.2289}
+[20:54:46] E2_field_only_resnet18_f0.10_s2: 222 train / 44 val field images
+[20:54:53]   saved E2_field_only_resnet18_f0.10_s2 {'pd_acc': 0.1786, 'pd_f1': 0.1009, 'pd_prec': 0.1228, 'pd_rec': 0.1568}
+[20:54:53] E2_field_only_resnet18_f0.25_s0: 567 train / 102 val field images
+[20:55:07]   saved E2_field_only_resnet18_f0.25_s0 {'pd_acc': 0.3889, 'pd_f1': 0.3469, 'pd_prec': 0.3718, 'pd_rec': 0.3785}
+[20:55:07] E2_field_only_resnet18_f0.25_s1: 567 train / 102 val field images
+[20:55:21]   saved E2_field_only_resnet18_f0.25_s1 {'pd_acc': 0.3849, 'pd_f1': 0.3366, 'pd_prec': 0.3763, 'pd_rec': 0.37}
+[20:55:21] E2_field_only_resnet18_f0.25_s2: 567 train / 102 val field images
+[20:55:35]   saved E2_field_only_resnet18_f0.25_s2 {'pd_acc': 0.3849, 'pd_f1': 0.3276, 'pd_prec': 0.3622, 'pd_rec': 0.3706}
+[20:55:35] E2_field_only_resnet18_f0.50_s0: 1135 train / 203 val field images
+[20:55:59]   saved E2_field_only_resnet18_f0.50_s0 {'pd_acc': 0.5278, 'pd_f1': 0.5117, 'pd_prec': 0.5331, 'pd_rec': 0.5377}
+[20:55:59] E2_field_only_resnet18_f0.50_s1: 1135 train / 203 val field images
+[20:56:24]   saved E2_field_only_resnet18_f0.50_s1 {'pd_acc': 0.5437, 'pd_f1': 0.5296, 'pd_prec': 0.5927, 'pd_rec': 0.5462}
+[20:56:24] E2_field_only_resnet18_f0.50_s2: 1135 train / 203 val field images
+[20:56:48]   saved E2_field_only_resnet18_f0.50_s2 {'pd_acc': 0.4881, 'pd_f1': 0.4644, 'pd_prec': 0.4995, 'pd_rec': 0.4961}
+[20:56:48] E2_field_only_resnet18_f1.00_s0: 2269 train / 401 val field images
+[20:57:32]   saved E2_field_only_resnet18_f1.00_s0 {'pd_acc': 0.627, 'pd_f1': 0.6157, 'pd_prec': 0.6522, 'pd_rec': 0.6257}
+[20:57:32] E2_field_only_resnet18_f1.00_s1: 2269 train / 401 val field images
+[20:58:18]   saved E2_field_only_resnet18_f1.00_s1 {'pd_acc': 0.6032, 'pd_f1': 0.5991, 'pd_prec': 0.6293, 'pd_rec': 0.598}
+[20:58:18] E2_field_only_resnet18_f1.00_s2: 2269 train / 401 val field images
+[20:59:04]   saved E2_field_only_resnet18_f1.00_s2 {'pd_acc': 0.6468, 'pd_f1': 0.6426, 'pd_prec': 0.6817, 'pd_rec': 0.6573}
+[20:59:04] E3_pv_then_field_resnet18_f0.10_s0: 222 train / 44 val field images
+[20:59:11]   saved E3_pv_then_field_resnet18_f0.10_s0 {'pd_acc': 0.4444, 'pd_f1': 0.4142, 'pd_prec': 0.4656, 'pd_rec': 0.4421}
+[20:59:11] E3_pv_then_field_resnet18_f0.10_s1: 222 train / 44 val field images
+[20:59:19]   saved E3_pv_then_field_resnet18_f0.10_s1 {'pd_acc': 0.4563, 'pd_f1': 0.4341, 'pd_prec': 0.4788, 'pd_rec': 0.4469}
+[20:59:19] E3_pv_then_field_resnet18_f0.10_s2: 222 train / 44 val field images
+[20:59:26]   saved E3_pv_then_field_resnet18_f0.10_s2 {'pd_acc': 0.4325, 'pd_f1': 0.4117, 'pd_prec': 0.4615, 'pd_rec': 0.4286}
+[20:59:26] E3_pv_then_field_resnet18_f0.25_s0: 567 train / 102 val field images
+[20:59:40]   saved E3_pv_then_field_resnet18_f0.25_s0 {'pd_acc': 0.4762, 'pd_f1': 0.4591, 'pd_prec': 0.4734, 'pd_rec': 0.4799}
+[20:59:40] E3_pv_then_field_resnet18_f0.25_s1: 567 train / 102 val field images
+[20:59:53]   saved E3_pv_then_field_resnet18_f0.25_s1 {'pd_acc': 0.4921, 'pd_f1': 0.4765, 'pd_prec': 0.5362, 'pd_rec': 0.491}
+[20:59:53] E3_pv_then_field_resnet18_f0.25_s2: 567 train / 102 val field images
+[21:00:07]   saved E3_pv_then_field_resnet18_f0.25_s2 {'pd_acc': 0.4921, 'pd_f1': 0.4717, 'pd_prec': 0.4853, 'pd_rec': 0.494}
+[21:00:07] E3_pv_then_field_resnet18_f0.50_s0: 1135 train / 203 val field images
+[21:00:31]   saved E3_pv_then_field_resnet18_f0.50_s0 {'pd_acc': 0.5635, 'pd_f1': 0.5581, 'pd_prec': 0.5701, 'pd_rec': 0.576}
+[21:00:31] E3_pv_then_field_resnet18_f0.50_s1: 1135 train / 203 val field images
+[21:00:55]   saved E3_pv_then_field_resnet18_f0.50_s1 {'pd_acc': 0.5794, 'pd_f1': 0.5732, 'pd_prec': 0.63, 'pd_rec': 0.5797}
+[21:00:55] E3_pv_then_field_resnet18_f0.50_s2: 1135 train / 203 val field images
+[21:01:19]   saved E3_pv_then_field_resnet18_f0.50_s2 {'pd_acc': 0.5476, 'pd_f1': 0.5417, 'pd_prec': 0.5644, 'pd_rec': 0.555}
+[21:01:19] E3_pv_then_field_resnet18_f1.00_s0: 2269 train / 401 val field images
+[21:02:04]   saved E3_pv_then_field_resnet18_f1.00_s0 {'pd_acc': 0.631, 'pd_f1': 0.6263, 'pd_prec': 0.6581, 'pd_rec': 0.6324}
+[21:02:04] E3_pv_then_field_resnet18_f1.00_s1: 2269 train / 401 val field images
+[21:02:48]   saved E3_pv_then_field_resnet18_f1.00_s1 {'pd_acc': 0.6111, 'pd_f1': 0.6161, 'pd_prec': 0.6746, 'pd_rec': 0.6115}
+[21:02:48] E3_pv_then_field_resnet18_f1.00_s2: 2269 train / 401 val field images
+[21:03:33]   saved E3_pv_then_field_resnet18_f1.00_s2 {'pd_acc': 0.5992, 'pd_f1': 0.5912, 'pd_prec': 0.6217, 'pd_rec': 0.6004}
+                                 pd_f1          pd_acc         pdclean_f1           pv_f1        
+                                  mean     std    mean     std       mean     std    mean     std
+setting          model    frac                                                                   
+E1_zeroshot      resnet18 0.00  0.2669  0.0180  0.2976  0.0159     0.2606  0.0190  0.9858  0.0005
+E2_field_only    resnet18 0.10  0.1218  0.0247  0.2063  0.0325     0.1190  0.0249  0.0305  0.0192
+                          0.25  0.3371  0.0097  0.3862  0.0023     0.3353  0.0123  0.1132  0.0115
+                          0.50  0.5019  0.0337  0.5198  0.0286     0.5042  0.0365  0.1655  0.0144
+                          1.00  0.6191  0.0219  0.6257  0.0219     0.6177  0.0219  0.1989  0.0044
+E3_pv_then_field resnet18 0.10  0.4200  0.0123  0.4444  0.0119     0.4278  0.0165  0.8745  0.0258
+                          0.25  0.4691  0.0090  0.4868  0.0092     0.4685  0.0134  0.8079  0.0407
+                          0.50  0.5577  0.0157  0.5635  0.0159     0.5619  0.0168  0.6649  0.0837
+                          1.00  0.6112  0.0180  0.6138  0.0160     0.6101  0.0190  0.5867  0.0717
+[21:03:33] done -> /Research/Plant/results_field
+[02:43:49] device: cuda NVIDIA GeForce RTX 5070 | batch 64 | mem cap none
+[02:43:49] PlantVillage: 54305 images | train 9229 val 1629 test 10858
+[02:44:00] PlantDoc test images that duplicate a training image: 13 / 252
+[02:44:00] PlantDoc: train 2670 (28 classes), test 252 (27 classes)
+[02:44:00] caching images ...
+[02:44:02]   PV train: 2000/9229
+[02:44:04]   PV train: 4000/9229
+[02:44:06]   PV train: 6000/9229
+[02:44:08]   PV train: 8000/9229
+[02:44:09]   PV train: 9229 images in 9s
+[02:44:11]   PV val: 1629 images in 1s
+[02:44:12]   PV test: 2000/10858
+[02:44:13]   PV test: 4000/10858
+[02:44:15]   PV test: 6000/10858
+[02:44:19]   PV test: 8000/10858
+[02:44:21]   PV test: 10000/10858
+[02:44:22]   PV test: 10858 images in 12s
+[02:44:34]   PlantDoc train: 2000/2670
+[02:44:38]   PlantDoc train: 2670 images in 15s
+[02:44:39]   PlantDoc test: 252 images in 2s
+[02:44:40] training PlantVillage base model convnext_tiny seed 0
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[02:48:14]   saved E1_convnext_tiny_s0 {'pd_acc': 0.4048, 'pd_f1': 0.3783, 'pd_prec': 0.4507, 'pd_rec': 0.3981}
+[02:48:14] training PlantVillage base model convnext_tiny seed 1
+[02:51:47]   saved E1_convnext_tiny_s1 {'pd_acc': 0.369, 'pd_f1': 0.3409, 'pd_prec': 0.4157, 'pd_rec': 0.3784}
+[02:51:47] training PlantVillage base model convnext_tiny seed 2
+[02:55:19]   saved E1_convnext_tiny_s2 {'pd_acc': 0.381, 'pd_f1': 0.3651, 'pd_prec': 0.4542, 'pd_rec': 0.3849}
+[02:55:19] E2_field_only_convnext_tiny_f0.10_s0: 222 train / 44 val field images
+[02:55:30]   saved E2_field_only_convnext_tiny_f0.10_s0 {'pd_acc': 0.5159, 'pd_f1': 0.4741, 'pd_prec': 0.5272, 'pd_rec': 0.5}
+[02:55:30] E2_field_only_convnext_tiny_f0.10_s1: 222 train / 44 val field images
+[02:55:40]   saved E2_field_only_convnext_tiny_f0.10_s1 {'pd_acc': 0.5238, 'pd_f1': 0.482, 'pd_prec': 0.5044, 'pd_rec': 0.5131}
+[02:55:40] E2_field_only_convnext_tiny_f0.10_s2: 222 train / 44 val field images
+[02:55:50]   saved E2_field_only_convnext_tiny_f0.10_s2 {'pd_acc': 0.5357, 'pd_f1': 0.5024, 'pd_prec': 0.5069, 'pd_rec': 0.5247}
+[02:55:50] E2_field_only_convnext_tiny_f0.25_s0: 567 train / 102 val field images
+[02:56:08]   saved E2_field_only_convnext_tiny_f0.25_s0 {'pd_acc': 0.5833, 'pd_f1': 0.577, 'pd_prec': 0.6112, 'pd_rec': 0.5822}
+[02:56:08] E2_field_only_convnext_tiny_f0.25_s1: 567 train / 102 val field images
+[02:56:26]   saved E2_field_only_convnext_tiny_f0.25_s1 {'pd_acc': 0.619, 'pd_f1': 0.621, 'pd_prec': 0.6554, 'pd_rec': 0.6204}
+[02:56:26] E2_field_only_convnext_tiny_f0.25_s2: 567 train / 102 val field images
+[02:56:43]   saved E2_field_only_convnext_tiny_f0.25_s2 {'pd_acc': 0.5714, 'pd_f1': 0.5668, 'pd_prec': 0.6049, 'pd_rec': 0.5786}
+[02:56:43] E2_field_only_convnext_tiny_f0.50_s0: 1135 train / 203 val field images
+[02:57:14]   saved E2_field_only_convnext_tiny_f0.50_s0 {'pd_acc': 0.6349, 'pd_f1': 0.6311, 'pd_prec': 0.6577, 'pd_rec': 0.632}
+[02:57:14] E2_field_only_convnext_tiny_f0.50_s1: 1135 train / 203 val field images
+[02:57:44]   saved E2_field_only_convnext_tiny_f0.50_s1 {'pd_acc': 0.6984, 'pd_f1': 0.6813, 'pd_prec': 0.7068, 'pd_rec': 0.6885}
+[02:57:44] E2_field_only_convnext_tiny_f0.50_s2: 1135 train / 203 val field images
+[02:58:15]   saved E2_field_only_convnext_tiny_f0.50_s2 {'pd_acc': 0.6389, 'pd_f1': 0.6231, 'pd_prec': 0.654, 'pd_rec': 0.6365}
+[02:58:15] E2_field_only_convnext_tiny_f1.00_s0: 2269 train / 401 val field images
+[02:59:11]   saved E2_field_only_convnext_tiny_f1.00_s0 {'pd_acc': 0.6984, 'pd_f1': 0.694, 'pd_prec': 0.7277, 'pd_rec': 0.6893}
+[02:59:11] E2_field_only_convnext_tiny_f1.00_s1: 2269 train / 401 val field images
+[03:00:07]   saved E2_field_only_convnext_tiny_f1.00_s1 {'pd_acc': 0.6825, 'pd_f1': 0.6793, 'pd_prec': 0.7027, 'pd_rec': 0.6841}
+[03:00:07] E2_field_only_convnext_tiny_f1.00_s2: 2269 train / 401 val field images
+[03:01:04]   saved E2_field_only_convnext_tiny_f1.00_s2 {'pd_acc': 0.6746, 'pd_f1': 0.6774, 'pd_prec': 0.705, 'pd_rec': 0.68}
+[03:01:04] E3_pv_then_field_convnext_tiny_f0.10_s0: 222 train / 44 val field images
+[03:01:14]   saved E3_pv_then_field_convnext_tiny_f0.10_s0 {'pd_acc': 0.5873, 'pd_f1': 0.5618, 'pd_prec': 0.5897, 'pd_rec': 0.5838}
+[03:01:14] E3_pv_then_field_convnext_tiny_f0.10_s1: 222 train / 44 val field images
+[03:01:24]   saved E3_pv_then_field_convnext_tiny_f0.10_s1 {'pd_acc': 0.6111, 'pd_f1': 0.5852, 'pd_prec': 0.6143, 'pd_rec': 0.6095}
+[03:01:24] E3_pv_then_field_convnext_tiny_f0.10_s2: 222 train / 44 val field images
+[03:01:34]   saved E3_pv_then_field_convnext_tiny_f0.10_s2 {'pd_acc': 0.5754, 'pd_f1': 0.5359, 'pd_prec': 0.5801, 'pd_rec': 0.5731}
+[03:01:34] E3_pv_then_field_convnext_tiny_f0.25_s0: 567 train / 102 val field images
+[03:01:51]   saved E3_pv_then_field_convnext_tiny_f0.25_s0 {'pd_acc': 0.6468, 'pd_f1': 0.6421, 'pd_prec': 0.6725, 'pd_rec': 0.6465}
+[03:01:51] E3_pv_then_field_convnext_tiny_f0.25_s1: 567 train / 102 val field images
+[03:02:08]   saved E3_pv_then_field_convnext_tiny_f0.25_s1 {'pd_acc': 0.6071, 'pd_f1': 0.6044, 'pd_prec': 0.6444, 'pd_rec': 0.6145}
+[03:02:08] E3_pv_then_field_convnext_tiny_f0.25_s2: 567 train / 102 val field images
+[03:02:25]   saved E3_pv_then_field_convnext_tiny_f0.25_s2 {'pd_acc': 0.6151, 'pd_f1': 0.6082, 'pd_prec': 0.6512, 'pd_rec': 0.6249}
+[03:02:25] E3_pv_then_field_convnext_tiny_f0.50_s0: 1135 train / 203 val field images
+[03:02:55]   saved E3_pv_then_field_convnext_tiny_f0.50_s0 {'pd_acc': 0.6468, 'pd_f1': 0.6319, 'pd_prec': 0.662, 'pd_rec': 0.6445}
+[03:02:55] E3_pv_then_field_convnext_tiny_f0.50_s1: 1135 train / 203 val field images
+[03:03:26]   saved E3_pv_then_field_convnext_tiny_f0.50_s1 {'pd_acc': 0.6825, 'pd_f1': 0.6693, 'pd_prec': 0.713, 'pd_rec': 0.6823}
+[03:03:26] E3_pv_then_field_convnext_tiny_f0.50_s2: 1135 train / 203 val field images
+[03:03:56]   saved E3_pv_then_field_convnext_tiny_f0.50_s2 {'pd_acc': 0.6429, 'pd_f1': 0.6275, 'pd_prec': 0.6379, 'pd_rec': 0.6423}
+[03:03:56] E3_pv_then_field_convnext_tiny_f1.00_s0: 2269 train / 401 val field images
+[03:04:52]   saved E3_pv_then_field_convnext_tiny_f1.00_s0 {'pd_acc': 0.6667, 'pd_f1': 0.6767, 'pd_prec': 0.6999, 'pd_rec': 0.6743}
+[03:04:52] E3_pv_then_field_convnext_tiny_f1.00_s1: 2269 train / 401 val field images
+[03:05:47]   saved E3_pv_then_field_convnext_tiny_f1.00_s1 {'pd_acc': 0.6905, 'pd_f1': 0.6843, 'pd_prec': 0.712, 'pd_rec': 0.6969}
+[03:05:48] E3_pv_then_field_convnext_tiny_f1.00_s2: 2269 train / 401 val field images
+[03:06:43]   saved E3_pv_then_field_convnext_tiny_f1.00_s2 {'pd_acc': 0.6786, 'pd_f1': 0.6795, 'pd_prec': 0.716, 'pd_rec': 0.6843}
+                                      pd_f1          pd_acc         pdclean_f1           pv_f1        
+                                       mean     std    mean     std       mean     std    mean     std
+setting          model         frac                                                                   
+E1_zeroshot      convnext_tiny 0.00  0.3614  0.0190  0.3849  0.0182     0.3607  0.0189  0.9902  0.0009
+                 resnet18      0.00  0.2669  0.0180  0.2976  0.0159     0.2606  0.0190  0.9858  0.0005
+E2_field_only    convnext_tiny 0.10  0.4862  0.0146  0.5251  0.0100     0.4898  0.0182  0.2024  0.0351
+                               0.25  0.5883  0.0288  0.5913  0.0248     0.5903  0.0275  0.2672  0.0031
+                               0.50  0.6452  0.0316  0.6574  0.0356     0.6485  0.0330  0.2563  0.0158
+                               1.00  0.6836  0.0091  0.6852  0.0121     0.6876  0.0096  0.3064  0.0245
+                 resnet18      0.10  0.1218  0.0247  0.2063  0.0325     0.1190  0.0249  0.0305  0.0192
+                               0.25  0.3371  0.0097  0.3862  0.0023     0.3353  0.0123  0.1132  0.0115
+                               0.50  0.5019  0.0337  0.5198  0.0286     0.5042  0.0365  0.1655  0.0144
+                               1.00  0.6191  0.0219  0.6257  0.0219     0.6177  0.0219  0.1989  0.0044
+E3_pv_then_field convnext_tiny 0.10  0.5610  0.0247  0.5913  0.0182     0.5681  0.0293  0.8828  0.0420
+                               0.25  0.6182  0.0208  0.6230  0.0210     0.6191  0.0206  0.8442  0.0252
+                               0.50  0.6429  0.0230  0.6574  0.0219     0.6442  0.0244  0.8734  0.0212
+                               1.00  0.6802  0.0039  0.6786  0.0119     0.6824  0.0072  0.9044  0.0233
+                 resnet18      0.10  0.4200  0.0123  0.4444  0.0119     0.4278  0.0165  0.8745  0.0258
+                               0.25  0.4691  0.0090  0.4868  0.0092     0.4685  0.0134  0.8079  0.0407
+                               0.50  0.5577  0.0157  0.5635  0.0159     0.5619  0.0168  0.6649  0.0837
+                               1.00  0.6112  0.0180  0.6138  0.0160     0.6101  0.0190  0.5867  0.0717
+[03:06:43] done -> /Research/Plant/results_field

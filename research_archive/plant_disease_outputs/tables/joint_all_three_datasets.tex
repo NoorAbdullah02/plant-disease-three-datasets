@@ -1,0 +1,14 @@
+\begin{table}[t]
+\caption{One ConvNeXt-Small (ImageNet-12k, 288 px, 25 epochs, flip test-time augmentation, ensemble of three seeds) trained jointly on the training splits of all three datasets with a merged label space of 43 classes (38 PlantVillage + 5 coffee), evaluated on the three held-out test sets.}
+\label{tab:jointall}
+\centering\footnotesize
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Test set & Macro-F1 (\%) & Accuracy (\%) \\
+\midrule
+PlantVillage (10,858 images) & 99.33 & 99.57 \\
+Plant Pathology 2020 (345) & 98.80 & 98.84 \\
+BRACOL coffee (268) & 91.55 & 93.66 \\
+\bottomrule
+\end{tabular}
+\end{table}

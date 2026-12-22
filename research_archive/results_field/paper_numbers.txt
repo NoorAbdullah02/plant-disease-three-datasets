@@ -1,0 +1,20 @@
+ResNet-18: zero-shot PlantDoc F1 26.7 (clean 26.1), PV F1 98.6
+ResNet-18 E2_field_only  10% (n=222): PlantDoc F1 12.2±2.5 | clean 11.9 | PV after fine-tuning 3.1
+ResNet-18 E2_field_only  25% (n=567): PlantDoc F1 33.7±1.0 | clean 33.5 | PV after fine-tuning 11.3
+ResNet-18 E2_field_only  50% (n=1135): PlantDoc F1 50.2±3.4 | clean 50.4 | PV after fine-tuning 16.6
+ResNet-18 E2_field_only 100% (n=2269): PlantDoc F1 61.9±2.2 | clean 61.8 | PV after fine-tuning 19.9
+ResNet-18 E3_pv_then_field  10% (n=222): PlantDoc F1 42.0±1.2 | clean 42.8 | PV after fine-tuning 87.5
+ResNet-18 E3_pv_then_field  25% (n=567): PlantDoc F1 46.9±0.9 | clean 46.9 | PV after fine-tuning 80.8
+ResNet-18 E3_pv_then_field  50% (n=1135): PlantDoc F1 55.8±1.6 | clean 56.2 | PV after fine-tuning 66.5
+ResNet-18 E3_pv_then_field 100% (n=2269): PlantDoc F1 61.1±1.8 | clean 61.0 | PV after fine-tuning 58.7
+  -> ResNet-18: field fine-tuning lifts PlantDoc F1 by +34.4 points; PV pre-training adds -0.8 points over ImageNet only; PV F1 falls from 98.6 to 58.7 after fine-tuning
+ConvNeXt-T: zero-shot PlantDoc F1 36.1 (clean 36.1), PV F1 99.0
+ConvNeXt-T E2_field_only  10% (n=222): PlantDoc F1 48.6±1.5 | clean 49.0 | PV after fine-tuning 20.2
+ConvNeXt-T E2_field_only  25% (n=567): PlantDoc F1 58.8±2.9 | clean 59.0 | PV after fine-tuning 26.7
+ConvNeXt-T E2_field_only  50% (n=1135): PlantDoc F1 64.5±3.2 | clean 64.8 | PV after fine-tuning 25.6
+ConvNeXt-T E2_field_only 100% (n=2269): PlantDoc F1 68.4±0.9 | clean 68.8 | PV after fine-tuning 30.6
+ConvNeXt-T E3_pv_then_field  10% (n=222): PlantDoc F1 56.1±2.5 | clean 56.8 | PV after fine-tuning 88.3
+ConvNeXt-T E3_pv_then_field  25% (n=567): PlantDoc F1 61.8±2.1 | clean 61.9 | PV after fine-tuning 84.4
+ConvNeXt-T E3_pv_then_field  50% (n=1135): PlantDoc F1 64.3±2.3 | clean 64.4 | PV after fine-tuning 87.3
+ConvNeXt-T E3_pv_then_field 100% (n=2269): PlantDoc F1 68.0±0.4 | clean 68.2 | PV after fine-tuning 90.4
+  -> ConvNeXt-T: field fine-tuning lifts PlantDoc F1 by +31.9 points; PV pre-training adds -0.3 points over ImageNet only; PV F1 falls from 99.0 to 90.4 after fine-tuning

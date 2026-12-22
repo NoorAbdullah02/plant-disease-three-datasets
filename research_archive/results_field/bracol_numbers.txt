@@ -1,0 +1,9 @@
+ResNet-18      90 images: ImageNet init 22.85 | PlantVillage init 33.82 | gain +10.96
+ResNet-18     227 images: ImageNet init 39.92 | PlantVillage init 69.78 | gain +29.86
+ResNet-18     455 images: ImageNet init 64.43 | PlantVillage init 84.62 | gain +20.20
+ResNet-18     913 images: ImageNet init 85.94 | PlantVillage init 88.24 | gain +2.30
+ConvNeXt-T     90 images: ImageNet init 51.91 | PlantVillage init 78.08 | gain +26.17
+ConvNeXt-T    227 images: ImageNet init 83.19 | PlantVillage init 86.31 | gain +3.11
+ConvNeXt-T    455 images: ImageNet init 89.37 | PlantVillage init 88.09 | gain -1.28
+ConvNeXt-T    913 images: ImageNet init 88.83 | PlantVillage init 89.75 | gain +0.91
+best single run: B2_pv_backbone_convnext_tiny_f1.00_s2 -> F1 91.41, accuracy 93.28

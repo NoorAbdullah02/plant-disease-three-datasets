@@ -1,0 +1,4 @@
+PlantDoc / ResNet-18: zero-shot 26.7 | 222 imgs: PV-init 42.0 vs IN-init 12.2 (gain from PV pre-training +29.8) | full (2269): PV-init 61.1 vs IN-init 61.9 | PV test F1 after full fine-tuning 58.7
+PlantDoc / ConvNeXt-T: zero-shot 36.1 | 222 imgs: PV-init 56.1 vs IN-init 48.6 (gain from PV pre-training +7.5) | full (2269): PV-init 68.0 vs IN-init 68.4 | PV test F1 after full fine-tuning 90.4
+Plant Pathology 2020 / ResNet-18: zero-shot 60.4 | 117 imgs: PV-init 92.4 vs IN-init 73.8 (gain from PV pre-training +18.6) | full (1177): PV-init 97.4 vs IN-init 97.4 | PV test F1 after full fine-tuning 30.1
+Plant Pathology 2020 / ConvNeXt-T: zero-shot 66.6 | 117 imgs: PV-init 91.8 vs IN-init 76.8 (gain from PV pre-training +15.0) | full (1177): PV-init 97.8 vs IN-init 97.4 | PV test F1 after full fine-tuning 3.2

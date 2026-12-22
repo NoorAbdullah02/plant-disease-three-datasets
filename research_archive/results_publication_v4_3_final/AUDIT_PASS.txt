@@ -1,0 +1,5 @@
+PUBLICATION AUDIT GATE PASSED
+protocol=publication_master_v4_3_npz_unicode_leafid
+signature=4a75ca08a64af093
+split_fingerprint=d04b93f73ba3f686
+time_utc=2026-09-24T22:14:30Z

@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\caption{Architecture comparison on the PlantVillage test set (10{,}858 images; 20\% of the data used for training). Mean $\pm$ std over three seeds; precision, recall and F1 are macro-averaged. Latency: batch size 1, FP32; throughput: batch size 128, BF16.}
+\label{tab:arch}
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llcccc rrrr@{}}
+\toprule
+Model & Pre-training & Accuracy (\%) & Precision (\%) & Recall (\%) & Macro-F1 (\%) & Params (M) & GMACs & Latency (ms) & Throughput (img/s) \\
+\midrule
+ResNet-18 \cite{he2016deep} & IN-1k & 98.58$\pm$0.05 & 98.21$\pm$0.01 & 97.91$\pm$0.08 & 98.03$\pm$0.05 & 11.2 & 1.81 & 0.86 & 7,937 \\
+ResNet-50 \cite{he2016deep} & IN-1k & 98.87$\pm$0.00 & 98.56$\pm$0.02 & 98.30$\pm$0.05 & 98.41$\pm$0.04 & 23.6 & 4.09 & 1.66 & 2,773 \\
+MobileNetV3-L \cite{howard2019searching} & IN-1k & 98.51$\pm$0.21 & 97.95$\pm$0.27 & 97.86$\pm$0.47 & 97.88$\pm$0.39 & 4.2 & 0.22 & 1.82 & 11,655 \\
+EfficientNet-B0 \cite{tan2019efficientnet} & IN-1k & 98.89$\pm$0.06 & 98.60$\pm$0.11 & 98.38$\pm$0.18 & 98.47$\pm$0.11 & 4.1 & 0.38 & 2.32 & 6,679 \\
+ConvNeXt-T \cite{liu2022convnet} & IN-12k $\rightarrow$ 1k & 99.33$\pm$0.05 & 99.01$\pm$0.07 & 98.96$\pm$0.03 & 98.97$\pm$0.04 & 27.9 & 4.45 & 1.65 & 2,119 \\
+ViT-S/16 \cite{dosovitskiy2021image} & IN-21k $\rightarrow$ 1k & 99.23$\pm$0.16 & 99.04$\pm$0.26 & 98.69$\pm$0.12 & 98.85$\pm$0.19 & 21.7 & 4.24 & 1.43 & 3,852 \\
+\bottomrule
+\end{tabular}}
+\end{table*}

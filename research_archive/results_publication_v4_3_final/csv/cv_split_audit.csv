@@ -1,0 +1,6 @@
+fold,outer_cv_seed,inner_split_method,n_inner_train,n_inner_val,n_outer_test,inner_train_classes,inner_val_classes,outer_test_classes,inner_val_class_coverage,inner_val_missing_classes,inner_train_hash,inner_val_hash,outer_test_hash
+1,42,repeated_stratified_group_kfold_5,27805,6951,8690,38,38,38,1.0,,e73a6fed72,3dfa5d19ab,dd6ba42664
+2,42,repeated_stratified_group_kfold_5,27806,6951,8689,38,38,38,1.0,,bdd71813de,a1bf9584a0,f22382eadf
+3,42,repeated_stratified_group_kfold_5,27803,6954,8689,38,38,38,1.0,,9215cee942,05cbcc338c,5f5c786095
+4,42,repeated_stratified_group_kfold_5,27804,6953,8689,38,38,38,1.0,,786a6dccac,ac28f72ac7,bdc0b19f49
+5,42,repeated_stratified_group_kfold_5,27806,6951,8689,38,38,38,1.0,,70c623726a,353d51ddfb,22052c2952

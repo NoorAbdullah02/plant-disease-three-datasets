@@ -1,0 +1,3 @@
+model,pretrained_weights
+resnet18,resnet18.a1_in1k
+mobilenetv3_large_100,mobilenetv3_large_100.ra_in1k

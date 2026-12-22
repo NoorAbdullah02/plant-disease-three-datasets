@@ -1,0 +1,3 @@
+model,params_m,gmacs,latency_ms,throughput,train_min
+ResNet-18,11.20,1.81,0.88,7758,0.1
+MobileNetV3-L,4.25,0.22,1.86,11688,0.3

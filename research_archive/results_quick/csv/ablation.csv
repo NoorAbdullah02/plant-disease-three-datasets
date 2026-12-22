@@ -1,0 +1,4 @@
+ablation,setting,pv_color_f1_mean,pv_segmented_f1_mean,PlantDoc_f1_mean,PlantPath2020_f1_mean,pv_color_f1_std,pv_segmented_f1_std,PlantDoc_f1_std,PlantPath2020_f1_std
+A0,Baseline (full setting),0.057184914838313415,,0.03313526709385052,0.2152263667425968,,,,
+A1,No ImageNet pre-training,0.02167678142897692,,0.010724505997031024,0.15970695970695972,,,,
+A7,Segmented (background-removed) input,0.034525380433792364,0.06819779734911129,0.027557946799902904,0.280287960594866,,,,

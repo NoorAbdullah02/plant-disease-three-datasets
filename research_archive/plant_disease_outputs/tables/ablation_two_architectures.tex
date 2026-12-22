@@ -1,0 +1,25 @@
+\begin{table*}[t]
+\caption{Ablation study repeated on two architectures (macro-F1, \%, mean $\pm$ std over three seeds, 15 epochs). Each row changes one component of the baseline A0. PV-color / PV-segm.: PlantVillage test set in its original and background-removed form (the same leaves). PP2020: Plant Pathology 2020 without fine-tuning.}
+\label{tab:ablation}
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}ll ccc ccc@{}}
+\toprule
+ & & \multicolumn{3}{c}{ResNet-18} & \multicolumn{3}{c}{ConvNeXt-T} \\
+\cmidrule(lr){3-5}\cmidrule(l){6-8}
+ID & Setting & PV-color & PV-segm. & PP2020 & PV-color & PV-segm. & PP2020 \\
+\midrule
+A0 & Baseline (ImageNet init., full fine-tuning, default augmentation, 224 px) & 98.03$\pm$0.05 & 77.89$\pm$18.69 & 57.60$\pm$3.26 & 99.02$\pm$0.09 & 90.59$\pm$2.18 & 67.65$\pm$9.06 \\
+\midrule
+A1 & No ImageNet pre-training (random initialization) & 90.72$\pm$0.18 & 8.88$\pm$0.13 & 30.33$\pm$1.63 & 71.23$\pm$0.30 & 4.20$\pm$0.20 & 24.76$\pm$0.71 \\
+A2 & Frozen backbone (linear probe) & 81.47$\pm$0.28 & 60.47$\pm$0.25 & 18.31$\pm$0.24 & 96.13$\pm$0.05 & 86.47$\pm$0.28 & 59.75$\pm$1.69 \\
+A3 & No data augmentation & 97.62$\pm$0.04 & 81.37$\pm$11.26 & 55.80$\pm$7.27 & 98.91$\pm$0.24 & 82.71$\pm$4.48 & 71.81$\pm$8.23 \\
+A4 & Horizontal flip only & 98.14$\pm$0.07 & 76.33$\pm$15.95 & 55.99$\pm$3.77 & 99.09$\pm$0.11 & 83.77$\pm$6.09 & 58.78$\pm$8.40 \\
+A5 & Flip + rotation (no color jitter) & 98.06$\pm$0.17 & 74.89$\pm$21.57 & 54.30$\pm$1.61 & 99.02$\pm$0.13 & 88.70$\pm$4.69 & 66.09$\pm$8.31 \\
+A6 & Strong augmentation ($+$ vertical flip, $\pm30^\circ$, jitter $\pm30\%$, random resized crop) & 97.31$\pm$0.44 & 84.29$\pm$4.02 & 59.51$\pm$7.23 & 98.87$\pm$0.20 & 90.93$\pm$1.62 & 69.93$\pm$4.33 \\
+A7 & Trained on segmented (background-removed) images & 79.57$\pm$1.62 & 97.26$\pm$0.36 & 45.84$\pm$2.09 & 95.48$\pm$1.05 & 98.46$\pm$0.20 & 50.04$\pm$7.79 \\
+A8 & Input resolution 128 px & 96.69$\pm$0.13 & 70.69$\pm$20.03 & 59.16$\pm$3.48 & 98.89$\pm$0.11 & 83.91$\pm$3.43 & 64.56$\pm$8.24 \\
+A9 & Label smoothing 0.1 \cite{szegedy2016rethinking} & 97.99$\pm$0.08 & 79.50$\pm$13.07 & 65.19$\pm$3.01 & 99.18$\pm$0.06 & 87.31$\pm$7.19 & 63.52$\pm$10.61 \\
+\bottomrule
+\end{tabular}}
+\end{table*}

@@ -1,0 +1,20 @@
+\begin{table}[t]
+\caption{Zero-shot transfer: models trained on PlantVillage only, tested on the orchard photographs of Plant Pathology 2020 without any fine-tuning (1{,}730 images, three classes; chance accuracy 33.3\%). Mean $\pm$ std over three seeds.}
+\label{tab:zeroshot}
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lccc@{}}
+\toprule
+ & PlantVillage & \multicolumn{2}{c}{Plant Pathology 2020} \\
+\cmidrule(lr){2-2}\cmidrule(l){3-4}
+Model & Macro-F1 & Accuracy & Macro-F1 \\
+\midrule
+ResNet-18 & 98.03$\pm$0.05 & 58.92$\pm$2.53 & 57.60$\pm$3.26 \\
+ResNet-50 & 98.41$\pm$0.04 & 59.60$\pm$11.33 & 57.88$\pm$12.74 \\
+MobileNetV3-L & 97.88$\pm$0.39 & 60.89$\pm$6.35 & 60.69$\pm$6.28 \\
+EfficientNet-B0 & 98.47$\pm$0.11 & 53.29$\pm$2.84 & 52.15$\pm$3.00 \\
+ConvNeXt-T & 98.97$\pm$0.04 & 67.53$\pm$5.29 & 66.88$\pm$6.27 \\
+ViT-S/16 & 98.85$\pm$0.19 & 66.92$\pm$5.59 & 65.92$\pm$6.44 \\
+\bottomrule
+\end{tabular}}
+\end{table}

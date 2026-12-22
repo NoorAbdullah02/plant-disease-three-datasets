@@ -1,0 +1,15 @@
+python=3.12.14
+torch=2.13.0+cu132
+cuda_build=13.2
+timm=1.0.30
+numpy=2.5.2
+pandas=2.3.3
+sklearn=1.9.1
+scipy=1.18.1
+matplotlib=3.11.2
+pillow=12.3.0
+gpu=NVIDIA GeForce RTX 5070
+protocol=publication_master_v4_3_npz_unicode_leafid
+signature=4a75ca08a64af093
+split_fingerprint=d04b93f73ba3f686
+nvidia_driver=595.91.07

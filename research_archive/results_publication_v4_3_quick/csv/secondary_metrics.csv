@@ -1,0 +1,3 @@
+model,test_auc_macro_ovr_mean,test_top3_acc_mean,test_kappa_mean,test_auc_macro_ovr_std,test_top3_acc_std,test_kappa_std
+resnet18,0.5683949990255902,0.1552511415525114,0.01845002393281403,,,
+mobilenetv3_large_100,0.7757172242134062,0.54337899543379,0.30592567793773007,,,

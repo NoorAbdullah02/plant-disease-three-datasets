@@ -1,0 +1,171 @@
+[15:04:36] device: cuda | batch 16 | models ['resnet18']
+[15:04:36] Plant Pathology 2020: 1730 images, 3 classes | test 345
+[15:04:36] caching images ...
+[15:04:38]   PV train: 2000/9229
+[15:04:39]   PV train: 4000/9229
+[15:04:41]   PV train: 6000/9229
+[15:04:44]   PV train: 8000/9229
+[15:04:46]   PV train: 9229 images in 10s
+[15:04:47]   PV val: 1629 images in 1s
+[15:04:49]   PV test: 2000/10858
+[15:04:51]   PV test: 4000/10858
+[15:04:53]   PV test: 6000/10858
+[15:04:56]   PV test: 8000/10858
+[15:04:58]   PV test: 10000/10858
+[15:04:59]   PV test: 10858 images in 12s
+[15:05:10]   Plant Pathology 2020: 1730 images in 10s
+[15:05:14]   saved F1_resnet18_s0 pp_f1 0.736 pv_f1 0.986
+[15:05:17]   saved F1_resnet18_s1 pp_f1 0.576 pv_f1 0.985
+[15:05:21]   saved F1_resnet18_s2 pp_f1 0.500 pv_f1 0.986
+[15:05:21] F2_field_only_resnet18_f0.10_s0: 117 train / 21 val orchard images
+[15:05:27]   saved F2_field_only_resnet18_f0.10_s0 pp_f1 0.766 pv_f1 0.004
+[15:05:27] F2_field_only_resnet18_f0.10_s1: 117 train / 21 val orchard images
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[15:05:33]   saved F2_field_only_resnet18_f0.10_s1 pp_f1 0.721 pv_f1 0.004
+[15:05:33] F2_field_only_resnet18_f0.10_s2: 117 train / 21 val orchard images
+[15:05:39]   saved F2_field_only_resnet18_f0.10_s2 pp_f1 0.728 pv_f1 0.003
+[15:05:39] F2_field_only_resnet18_f0.25_s0: 293 train / 52 val orchard images
+[15:05:48]   saved F2_field_only_resnet18_f0.25_s0 pp_f1 0.929 pv_f1 0.005
+[15:05:48] F2_field_only_resnet18_f0.25_s1: 293 train / 52 val orchard images
+[15:05:57]   saved F2_field_only_resnet18_f0.25_s1 pp_f1 0.920 pv_f1 0.007
+[15:05:57] F2_field_only_resnet18_f0.25_s2: 293 train / 52 val orchard images
+[15:06:06]   saved F2_field_only_resnet18_f0.25_s2 pp_f1 0.932 pv_f1 0.005
+[15:06:06] F2_field_only_resnet18_f0.50_s0: 588 train / 104 val orchard images
+[15:06:20]   saved F2_field_only_resnet18_f0.50_s0 pp_f1 0.958 pv_f1 0.005
+[15:06:20] F2_field_only_resnet18_f0.50_s1: 588 train / 104 val orchard images
+[15:06:35]   saved F2_field_only_resnet18_f0.50_s1 pp_f1 0.964 pv_f1 0.007
+[15:06:35] F2_field_only_resnet18_f0.50_s2: 588 train / 104 val orchard images
+[15:06:49]   saved F2_field_only_resnet18_f0.50_s2 pp_f1 0.961 pv_f1 0.005
+[15:06:49] F2_field_only_resnet18_f1.00_s0: 1177 train / 208 val orchard images
+[15:07:14]   saved F2_field_only_resnet18_f1.00_s0 pp_f1 0.979 pv_f1 0.006
+[15:07:14] F2_field_only_resnet18_f1.00_s1: 1177 train / 208 val orchard images
+[15:07:39]   saved F2_field_only_resnet18_f1.00_s1 pp_f1 0.970 pv_f1 0.007
+[15:07:39] F2_field_only_resnet18_f1.00_s2: 1177 train / 208 val orchard images
+[15:08:04]   saved F2_field_only_resnet18_f1.00_s2 pp_f1 0.973 pv_f1 0.006
+[15:08:04] F3_pv_then_field_resnet18_f0.10_s0: 117 train / 21 val orchard images
+[15:08:10]   saved F3_pv_then_field_resnet18_f0.10_s0 pp_f1 0.917 pv_f1 0.573
+[15:08:10] F3_pv_then_field_resnet18_f0.10_s1: 117 train / 21 val orchard images
+[15:08:15]   saved F3_pv_then_field_resnet18_f0.10_s1 pp_f1 0.932 pv_f1 0.659
+[15:08:15] F3_pv_then_field_resnet18_f0.10_s2: 117 train / 21 val orchard images
+[15:08:21]   saved F3_pv_then_field_resnet18_f0.10_s2 pp_f1 0.923 pv_f1 0.613
+[15:08:21] F3_pv_then_field_resnet18_f0.25_s0: 293 train / 52 val orchard images
+[15:08:30]   saved F3_pv_then_field_resnet18_f0.25_s0 pp_f1 0.932 pv_f1 0.500
+[15:08:30] F3_pv_then_field_resnet18_f0.25_s1: 293 train / 52 val orchard images
+[15:08:39]   saved F3_pv_then_field_resnet18_f0.25_s1 pp_f1 0.952 pv_f1 0.539
+[15:08:39] F3_pv_then_field_resnet18_f0.25_s2: 293 train / 52 val orchard images
+[15:08:47]   saved F3_pv_then_field_resnet18_f0.25_s2 pp_f1 0.946 pv_f1 0.457
+[15:08:47] F3_pv_then_field_resnet18_f0.50_s0: 588 train / 104 val orchard images
+[15:09:01]   saved F3_pv_then_field_resnet18_f0.50_s0 pp_f1 0.967 pv_f1 0.364
+[15:09:01] F3_pv_then_field_resnet18_f0.50_s1: 588 train / 104 val orchard images
+[15:09:15]   saved F3_pv_then_field_resnet18_f0.50_s1 pp_f1 0.962 pv_f1 0.400
+[15:09:15] F3_pv_then_field_resnet18_f0.50_s2: 588 train / 104 val orchard images
+[15:09:29]   saved F3_pv_then_field_resnet18_f0.50_s2 pp_f1 0.973 pv_f1 0.329
+[15:09:29] F3_pv_then_field_resnet18_f1.00_s0: 1177 train / 208 val orchard images
+[15:09:54]   saved F3_pv_then_field_resnet18_f1.00_s0 pp_f1 0.985 pv_f1 0.241
+[15:09:54] F3_pv_then_field_resnet18_f1.00_s1: 1177 train / 208 val orchard images
+[15:10:19]   saved F3_pv_then_field_resnet18_f1.00_s1 pp_f1 0.964 pv_f1 0.390
+[15:10:19] F3_pv_then_field_resnet18_f1.00_s2: 1177 train / 208 val orchard images
+[15:10:44]   saved F3_pv_then_field_resnet18_f1.00_s2 pp_f1 0.973 pv_f1 0.272
+                                 pp_f1          pp_acc           pv_f1        
+                                  mean     std    mean     std    mean     std
+setting          model    frac                                                
+F1_zeroshot      resnet18 0.00  0.6042  0.1204  0.6193  0.1134  0.9858  0.0005
+F2_field_only    resnet18 0.10  0.7384  0.0239  0.7517  0.0275  0.0037  0.0005
+                          0.25  0.9270  0.0061  0.9285  0.0060  0.0054  0.0011
+                          0.50  0.9611  0.0032  0.9623  0.0029  0.0054  0.0012
+                          1.00  0.9741  0.0045  0.9749  0.0044  0.0066  0.0007
+F3_pv_then_field resnet18 0.10  0.9243  0.0077  0.9256  0.0073  0.6151  0.0431
+                          0.25  0.9437  0.0102  0.9449  0.0105  0.4987  0.0407
+                          0.50  0.9673  0.0058  0.9681  0.0058  0.3641  0.0356
+                          1.00  0.9742  0.0104  0.9749  0.0102  0.3010  0.0786
+[15:10:44] done -> /Research/Plant/results_field/runs_pp2020.jsonl
+[01:16:08] device: cuda | batch 64 | models ['resnet18', 'convnext_tiny']
+[01:16:09] Plant Pathology 2020: 1730 images, 3 classes | test 345
+[01:16:09] caching images ...
+[01:16:10]   PV train: 2000/9229
+[01:16:12]   PV train: 4000/9229
+[01:16:15]   PV train: 6000/9229
+[01:16:17]   PV train: 8000/9229
+[01:16:19]   PV train: 9229 images in 10s
+[01:16:20]   PV val: 1629 images in 1s
+[01:16:22]   PV test: 2000/10858
+[01:16:24]   PV test: 4000/10858
+[01:16:26]   PV test: 6000/10858
+[01:16:29]   PV test: 8000/10858
+[01:16:31]   PV test: 10000/10858
+[01:16:32]   PV test: 10858 images in 12s
+[01:16:41]   Plant Pathology 2020: 1730 images in 9s
+[01:16:48]   saved F1_convnext_tiny_s0 pp_f1 0.655 pv_f1 0.991
+[01:16:54]   saved F1_convnext_tiny_s1 pp_f1 0.563 pv_f1 0.990
+[01:16:59]   saved F1_convnext_tiny_s2 pp_f1 0.779 pv_f1 0.990
+[01:16:59] F2_field_only_convnext_tiny_f0.10_s0: 117 train / 21 val orchard images
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[01:17:09]   saved F2_field_only_convnext_tiny_f0.10_s0 pp_f1 0.862 pv_f1 0.008
+[01:17:09] F2_field_only_convnext_tiny_f0.10_s1: 117 train / 21 val orchard images
+[01:17:17]   saved F2_field_only_convnext_tiny_f0.10_s1 pp_f1 0.488 pv_f1 0.002
+[01:17:17] F2_field_only_convnext_tiny_f0.10_s2: 117 train / 21 val orchard images
+[01:17:24]   saved F2_field_only_convnext_tiny_f0.10_s2 pp_f1 0.953 pv_f1 0.008
+[01:17:24] F2_field_only_convnext_tiny_f0.25_s0: 293 train / 52 val orchard images
+[01:17:36]   saved F2_field_only_convnext_tiny_f0.25_s0 pp_f1 0.955 pv_f1 0.008
+[01:17:36] F2_field_only_convnext_tiny_f0.25_s1: 293 train / 52 val orchard images
+[01:17:48]   saved F2_field_only_convnext_tiny_f0.25_s1 pp_f1 0.970 pv_f1 0.008
+[01:17:48] F2_field_only_convnext_tiny_f0.25_s2: 293 train / 52 val orchard images
+[01:18:00]   saved F2_field_only_convnext_tiny_f0.25_s2 pp_f1 0.946 pv_f1 0.006
+[01:18:00] F2_field_only_convnext_tiny_f0.50_s0: 588 train / 104 val orchard images
+[01:18:20]   saved F2_field_only_convnext_tiny_f0.50_s0 pp_f1 0.962 pv_f1 0.008
+[01:18:20] F2_field_only_convnext_tiny_f0.50_s1: 588 train / 104 val orchard images
+[01:18:39]   saved F2_field_only_convnext_tiny_f0.50_s1 pp_f1 0.976 pv_f1 0.008
+[01:18:39] F2_field_only_convnext_tiny_f0.50_s2: 588 train / 104 val orchard images
+[01:18:58]   saved F2_field_only_convnext_tiny_f0.50_s2 pp_f1 0.976 pv_f1 0.006
+[01:18:58] F2_field_only_convnext_tiny_f1.00_s0: 1177 train / 208 val orchard images
+[01:19:31]   saved F2_field_only_convnext_tiny_f1.00_s0 pp_f1 0.967 pv_f1 0.008
+[01:19:31] F2_field_only_convnext_tiny_f1.00_s1: 1177 train / 208 val orchard images
+[01:20:03]   saved F2_field_only_convnext_tiny_f1.00_s1 pp_f1 0.982 pv_f1 0.010
+[01:20:03] F2_field_only_convnext_tiny_f1.00_s2: 1177 train / 208 val orchard images
+[01:20:36]   saved F2_field_only_convnext_tiny_f1.00_s2 pp_f1 0.973 pv_f1 0.008
+[01:20:36] F3_pv_then_field_convnext_tiny_f0.10_s0: 117 train / 21 val orchard images
+[01:20:43]   saved F3_pv_then_field_convnext_tiny_f0.10_s0 pp_f1 0.950 pv_f1 0.231
+[01:20:43] F3_pv_then_field_convnext_tiny_f0.10_s1: 117 train / 21 val orchard images
+[01:20:50]   saved F3_pv_then_field_convnext_tiny_f0.10_s1 pp_f1 0.866 pv_f1 0.479
+[01:20:50] F3_pv_then_field_convnext_tiny_f0.10_s2: 117 train / 21 val orchard images
+[01:20:57]   saved F3_pv_then_field_convnext_tiny_f0.10_s2 pp_f1 0.939 pv_f1 0.113
+[01:20:57] F3_pv_then_field_convnext_tiny_f0.25_s0: 293 train / 52 val orchard images
+[01:21:09]   saved F3_pv_then_field_convnext_tiny_f0.25_s0 pp_f1 0.973 pv_f1 0.013
+[01:21:09] F3_pv_then_field_convnext_tiny_f0.25_s1: 293 train / 52 val orchard images
+[01:21:21]   saved F3_pv_then_field_convnext_tiny_f0.25_s1 pp_f1 0.964 pv_f1 0.146
+[01:21:21] F3_pv_then_field_convnext_tiny_f0.25_s2: 293 train / 52 val orchard images
+[01:21:32]   saved F3_pv_then_field_convnext_tiny_f0.25_s2 pp_f1 0.952 pv_f1 0.017
+[01:21:32] F3_pv_then_field_convnext_tiny_f0.50_s0: 588 train / 104 val orchard images
+[01:21:51]   saved F3_pv_then_field_convnext_tiny_f0.50_s0 pp_f1 0.970 pv_f1 0.007
+[01:21:51] F3_pv_then_field_convnext_tiny_f0.50_s1: 588 train / 104 val orchard images
+[01:22:10]   saved F3_pv_then_field_convnext_tiny_f0.50_s1 pp_f1 0.979 pv_f1 0.054
+[01:22:10] F3_pv_then_field_convnext_tiny_f0.50_s2: 588 train / 104 val orchard images
+[01:22:29]   saved F3_pv_then_field_convnext_tiny_f0.50_s2 pp_f1 0.979 pv_f1 0.009
+[01:22:29] F3_pv_then_field_convnext_tiny_f1.00_s0: 1177 train / 208 val orchard images
+[01:23:01]   saved F3_pv_then_field_convnext_tiny_f1.00_s0 pp_f1 0.976 pv_f1 0.020
+[01:23:01] F3_pv_then_field_convnext_tiny_f1.00_s1: 1177 train / 208 val orchard images
+[01:23:33]   saved F3_pv_then_field_convnext_tiny_f1.00_s1 pp_f1 0.982 pv_f1 0.049
+[01:23:33] F3_pv_then_field_convnext_tiny_f1.00_s2: 1177 train / 208 val orchard images
+[01:24:05]   saved F3_pv_then_field_convnext_tiny_f1.00_s2 pp_f1 0.976 pv_f1 0.027
+                                      pp_f1          pp_acc           pv_f1        
+                                       mean     std    mean     std    mean     std
+setting          model         frac                                                
+F1_zeroshot      convnext_tiny 0.00  0.6657  0.1086  0.6734  0.1006  0.9902  0.0009
+                 resnet18      0.00  0.6042  0.1204  0.6193  0.1134  0.9858  0.0005
+F2_field_only    convnext_tiny 0.10  0.7679  0.2463  0.7710  0.2449  0.0060  0.0032
+                               0.25  0.9573  0.0119  0.9585  0.0117  0.0074  0.0010
+                               0.50  0.9711  0.0083  0.9720  0.0084  0.0073  0.0007
+                               1.00  0.9743  0.0075  0.9749  0.0073  0.0087  0.0010
+                 resnet18      0.10  0.7384  0.0239  0.7517  0.0275  0.0037  0.0005
+                               0.25  0.9270  0.0061  0.9285  0.0060  0.0054  0.0011
+                               0.50  0.9611  0.0032  0.9623  0.0029  0.0054  0.0012
+                               1.00  0.9741  0.0045  0.9749  0.0044  0.0066  0.0007
+F3_pv_then_field convnext_tiny 0.10  0.9183  0.0454  0.9227  0.0389  0.2743  0.1865
+                               0.25  0.9631  0.0104  0.9643  0.0102  0.0588  0.0757
+                               0.50  0.9760  0.0053  0.9768  0.0050  0.0233  0.0267
+                               1.00  0.9779  0.0034  0.9787  0.0033  0.0318  0.0150
+                 resnet18      0.10  0.9243  0.0077  0.9256  0.0073  0.6151  0.0431
+                               0.25  0.9437  0.0102  0.9449  0.0105  0.4987  0.0407
+                               0.50  0.9673  0.0058  0.9681  0.0058  0.3641  0.0356
+                               1.00  0.9742  0.0104  0.9749  0.0102  0.3010  0.0786
+[01:24:05] done -> /Research/Plant/results_field/runs_pp2020.jsonl

@@ -1,0 +1,9 @@
+2026-09-30 13:13:28 supervisor started (pid 513871)
+2026-09-30 15:04:32 GPU partly free (3373 MiB) -> shared mode, ResNet-18 only, batch 16, cap 0.194
+2026-09-30 15:04:32 attempt 1: mode=shared models=resnet18 batch=16 cap=0.194 (runs so far: 0)
+2026-09-30 15:10:46 attempt 1 exit=0, runs now 27 (+27)
+2026-09-30 15:10:46 partial pass finished (ResNet-18 done?); waiting for a free GPU for ConvNeXt-T
+2026-10-01 01:16:06 GPU free (9713 MiB) -> full mode, both models, batch 64
+2026-10-01 01:16:06 attempt 2: mode=full models=resnet18,convnext_tiny batch=64 cap=0 (runs so far: 27)
+2026-10-01 01:24:06 attempt 2 exit=0, runs now 54 (+27)
+2026-10-01 01:24:06 all runs complete

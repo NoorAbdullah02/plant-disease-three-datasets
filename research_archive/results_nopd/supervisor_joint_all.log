@@ -1,0 +1,6 @@
+2026-10-02 12:03:25 supervisor started (pid 717078), batch 24
+2026-10-02 12:06:47 supervisor started (pid 717418), batch 16
+2026-10-02 12:07:47 GPU free (9755 MiB)
+2026-10-02 12:07:47 attempt 1 with batch 16 (runs so far: 0)
+2026-10-02 13:14:08 attempt 1 exit=0, runs now 4
+2026-10-02 13:14:08 finished

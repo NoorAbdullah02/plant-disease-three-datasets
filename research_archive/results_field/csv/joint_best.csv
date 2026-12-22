@@ -1,0 +1,5 @@
+run_id,model,img,seed,pv_f1,pv_acc,pd_f1,pd_acc,pp_f1,pp_acc
+JOINT_convnext_small.in12k_ft_in1k_288_s0,convnext_small.in12k_ft_in1k,288,0,99.09,99.38,67.42,67.86,97.9,97.97
+JOINT_convnext_small.in12k_ft_in1k_288_s1,convnext_small.in12k_ft_in1k,288,1,99.18,99.43,70.96,71.83,98.49,98.55
+JOINT_convnext_small.in12k_ft_in1k_288_s2,convnext_small.in12k_ft_in1k,288,2,99.13,99.45,69.35,70.24,99.1,99.13
+JOINT_convnext_small.in12k_ft_in1k_288_ENSEMBLE,convnext_small.in12k_ft_in1k,288,-1,99.28,99.55,70.77,71.43,99.1,99.13

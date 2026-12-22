@@ -1,0 +1,1921 @@
+[2026-09-23 20:59:39] PlantDisease Orchestrator started.
+[2026-09-23 20:59:39] ================================================================================
+[2026-09-23 20:59:39] Waiting for prior tasks (BreastMNIST & RetinaMNIST) to finish...
+[2026-09-23 20:59:39] ================================================================================
+[2026-09-23 20:59:39] [Monitor] GPU: 99.0% | 6249/12227 MB | 75°C | 215.28W | Active Log: [2026-09-23 20:59:17] [Monitor] GPU: 100.0% | 6243/12227 MB | 78°C | 228.2W | BreastMNIST Log: [2026...
+[2026-09-23 21:00:09] [Monitor] GPU: 99.0% | 6329/12227 MB | 73°C | 216.14W | Active Log: [2026-09-23 20:59:47] [Monitor] GPU: 99.0% | 6250/12227 MB | 76°C | 215.4W | BreastMNIST Log: [2026-...
+[2026-09-23 21:00:40] [Monitor] GPU: 100.0% | 6315/12227 MB | 76°C | 215.54W | Active Log: [2026-09-23 21:00:17] [Monitor] GPU: 99.0% | 6325/12227 MB | 76°C | 216.9W | BreastMNIST Log: [2026-...
+[2026-09-23 21:01:10] [Monitor] GPU: 99.0% | 6246/12227 MB | 75°C | 217.12W | Active Log: [2026-09-23 21:00:47] [Monitor] GPU: 100.0% | 6253/12227 MB | 74°C | 215.6W | BreastMNIST Log: [2026...
+[2026-09-23 21:01:40] [Monitor] GPU: 99.0% | 6246/12227 MB | 74°C | 215.46W | Active Log: [2026-09-23 21:01:17] [Monitor] GPU: 100.0% | 6246/12227 MB | 75°C | 217.3W | BreastMNIST Log: [2026...
+[2026-09-23 21:02:10] [Monitor] GPU: 100.0% | 6245/12227 MB | 75°C | 214.96W | Active Log: [2026-09-23 21:01:47] [Monitor] GPU: 100.0% | 6246/12227 MB | 74°C | 213.0W | BreastMNIST Log: [2026...
+[2026-09-23 21:02:40] [Monitor] GPU: 99.0% | 6247/12227 MB | 76°C | 213.4W | Active Log: [2026-09-23 21:02:17] [Monitor] GPU: 100.0% | 6245/12227 MB | 76°C | 215.2W | BreastMNIST Log: [2026...
+[2026-09-23 21:03:10] [Monitor] GPU: 99.0% | 6247/12227 MB | 77°C | 214.85W | Active Log: [2026-09-23 21:02:47] [Monitor] GPU: 100.0% | 6247/12227 MB | 77°C | 215.6W | BreastMNIST Log: [2026...
+[2026-09-23 21:03:40] [Monitor] GPU: 99.0% | 6247/12227 MB | 76°C | 213.85W | Active Log: [2026-09-23 21:03:17] [Monitor] GPU: 99.0% | 6247/12227 MB | 74°C | 213.4W | BreastMNIST Log: [2026-...
+[2026-09-23 21:04:10] [Monitor] GPU: 99.0% | 6247/12227 MB | 75°C | 214.81W | Active Log: [2026-09-23 21:03:47] [Monitor] GPU: 99.0% | 6247/12227 MB | 74°C | 212.8W | BreastMNIST Log: [2026-...
+[2026-09-23 21:04:40] [Monitor] GPU: 100.0% | 6247/12227 MB | 75°C | 214.1W | Active Log: [2026-09-23 21:04:17] [Monitor] GPU: 99.0% | 6247/12227 MB | 74°C | 211.3W | BreastMNIST Log: [2026-...
+[2026-09-23 21:05:10] [Monitor] GPU: 100.0% | 6247/12227 MB | 75°C | 213.63W | Active Log: [2026-09-23 21:04:47] [Monitor] GPU: 100.0% | 6247/12227 MB | 75°C | 213.7W | BreastMNIST Log: [2026...
+[2026-09-23 21:05:40] [Monitor] GPU: 100.0% | 6247/12227 MB | 76°C | 214.73W | Active Log: [2026-09-23 21:05:17] [Monitor] GPU: 100.0% | 6247/12227 MB | 75°C | 213.5W | BreastMNIST Log: [2026...
+[2026-09-23 21:06:10] [Monitor] GPU: 100.0% | 6248/12227 MB | 77°C | 214.04W | Active Log: [2026-09-23 21:05:47] [Monitor] GPU: 100.0% | 6247/12227 MB | 75°C | 214.1W | BreastMNIST Log: [2026...
+[2026-09-23 21:06:40] [Monitor] GPU: 99.0% | 6248/12227 MB | 74°C | 214.3W | Active Log: [2026-09-23 21:06:17] [Monitor] GPU: 99.0% | 6248/12227 MB | 76°C | 215.5W | BreastMNIST Log: [2026-...
+[2026-09-23 21:07:10] [Monitor] GPU: 99.0% | 6217/12227 MB | 74°C | 214.19W | Active Log: [2026-09-23 21:06:47] [Monitor] GPU: 100.0% | 6248/12227 MB | 75°C | 214.7W | BreastMNIST Log: [2026...
+[2026-09-23 21:07:40] [Monitor] GPU: 99.0% | 6218/12227 MB | 75°C | 214.03W | Active Log: [2026-09-23 21:07:17] [Monitor] GPU: 100.0% | 6217/12227 MB | 75°C | 214.5W | BreastMNIST Log: [2026...
+[2026-09-23 21:08:10] [Monitor] GPU: 99.0% | 6218/12227 MB | 74°C | 214.96W | Active Log: [2026-09-23 21:07:48] [Monitor] GPU: 100.0% | 6218/12227 MB | 76°C | 215.0W | BreastMNIST Log: [2026...
+[2026-09-23 21:08:40] [Monitor] GPU: 100.0% | 6218/12227 MB | 79°C | 236.35W | Active Log: [2026-09-23 21:08:18] [Monitor] GPU: 96.0% | 6218/12227 MB | 68°C | 215.1W | BreastMNIST Log: [2026-...
+[2026-09-23 21:09:10] [Monitor] GPU: 100.0% | 6218/12227 MB | 80°C | 237.3W | Active Log: [2026-09-23 21:08:48] [Monitor] GPU: 100.0% | 6218/12227 MB | 79°C | 236.5W | BreastMNIST Log: [2026...
+[2026-09-23 21:09:40] [Monitor] GPU: 99.0% | 6296/12227 MB | 79°C | 231.49W | Active Log: [2026-09-23 21:09:18] [Monitor] GPU: 100.0% | 6218/12227 MB | 80°C | 237.2W | BreastMNIST Log: [2026...
+[2026-09-23 21:10:11] [Monitor] GPU: 100.0% | 6296/12227 MB | 80°C | 234.06W | Active Log: [2026-09-23 21:09:48] [Monitor] GPU: 98.0% | 6296/12227 MB | 78°C | 233.7W | BreastMNIST Log: [2026-...
+[2026-09-23 21:10:41] [Monitor] GPU: 99.0% | 6296/12227 MB | 77°C | 233.55W | Active Log: [2026-09-23 21:10:18] [Monitor] GPU: 98.0% | 6296/12227 MB | 78°C | 233.8W | BreastMNIST Log: [2026-...
+[2026-09-23 21:11:11] [Monitor] GPU: 100.0% | 6296/12227 MB | 77°C | 234.45W | Active Log: [2026-09-23 21:10:48] [Monitor] GPU: 100.0% | 6296/12227 MB | 80°C | 235.2W | BreastMNIST Log: [2026...
+[2026-09-23 21:11:41] [Monitor] GPU: 99.0% | 6296/12227 MB | 77°C | 234.23W | Active Log: [2026-09-23 21:11:18] [Monitor] GPU: 100.0% | 6296/12227 MB | 77°C | 234.6W | BreastMNIST Log: [2026...
+[2026-09-23 21:12:11] [Monitor] GPU: 100.0% | 6294/12227 MB | 79°C | 234.94W | Active Log: [2026-09-23 21:11:48] [Monitor] GPU: 98.0% | 6296/12227 MB | 77°C | 234.2W | BreastMNIST Log: [2026-...
+[2026-09-23 21:12:41] [Monitor] GPU: 100.0% | 6294/12227 MB | 77°C | 234.58W | Active Log: [2026-09-23 21:12:18] [Monitor] GPU: 100.0% | 6294/12227 MB | 77°C | 234.5W | BreastMNIST Log: [2026...
+[2026-09-23 21:13:11] [Monitor] GPU: 99.0% | 6294/12227 MB | 79°C | 234.35W | Active Log: [2026-09-23 21:12:48] [Monitor] GPU: 99.0% | 6294/12227 MB | 78°C | 234.0W | BreastMNIST Log: [2026-...
+[2026-09-23 21:13:41] [Monitor] GPU: 98.0% | 6294/12227 MB | 78°C | 235.06W | Active Log: [2026-09-23 21:13:18] [Monitor] GPU: 99.0% | 6294/12227 MB | 77°C | 234.8W | BreastMNIST Log: [2026-...
+[2026-09-23 21:14:11] [Monitor] GPU: 100.0% | 6294/12227 MB | 79°C | 234.52W | Active Log: [2026-09-23 21:13:48] [Monitor] GPU: 100.0% | 6294/12227 MB | 80°C | 234.0W | BreastMNIST Log: [2026...
+[2026-09-23 21:14:41] [Monitor] GPU: 100.0% | 6294/12227 MB | 77°C | 233.89W | Active Log: [2026-09-23 21:14:18] [Monitor] GPU: 98.0% | 6294/12227 MB | 79°C | 234.8W | BreastMNIST Log: [2026-...
+[2026-09-23 21:15:11] [Monitor] GPU: 98.0% | 6294/12227 MB | 79°C | 234.76W | Active Log: [2026-09-23 21:14:48] [Monitor] GPU: 99.0% | 6294/12227 MB | 80°C | 234.3W | BreastMNIST Log: [2026-...
+[2026-09-23 21:15:41] [Monitor] GPU: 100.0% | 6294/12227 MB | 80°C | 235.02W | Active Log: [2026-09-23 21:15:18] [Monitor] GPU: 98.0% | 6294/12227 MB | 78°C | 234.3W | BreastMNIST Log: [2026-...
+[2026-09-23 21:16:11] [Monitor] GPU: 99.0% | 6294/12227 MB | 80°C | 235.03W | Active Log: [2026-09-23 21:15:48] [Monitor] GPU: 98.0% | 6294/12227 MB | 78°C | 234.2W | BreastMNIST Log: [2026-...
+[2026-09-23 21:16:41] [Monitor] GPU: 99.0% | 6294/12227 MB | 78°C | 234.94W | Active Log: [2026-09-23 21:16:18] [Monitor] GPU: 98.0% | 6294/12227 MB | 79°C | 234.9W | BreastMNIST Log: [2026-...
+[2026-09-23 21:17:11] [Monitor] GPU: 100.0% | 6294/12227 MB | 80°C | 234.71W | Active Log: [2026-09-23 21:16:49] [Monitor] GPU: 99.0% | 6294/12227 MB | 77°C | 234.8W | BreastMNIST Log: [2026-...
+[2026-09-23 21:17:41] [Monitor] GPU: 100.0% | 6294/12227 MB | 78°C | 234.17W | Active Log: [2026-09-23 21:17:19] [Monitor] GPU: 100.0% | 6294/12227 MB | 78°C | 234.3W | BreastMNIST Log: [2026...
+[2026-09-23 21:18:11] [Monitor] GPU: 99.0% | 6294/12227 MB | 80°C | 234.29W | Active Log: [2026-09-23 21:17:49] [Monitor] GPU: 100.0% | 6294/12227 MB | 77°C | 234.3W | BreastMNIST Log: [2026...
+[2026-09-23 21:18:41] [Monitor] GPU: 98.0% | 6294/12227 MB | 77°C | 234.5W | Active Log: [2026-09-23 21:18:19] [Monitor] GPU: 98.0% | 6294/12227 MB | 79°C | 233.6W | BreastMNIST Log: [2026-...
+[2026-09-23 21:19:11] [Monitor] GPU: 100.0% | 6294/12227 MB | 78°C | 234.69W | Active Log: [2026-09-23 21:18:49] [Monitor] GPU: 98.0% | 6294/12227 MB | 79°C | 234.6W | BreastMNIST Log: [2026-...
+[2026-09-23 21:19:41] [Monitor] GPU: 98.0% | 6294/12227 MB | 79°C | 234.43W | Active Log: [2026-09-23 21:19:19] [Monitor] GPU: 99.0% | 6294/12227 MB | 80°C | 215.1W | BreastMNIST Log: [2026-...
+[2026-09-23 21:20:12] [Monitor] GPU: 100.0% | 6294/12227 MB | 78°C | 234.7W | Active Log: [2026-09-23 21:19:49] [Monitor] GPU: 100.0% | 6294/12227 MB | 78°C | 235.3W | BreastMNIST Log: [2026...
+[2026-09-23 21:20:42] [Monitor] GPU: 98.0% | 6294/12227 MB | 80°C | 236.07W | Active Log: [2026-09-23 21:20:19] [Monitor] GPU: 98.0% | 6294/12227 MB | 78°C | 206.5W | BreastMNIST Log: [2026-...
+[2026-09-23 21:21:12] [Monitor] GPU: 98.0% | 6294/12227 MB | 80°C | 234.93W | Active Log: [2026-09-23 21:20:49] [Monitor] GPU: 99.0% | 6294/12227 MB | 79°C | 235.2W | BreastMNIST Log: [2026-...
+[2026-09-23 21:21:42] [Monitor] GPU: 100.0% | 6294/12227 MB | 80°C | 234.74W | Active Log: [2026-09-23 21:21:19] [Monitor] GPU: 98.0% | 6294/12227 MB | 80°C | 234.3W | BreastMNIST Log: [2026-...
+[2026-09-23 21:22:12] [Monitor] GPU: 91.0% | 6294/12227 MB | 80°C | 234.98W | Active Log: [2026-09-23 21:21:49] [Monitor] GPU: 100.0% | 6294/12227 MB | 78°C | 235.8W | BreastMNIST Log: [2026...
+[2026-09-23 21:22:42] [Monitor] GPU: 98.0% | 6294/12227 MB | 80°C | 235.15W | Active Log: [2026-09-23 21:22:19] [Monitor] GPU: 100.0% | 6294/12227 MB | 78°C | 234.9W | BreastMNIST Log: [2026...
+[2026-09-23 21:23:12] [Monitor] GPU: 99.0% | 6294/12227 MB | 80°C | 246.81W | Active Log: [2026-09-23 21:22:49] [Monitor] GPU: 98.0% | 6294/12227 MB | 77°C | 234.5W | BreastMNIST Log: [2026-...
+[2026-09-23 21:23:42] [Monitor] GPU: 100.0% | 6294/12227 MB | 78°C | 235.3W | Active Log: [2026-09-23 21:23:19] [Monitor] GPU: 98.0% | 6294/12227 MB | 79°C | 234.6W | BreastMNIST Log: [2026-...
+[2026-09-23 21:24:12] [Monitor] GPU: 99.0% | 6294/12227 MB | 77°C | 233.59W | Active Log: [2026-09-23 21:23:49] [Monitor] GPU: 100.0% | 6294/12227 MB | 78°C | 234.2W | BreastMNIST Log: [2026...
+[2026-09-23 21:24:42] [Monitor] GPU: 100.0% | 6294/12227 MB | 80°C | 235.23W | Active Log: [2026-09-23 21:24:19] [Monitor] GPU: 98.0% | 6294/12227 MB | 77°C | 233.5W | BreastMNIST Log: [2026-...
+[2026-09-23 21:25:12] [Monitor] GPU: 100.0% | 6294/12227 MB | 77°C | 235.32W | Active Log: [2026-09-23 21:24:49] [Monitor] GPU: 100.0% | 6294/12227 MB | 78°C | 234.5W | BreastMNIST Log: [2026...
+[2026-09-23 21:25:42] [Monitor] GPU: 98.0% | 6294/12227 MB | 79°C | 234.12W | Active Log: [2026-09-23 21:25:19] [Monitor] GPU: 100.0% | 6294/12227 MB | 79°C | 234.1W | BreastMNIST Log: [2026...
+[2026-09-23 21:26:12] [Monitor] GPU: 98.0% | 6294/12227 MB | 78°C | 234.54W | Active Log: [2026-09-23 21:25:49] [Monitor] GPU: 99.0% | 6294/12227 MB | 77°C | 234.5W | BreastMNIST Log: [2026-...
+[2026-09-23 21:26:42] [Monitor] GPU: 99.0% | 6294/12227 MB | 78°C | 234.3W | Active Log: [2026-09-23 21:26:19] [Monitor] GPU: 99.0% | 6294/12227 MB | 79°C | 234.0W | BreastMNIST Log: [2026-...
+[2026-09-23 21:27:12] [Monitor] GPU: 99.0% | 6294/12227 MB | 78°C | 234.84W | Active Log: [2026-09-23 21:26:50] [Monitor] GPU: 100.0% | 6294/12227 MB | 80°C | 234.2W | BreastMNIST Log: [2026...
+[2026-09-23 21:27:42] [Monitor] GPU: 99.0% | 6294/12227 MB | 77°C | 234.82W | Active Log: [2026-09-23 21:27:20] [Monitor] GPU: 100.0% | 6294/12227 MB | 80°C | 234.6W | BreastMNIST Log: [2026...
+[2026-09-23 21:28:12] [Monitor] GPU: 99.0% | 6294/12227 MB | 77°C | 234.26W | Active Log: [2026-09-23 21:27:50] [Monitor] GPU: 98.0% | 6294/12227 MB | 78°C | 234.6W | BreastMNIST Log: [2026-...
+[2026-09-23 21:28:42] [Monitor] GPU: 100.0% | 6294/12227 MB | 80°C | 234.46W | Active Log: [2026-09-23 21:28:20] [Monitor] GPU: 99.0% | 6294/12227 MB | 78°C | 234.7W | BreastMNIST Log: [2026-...
+[2026-09-23 21:29:12] [Monitor] GPU: 100.0% | 6294/12227 MB | 78°C | 234.81W | Active Log: [2026-09-23 21:28:50] [Monitor] GPU: 100.0% | 6294/12227 MB | 78°C | 234.4W | BreastMNIST Log: [2026...
+[2026-09-23 21:29:42] [Monitor] GPU: 98.0% | 6294/12227 MB | 80°C | 234.36W | Active Log: [2026-09-23 21:29:20] [Monitor] GPU: 100.0% | 6294/12227 MB | 77°C | 234.6W | BreastMNIST Log: [2026...
+[2026-09-23 21:30:13] [Monitor] GPU: 100.0% | 6294/12227 MB | 80°C | 250.02W | Active Log: [2026-09-23 21:29:50] [Monitor] GPU: 98.0% | 6294/12227 MB | 77°C | 234.4W | BreastMNIST Log: [2026-...
+[2026-09-23 21:30:43] [Monitor] GPU: 100.0% | 6104/12227 MB | 75°C | 120.29W | Active Log: [2026-09-23 21:30:20] [Monitor] GPU: 100.0% | 6294/12227 MB | 81°C | 249.9W | BreastMNIST Log: [2026...
+[2026-09-23 21:31:13] [Monitor] GPU: 99.0% | 6104/12227 MB | 76°C | 220.65W | Active Log: [2026-09-23 21:30:50] [Monitor] GPU: 100.0% | 6104/12227 MB | 75°C | 221.4W | BreastMNIST Log: [2026...
+[2026-09-23 21:31:43] [Monitor] GPU: 99.0% | 6104/12227 MB | 76°C | 220.19W | Active Log: [2026-09-23 21:31:20] [Monitor] GPU: 99.0% | 6104/12227 MB | 75°C | 220.1W | BreastMNIST Log: [2026-...
+[2026-09-23 21:32:13] [Monitor] GPU: 100.0% | 6104/12227 MB | 75°C | 219.86W | Active Log: [2026-09-23 21:31:50] [Monitor] GPU: 99.0% | 6104/12227 MB | 74°C | 219.7W | BreastMNIST Log: [2026-...
+[2026-09-23 21:32:43] [Monitor] GPU: 100.0% | 6104/12227 MB | 75°C | 219.11W | Active Log: [2026-09-23 21:32:20] [Monitor] GPU: 100.0% | 6104/12227 MB | 75°C | 219.2W | BreastMNIST Log: [2026...
+[2026-09-23 21:33:13] [Monitor] GPU: 100.0% | 6104/12227 MB | 76°C | 219.45W | Active Log: [2026-09-23 21:32:50] [Monitor] GPU: 99.0% | 6104/12227 MB | 75°C | 219.4W | BreastMNIST Log: [2026-...
+[2026-09-23 21:33:43] [Monitor] GPU: 100.0% | 6104/12227 MB | 76°C | 220.02W | Active Log: [2026-09-23 21:33:20] [Monitor] GPU: 99.0% | 6104/12227 MB | 77°C | 219.6W | BreastMNIST Log: [2026-...
+[2026-09-23 21:34:13] [Monitor] GPU: 100.0% | 6104/12227 MB | 77°C | 218.88W | Active Log: [2026-09-23 21:33:50] [Monitor] GPU: 100.0% | 6104/12227 MB | 76°C | 219.6W | BreastMNIST Log: [2026...
+[2026-09-23 21:34:43] [Monitor] GPU: 100.0% | 6104/12227 MB | 77°C | 219.33W | Active Log: [2026-09-23 21:34:20] [Monitor] GPU: 100.0% | 6104/12227 MB | 75°C | 219.5W | BreastMNIST Log: [2026...
+[2026-09-23 21:35:13] [Monitor] GPU: 100.0% | 6104/12227 MB | 76°C | 218.94W | Active Log: [2026-09-23 21:34:50] [Monitor] GPU: 100.0% | 6104/12227 MB | 77°C | 219.5W | BreastMNIST Log: [2026...
+[2026-09-23 21:35:43] [Monitor] GPU: 100.0% | 6104/12227 MB | 75°C | 218.81W | Active Log: [2026-09-23 21:35:20] [Monitor] GPU: 99.0% | 6104/12227 MB | 77°C | 219.4W | BreastMNIST Log: [2026-...
+[2026-09-23 21:36:13] [Monitor] GPU: 100.0% | 6104/12227 MB | 75°C | 218.75W | Active Log: [2026-09-23 21:35:50] [Monitor] GPU: 100.0% | 6104/12227 MB | 76°C | 218.6W | BreastMNIST Log: [2026...
+[2026-09-23 21:36:43] [Monitor] GPU: 99.0% | 6104/12227 MB | 78°C | 218.89W | Active Log: [2026-09-23 21:36:21] [Monitor] GPU: 100.0% | 6104/12227 MB | 75°C | 219.4W | BreastMNIST Log: [2026...
+[2026-09-23 21:37:13] [Monitor] GPU: 100.0% | 6104/12227 MB | 77°C | 219.24W | Active Log: [2026-09-23 21:36:51] [Monitor] GPU: 99.0% | 6104/12227 MB | 75°C | 218.3W | BreastMNIST Log: [2026-...
+[2026-09-23 21:37:43] [Monitor] GPU: 100.0% | 6104/12227 MB | 75°C | 219.37W | Active Log: [2026-09-23 21:37:21] [Monitor] GPU: 99.0% | 6104/12227 MB | 76°C | 219.9W | BreastMNIST Log: [2026-...
+[2026-09-23 21:38:13] [Monitor] GPU: 100.0% | 6104/12227 MB | 76°C | 218.77W | Active Log: [2026-09-23 21:37:51] [Monitor] GPU: 99.0% | 6104/12227 MB | 75°C | 219.4W | BreastMNIST Log: [2026-...
+[2026-09-23 21:38:43] [Monitor] GPU: 100.0% | 6104/12227 MB | 77°C | 220.01W | Active Log: [2026-09-23 21:38:21] [Monitor] GPU: 99.0% | 6104/12227 MB | 76°C | 219.4W | BreastMNIST Log: [2026-...
+[2026-09-23 21:39:13] [Monitor] GPU: 100.0% | 6104/12227 MB | 76°C | 219.6W | Active Log: [2026-09-23 21:38:51] [Monitor] GPU: 99.0% | 6104/12227 MB | 76°C | 219.0W | BreastMNIST Log: [2026-...
+[2026-09-23 21:39:44] [Monitor] GPU: 100.0% | 6104/12227 MB | 79°C | 232.93W | Active Log: [2026-09-23 21:39:21] [Monitor] GPU: 100.0% | 6104/12227 MB | 76°C | 219.0W | BreastMNIST Log: [2026...
+[2026-09-23 21:40:14] [Monitor] GPU: 100.0% | 6104/12227 MB | 75°C | 219.83W | Active Log: [2026-09-23 21:39:51] [Monitor] GPU: 100.0% | 6104/12227 MB | 76°C | 219.6W | BreastMNIST Log: [2026...
+[2026-09-23 21:40:44] [Monitor] GPU: 100.0% | 6104/12227 MB | 76°C | 218.5W | Active Log: [2026-09-23 21:40:21] [Monitor] GPU: 100.0% | 6104/12227 MB | 75°C | 219.5W | BreastMNIST Log: [2026...
+[2026-09-23 21:41:14] [Monitor] GPU: 100.0% | 6104/12227 MB | 75°C | 219.87W | Active Log: [2026-09-23 21:40:51] [Monitor] GPU: 99.0% | 6104/12227 MB | 75°C | 218.6W | BreastMNIST Log: [2026-...
+[2026-09-23 21:41:44] [Monitor] GPU: 99.0% | 6104/12227 MB | 77°C | 218.55W | Active Log: [2026-09-23 21:41:21] [Monitor] GPU: 99.0% | 6104/12227 MB | 75°C | 219.1W | BreastMNIST Log: [2026-...
+[2026-09-23 21:42:14] [Monitor] GPU: 99.0% | 6104/12227 MB | 76°C | 218.68W | Active Log: [2026-09-23 21:41:51] [Monitor] GPU: 100.0% | 6104/12227 MB | 77°C | 219.4W | BreastMNIST Log: [2026...
+[2026-09-23 21:42:44] [Monitor] GPU: 99.0% | 6104/12227 MB | 78°C | 219.09W | Active Log: [2026-09-23 21:42:21] [Monitor] GPU: 100.0% | 6104/12227 MB | 75°C | 218.8W | BreastMNIST Log: [2026...
+[2026-09-23 21:43:14] [Monitor] GPU: 100.0% | 6104/12227 MB | 76°C | 219.25W | Active Log: [2026-09-23 21:42:51] [Monitor] GPU: 99.0% | 6104/12227 MB | 75°C | 218.3W | BreastMNIST Log: [2026-...
+[2026-09-23 21:43:44] [Monitor] GPU: 100.0% | 6104/12227 MB | 75°C | 218.99W | Active Log: [2026-09-23 21:43:21] [Monitor] GPU: 100.0% | 6104/12227 MB | 77°C | 219.1W | BreastMNIST Log: [2026...
+[2026-09-23 21:44:14] [Monitor] GPU: 99.0% | 6104/12227 MB | 75°C | 218.39W | Active Log: [2026-09-23 21:43:51] [Monitor] GPU: 100.0% | 6104/12227 MB | 76°C | 219.7W | BreastMNIST Log: [2026...
+[2026-09-23 21:44:44] [Monitor] GPU: 99.0% | 6104/12227 MB | 78°C | 219.68W | Active Log: [2026-09-23 21:44:21] [Monitor] GPU: 100.0% | 6104/12227 MB | 76°C | 218.7W | BreastMNIST Log: [2026...
+[2026-09-23 21:45:14] [Monitor] GPU: 100.0% | 6104/12227 MB | 77°C | 219.47W | Active Log: [2026-09-23 21:44:51] [Monitor] GPU: 100.0% | 6104/12227 MB | 78°C | 220.0W | BreastMNIST Log: [2026...
+[2026-09-23 21:45:44] [Monitor] GPU: 100.0% | 6104/12227 MB | 76°C | 219.4W | Active Log: [2026-09-23 21:45:22] [Monitor] GPU: 99.0% | 6104/12227 MB | 77°C | 220.0W | BreastMNIST Log: [2026-...
+[2026-09-23 21:46:14] [Monitor] GPU: 99.0% | 6104/12227 MB | 75°C | 217.73W | Active Log: [2026-09-23 21:45:52] [Monitor] GPU: 100.0% | 6104/12227 MB | 77°C | 219.4W | BreastMNIST Log: [2026...
+[2026-09-23 21:46:44] [Monitor] GPU: 99.0% | 6104/12227 MB | 75°C | 218.34W | Active Log: [2026-09-23 21:46:22] [Monitor] GPU: 100.0% | 6104/12227 MB | 75°C | 217.8W | BreastMNIST Log: [2026...
+[2026-09-23 21:47:14] [Monitor] GPU: 100.0% | 6104/12227 MB | 76°C | 218.51W | Active Log: [2026-09-23 21:46:52] [Monitor] GPU: 100.0% | 6104/12227 MB | 76°C | 219.6W | BreastMNIST Log: [2026...
+[2026-09-23 21:47:44] [Monitor] GPU: 100.0% | 6104/12227 MB | 77°C | 217.94W | Active Log: [2026-09-23 21:47:22] [Monitor] GPU: 99.0% | 6104/12227 MB | 76°C | 218.8W | BreastMNIST Log: [2026-...
+[2026-09-23 21:48:14] [Monitor] GPU: 100.0% | 6104/12227 MB | 76°C | 218.06W | Active Log: [2026-09-23 21:47:52] [Monitor] GPU: 99.0% | 6104/12227 MB | 76°C | 218.8W | BreastMNIST Log: [2026-...
+[2026-09-23 21:48:44] [Monitor] GPU: 99.0% | 6104/12227 MB | 79°C | 232.57W | Active Log: [2026-09-23 21:48:22] [Monitor] GPU: 99.0% | 6104/12227 MB | 75°C | 218.8W | BreastMNIST Log: [2026-...
+[2026-09-23 21:49:15] [Monitor] GPU: 100.0% | 6104/12227 MB | 79°C | 236.51W | Active Log: [2026-09-23 21:48:52] [Monitor] GPU: 100.0% | 6104/12227 MB | 78°C | 235.7W | BreastMNIST Log: [2026...
+[2026-09-23 21:49:45] [Monitor] GPU: 100.0% | 6104/12227 MB | 79°C | 237.04W | Active Log: [2026-09-23 21:49:22] [Monitor] GPU: 100.0% | 6104/12227 MB | 79°C | 236.6W | BreastMNIST Log: [2026...
+[2026-09-23 21:50:15] [Monitor] GPU: 0.0% | 1946/12227 MB | 59°C | 39.19W | Active Log: [2026-09-23 21:49:52] [Monitor] GPU: 100.0% | 6104/12227 MB | 79°C | 236.9W | BreastMNIST Log: [2026...
+[2026-09-23 21:50:45] [Monitor] GPU: 0.0% | 1946/12227 MB | 53°C | 17.48W | Active Log: [2026-09-23 21:50:22] [Monitor] GPU: 0.0% | 1946/12227 MB | 56°C | 18.5W | BreastMNIST Log: [2026-09...
+[2026-09-23 21:51:15] [Monitor] GPU: 0.0% | 1946/12227 MB | 50°C | 16.99W | Active Log: [2026-09-23 21:50:52] [Monitor] GPU: 0.0% | 1946/12227 MB | 52°C | 17.1W | BreastMNIST Log: [2026-09...
+[2026-09-23 21:51:45] [Monitor] GPU: 0.0% | 1946/12227 MB | 48°C | 16.81W | Active Log: [2026-09-23 21:51:22] [Monitor] GPU: 0.0% | 1946/12227 MB | 49°C | 16.7W | BreastMNIST Log: [2026-09...
+[2026-09-23 21:52:15] [Monitor] GPU: 0.0% | 1946/12227 MB | 46°C | 16.87W | Active Log: [2026-09-23 21:51:52] [Monitor] GPU: 0.0% | 1946/12227 MB | 47°C | 16.4W | BreastMNIST Log: [2026-09...
+[2026-09-23 21:52:45] [Monitor] GPU: 0.0% | 1946/12227 MB | 45°C | 16.61W | Active Log: [2026-09-23 21:52:22] [Monitor] GPU: 0.0% | 1946/12227 MB | 46°C | 16.1W | BreastMNIST Log: [2026-09...
+[2026-09-23 21:53:15] [Monitor] GPU: 100.0% | 6223/12227 MB | 62°C | 148.04W | Active Log: [2026-09-23 21:52:52] [Monitor] GPU: 0.0% | 1946/12227 MB | 45°C | 16.4W | BreastMNIST Log: 72%|████...
+[2026-09-23 21:53:45] [Monitor] GPU: 99.0% | 6223/12227 MB | 70°C | 170.93W | Active Log: [2026-09-23 21:53:22] [Monitor] GPU: 49.0% | 6223/12227 MB | 59°C | 185.9W | BreastMNIST Log: mixup ...
+[2026-09-23 21:54:15] [Monitor] GPU: 100.0% | 6223/12227 MB | 69°C | 165.67W | Active Log: [2026-09-23 21:53:52] [Monitor] GPU: 100.0% | 6223/12227 MB | 71°C | 147.3W | BreastMNIST Log: mixup...
+[2026-09-23 21:54:45] [Monitor] GPU: 100.0% | 7185/12227 MB | 73°C | 165.38W | Active Log: [2026-09-23 21:54:23] [Monitor] GPU: 0.0% | 6223/12227 MB | 59°C | 178.0W | BreastMNIST Log: mixup |...
+[2026-09-23 21:55:15] [Monitor] GPU: 100.0% | 7185/12227 MB | 74°C | 175.03W | Active Log: [2026-09-23 21:54:53] [Monitor] GPU: 0.0% | 7185/12227 MB | 62°C | 201.3W | BreastMNIST Log: mixup |...
+[2026-09-23 21:55:45] [Monitor] GPU: 40.0% | 7185/12227 MB | 64°C | 162.76W | Active Log: [2026-09-23 21:55:23] [Monitor] GPU: 0.0% | 7185/12227 MB | 61°C | 187.8W | BreastMNIST Log: mixup |...
+[2026-09-23 21:56:15] [Monitor] GPU: 100.0% | 7185/12227 MB | 75°C | 142.34W | Active Log: [2026-09-23 21:55:53] [Monitor] GPU: 100.0% | 7185/12227 MB | 73°C | 117.5W | BreastMNIST Log: mixup...
+[2026-09-23 21:56:45] [Monitor] GPU: 100.0% | 7051/12227 MB | 73°C | 112.4W | Active Log: [2026-09-23 21:56:23] [Monitor] GPU: 8.0% | 2389/12227 MB | 64°C | 117.5W | BreastMNIST Log: mixup |...
+[2026-09-23 21:57:15] [Monitor] GPU: 100.0% | 7051/12227 MB | 74°C | 182.77W | Active Log: [2026-09-23 21:56:53] [Monitor] GPU: 100.0% | 7051/12227 MB | 74°C | 198.2W | BreastMNIST Log: mixup...
+[2026-09-23 21:57:45] [Monitor] GPU: 57.0% | 7051/12227 MB | 71°C | 179.84W | Active Log: [2026-09-23 21:57:23] [Monitor] GPU: 50.0% | 7051/12227 MB | 68°C | 181.5W | BreastMNIST Log: mixup ...
+[2026-09-23 21:58:15] [Monitor] GPU: 100.0% | 6233/12227 MB | 74°C | 116.59W | Active Log: [2026-09-23 21:57:53] [Monitor] GPU: 100.0% | 7051/12227 MB | 72°C | 120.6W | BreastMNIST Log: mixup...
+[2026-09-23 21:58:45] [Monitor] GPU: 28.0% | 6233/12227 MB | 62°C | 177.04W | Active Log: [2026-09-23 21:58:23] [Monitor] GPU: 0.0% | 6233/12227 MB | 62°C | 148.8W | BreastMNIST Log: mixup |...
+[2026-09-23 21:59:16] [Monitor] GPU: 0.0% | 6233/12227 MB | 63°C | 158.62W | Active Log: [2026-09-23 21:58:53] [Monitor] GPU: 40.0% | 6233/12227 MB | 72°C | 177.2W | BreastMNIST Log: mixup ...
+[2026-09-23 21:59:46] [Monitor] GPU: 100.0% | 7185/12227 MB | 75°C | 204.36W | Active Log: [2026-09-23 21:59:23] [Monitor] GPU: 100.0% | 6233/12227 MB | 71°C | 117.5W | BreastMNIST Log: mixup...
+[2026-09-23 22:00:16] [Monitor] GPU: 0.0% | 7185/12227 MB | 63°C | 194.72W | Active Log: [2026-09-23 21:59:53] [Monitor] GPU: 41.0% | 7185/12227 MB | 72°C | 174.2W | BreastMNIST Log: mixup ...
+[2026-09-23 22:00:46] [Monitor] GPU: 38.0% | 7185/12227 MB | 65°C | 163.7W | Active Log: [2026-09-23 22:00:23] [Monitor] GPU: 0.0% | 7185/12227 MB | 62°C | 138.8W | BreastMNIST Log: mixup |...
+[2026-09-23 22:01:16] [Monitor] GPU: 100.0% | 7185/12227 MB | 75°C | 117.72W | Active Log: [2026-09-23 22:00:53] [Monitor] GPU: 100.0% | 7185/12227 MB | 75°C | 109.3W | BreastMNIST Log: mixup...
+[2026-09-23 22:01:46] [Monitor] GPU: 0.0% | 7051/12227 MB | 68°C | 123.54W | Active Log: [2026-09-23 22:01:23] [Monitor] GPU: 100.0% | 7185/12227 MB | 75°C | 201.7W | BreastMNIST Log: mixup...
+[2026-09-23 22:02:16] [Monitor] GPU: 100.0% | 7051/12227 MB | 74°C | 138.55W | Active Log: [2026-09-23 22:01:53] [Monitor] GPU: 100.0% | 7051/12227 MB | 74°C | 125.4W | BreastMNIST Log: mixup...
+[2026-09-23 22:02:46] [Monitor] GPU: 73.0% | 7051/12227 MB | 65°C | 235.75W | Active Log: [2026-09-23 22:02:23] [Monitor] GPU: 100.0% | 7051/12227 MB | 67°C | 234.5W | BreastMNIST Log: mixup...
+[2026-09-23 22:03:16] [Monitor] GPU: 7.0% | 2389/12227 MB | 63°C | 133.15W | Active Log: [2026-09-23 22:02:53] [Monitor] GPU: 0.0% | 7051/12227 MB | 63°C | 153.5W | BreastMNIST Log: mixup |...
+[2026-09-23 22:03:46] [Monitor] GPU: 100.0% | 6233/12227 MB | 73°C | 122.23W | Active Log: [2026-09-23 22:03:24] [Monitor] GPU: 100.0% | 6233/12227 MB | 76°C | 160.0W | BreastMNIST Log: mixup...
+[2026-09-23 22:04:16] [Monitor] GPU: 100.0% | 6233/12227 MB | 71°C | 124.21W | Active Log: [2026-09-23 22:03:54] [Monitor] GPU: 100.0% | 6233/12227 MB | 68°C | 182.0W | BreastMNIST Log: mixup...
+[2026-09-23 22:04:46] [Monitor] GPU: 100.0% | 6233/12227 MB | 75°C | 122.13W | Active Log: [2026-09-23 22:04:24] [Monitor] GPU: 53.0% | 6233/12227 MB | 68°C | 181.5W | BreastMNIST Log: mixup ...
+[2026-09-23 22:05:16] [Monitor] GPU: 100.0% | 7185/12227 MB | 76°C | 161.1W | Active Log: [2026-09-23 22:04:54] [Monitor] GPU: 45.0% | 7185/12227 MB | 67°C | 217.6W | BreastMNIST Log: mixup ...
+[2026-09-23 22:05:46] [Monitor] GPU: 100.0% | 7185/12227 MB | 75°C | 173.72W | Active Log: [2026-09-23 22:05:24] [Monitor] GPU: 55.0% | 7185/12227 MB | 69°C | 209.8W | BreastMNIST Log: mixup ...
+[2026-09-23 22:06:16] [Monitor] GPU: 0.0% | 7185/12227 MB | 64°C | 196.5W | Active Log: [2026-09-23 22:05:54] [Monitor] GPU: 0.0% | 7185/12227 MB | 63°C | 175.2W | BreastMNIST Log: mixup |...
+[2026-09-23 22:06:46] [Monitor] GPU: 100.0% | 7051/12227 MB | 75°C | 207.27W | Active Log: [2026-09-23 22:06:24] [Monitor] GPU: 0.0% | 7185/12227 MB | 62°C | 124.5W | BreastMNIST Log: mixup |...
+[2026-09-23 22:07:16] [Monitor] GPU: 0.0% | 7051/12227 MB | 64°C | 200.47W | Active Log: [2026-09-23 22:06:54] [Monitor] GPU: 52.0% | 7051/12227 MB | 69°C | 186.5W | BreastMNIST Log: mixup ...
+[2026-09-23 22:07:46] [Monitor] GPU: 0.0% | 7051/12227 MB | 63°C | 126.14W | Active Log: [2026-09-23 22:07:24] [Monitor] GPU: 20.0% | 7051/12227 MB | 63°C | 127.4W | BreastMNIST Log: mixup ...
+[2026-09-23 22:08:16] [Monitor] GPU: 100.0% | 7051/12227 MB | 73°C | 119.47W | Active Log: [2026-09-23 22:07:54] [Monitor] GPU: 100.0% | 7051/12227 MB | 76°C | 140.2W | BreastMNIST Log: mixup...
+[2026-09-23 22:08:46] [Monitor] GPU: 35.0% | 6233/12227 MB | 66°C | 177.22W | Active Log: [2026-09-23 22:08:24] [Monitor] GPU: 95.0% | 5873/12227 MB | 73°C | 80.4W | BreastMNIST Log: mixup |...
+[2026-09-23 22:09:16] [Monitor] GPU: 19.0% | 6233/12227 MB | 62°C | 176.26W | Active Log: [2026-09-23 22:08:54] [Monitor] GPU: 99.0% | 6233/12227 MB | 72°C | 108.8W | BreastMNIST Log: mixup ...
+[2026-09-23 22:09:47] [Monitor] GPU: 4.0% | 6233/12227 MB | 62°C | 182.0W | Active Log: [2026-09-23 22:09:24] [Monitor] GPU: 96.0% | 6233/12227 MB | 69°C | 116.8W | BreastMNIST Log: mixup ...
+[2026-09-23 22:10:17] [Monitor] GPU: 100.0% | 7185/12227 MB | 75°C | 118.18W | Active Log: [2026-09-23 22:09:54] [Monitor] GPU: 40.0% | 6233/12227 MB | 65°C | 109.0W | BreastMNIST Log: mixup ...
+[2026-09-23 22:10:47] [Monitor] GPU: 19.0% | 7185/12227 MB | 66°C | 213.3W | Active Log: [2026-09-23 22:10:24] [Monitor] GPU: 15.0% | 7185/12227 MB | 63°C | 177.5W | BreastMNIST Log: mixup ...
+[2026-09-23 22:11:17] [Monitor] GPU: 0.0% | 7185/12227 MB | 63°C | 142.85W | Active Log: [2026-09-23 22:10:54] [Monitor] GPU: 0.0% | 7185/12227 MB | 62°C | 126.9W | BreastMNIST Log: mixup |...
+[2026-09-23 22:11:47] [Monitor] GPU: 3.0% | 7051/12227 MB | 63°C | 164.51W | Active Log: [2026-09-23 22:11:24] [Monitor] GPU: 100.0% | 7185/12227 MB | 74°C | 125.6W | BreastMNIST Log: mixup...
+[2026-09-23 22:12:17] [Monitor] GPU: 0.0% | 7051/12227 MB | 63°C | 130.58W | Active Log: [2026-09-23 22:11:54] [Monitor] GPU: 76.0% | 7051/12227 MB | 72°C | 115.5W | BreastMNIST Log: mixup ...
+[2026-09-23 22:12:47] [Monitor] GPU: 100.0% | 7051/12227 MB | 75°C | 132.66W | Active Log: [2026-09-23 22:12:24] [Monitor] GPU: 100.0% | 7051/12227 MB | 75°C | 149.2W | BreastMNIST Log: mixup...
+[2026-09-23 22:13:17] [Monitor] GPU: 100.0% | 7051/12227 MB | 76°C | 172.28W | Active Log: [2026-09-23 22:12:55] [Monitor] GPU: 100.0% | 7051/12227 MB | 73°C | 210.4W | BreastMNIST Log: mixup...
+[2026-09-23 22:13:47] [Monitor] GPU: 0.0% | 6233/12227 MB | 65°C | 182.39W | Active Log: [2026-09-23 22:13:25] [Monitor] GPU: 0.0% | 7051/12227 MB | 64°C | 202.4W | BreastMNIST Log: mixup |...
+[2026-09-23 22:14:17] [Monitor] GPU: 100.0% | 6233/12227 MB | 76°C | 172.65W | Active Log: [2026-09-23 22:13:55] [Monitor] GPU: 0.0% | 6233/12227 MB | 62°C | 154.6W | BreastMNIST Log: mixup |...
+[2026-09-23 22:14:47] [Monitor] GPU: 37.0% | 6233/12227 MB | 66°C | 194.87W | Active Log: [2026-09-23 22:14:25] [Monitor] GPU: 0.0% | 6233/12227 MB | 63°C | 166.1W | BreastMNIST Log: mixup |...
+[2026-09-23 22:15:17] [Monitor] GPU: 0.0% | 7185/12227 MB | 63°C | 154.6W | Active Log: [2026-09-23 22:14:55] [Monitor] GPU: 0.0% | 6233/12227 MB | 62°C | 135.7W | BreastMNIST Log: mixup |...
+[2026-09-23 22:15:47] [Monitor] GPU: 0.0% | 7185/12227 MB | 62°C | 138.65W | Active Log: [2026-09-23 22:15:25] [Monitor] GPU: 100.0% | 7185/12227 MB | 74°C | 165.2W | BreastMNIST Log: mixup...
+[2026-09-23 22:16:17] [Monitor] GPU: 100.0% | 7185/12227 MB | 77°C | 170.51W | Active Log: [2026-09-23 22:15:55] [Monitor] GPU: 100.0% | 7185/12227 MB | 77°C | 180.3W | BreastMNIST Log: mixup...
+[2026-09-23 22:16:47] [Monitor] GPU: 0.0% | 7185/12227 MB | 63°C | 199.59W | Active Log: [2026-09-23 22:16:25] [Monitor] GPU: 0.0% | 7185/12227 MB | 63°C | 190.9W | BreastMNIST Log: mixup |...
+[2026-09-23 22:17:17] [Monitor] GPU: 100.0% | 7051/12227 MB | 77°C | 173.78W | Active Log: [2026-09-23 22:16:55] [Monitor] GPU: 100.0% | 7051/12227 MB | 66°C | 236.8W | BreastMNIST Log: mixup...
+[2026-09-23 22:17:47] [Monitor] GPU: 0.0% | 7051/12227 MB | 65°C | 221.94W | Active Log: [2026-09-23 22:17:25] [Monitor] GPU: 0.0% | 7051/12227 MB | 64°C | 211.1W | BreastMNIST Log: mixup |...
+[2026-09-23 22:18:17] [Monitor] GPU: 0.0% | 7051/12227 MB | 63°C | 127.99W | Active Log: [2026-09-23 22:17:55] [Monitor] GPU: 0.0% | 7051/12227 MB | 63°C | 123.9W | BreastMNIST Log: mixup |...
+[2026-09-23 22:18:47] [Monitor] GPU: 36.0% | 6205/12227 MB | 68°C | 195.15W | Active Log: [2026-09-23 22:18:25] [Monitor] GPU: 42.0% | 7051/12227 MB | 70°C | 229.5W | BreastMNIST Log: mixup ...
+[2026-09-23 22:19:17] [Monitor] GPU: 73.0% | 6205/12227 MB | 75°C | 181.49W | Active Log: [2026-09-23 22:18:55] [Monitor] GPU: 0.0% | 6205/12227 MB | 63°C | 145.0W | BreastMNIST Log: nomixup...
+[2026-09-23 22:19:48] [Monitor] GPU: 0.0% | 6205/12227 MB | 64°C | 181.63W | Active Log: [2026-09-23 22:19:25] [Monitor] GPU: 0.0% | 6205/12227 MB | 62°C | 145.4W | BreastMNIST Log: nomixup...
+[2026-09-23 22:20:18] [Monitor] GPU: 100.0% | 7157/12227 MB | 75°C | 181.86W | Active Log: [2026-09-23 22:19:55] [Monitor] GPU: 89.0% | 6205/12227 MB | 71°C | 116.0W | BreastMNIST Log: nomixu...
+[2026-09-23 22:20:48] [Monitor] GPU: 100.0% | 7157/12227 MB | 77°C | 179.0W | Active Log: [2026-09-23 22:20:25] [Monitor] GPU: 0.0% | 7157/12227 MB | 62°C | 138.8W | BreastMNIST Log: nomixup...
+[2026-09-23 22:21:18] [Monitor] GPU: 41.0% | 7157/12227 MB | 71°C | 170.7W | Active Log: [2026-09-23 22:20:56] [Monitor] GPU: 98.0% | 7157/12227 MB | 70°C | 102.0W | BreastMNIST Log: nomixu...
+[2026-09-23 22:21:48] [Monitor] GPU: 100.0% | 7157/12227 MB | 77°C | 191.98W | Active Log: [2026-09-23 22:21:26] [Monitor] GPU: 100.0% | 7157/12227 MB | 76°C | 166.9W | BreastMNIST Log: nomix...
+[2026-09-23 22:22:18] [Monitor] GPU: 100.0% | 7023/12227 MB | 73°C | 140.3W | Active Log: [2026-09-23 22:21:56] [Monitor] GPU: 8.0% | 2389/12227 MB | 63°C | 126.0W | BreastMNIST Log: nomixup...
+[2026-09-23 22:22:48] [Monitor] GPU: 100.0% | 7023/12227 MB | 75°C | 214.22W | Active Log: [2026-09-23 22:22:26] [Monitor] GPU: 100.0% | 7023/12227 MB | 74°C | 229.4W | BreastMNIST Log: nomix...
+[2026-09-23 22:23:18] [Monitor] GPU: 57.0% | 7023/12227 MB | 73°C | 178.73W | Active Log: [2026-09-23 22:22:56] [Monitor] GPU: 100.0% | 7023/12227 MB | 72°C | 116.6W | BreastMNIST Log: nomix...
+[2026-09-23 22:23:48] [Monitor] GPU: 0.0% | 2389/12227 MB | 59°C | 38.74W | Active Log: [2026-09-23 22:23:26] [Monitor] GPU: 100.0% | 7023/12227 MB | 75°C | 186.5W | BreastMNIST Log: nomix...
+[2026-09-23 22:24:18] [Monitor] GPU: 0.0% | 2389/12227 MB | 52°C | 17.62W | Active Log: [2026-09-23 22:23:56] [Monitor] GPU: 0.0% | 2389/12227 MB | 57°C | 38.3W | BreastMNIST Log: MixUp | ...
+[2026-09-23 22:24:48] [Monitor] GPU: 0.0% | 2389/12227 MB | 49°C | 17.08W | Active Log: [2026-09-23 22:24:26] [Monitor] GPU: 0.0% | 2389/12227 MB | 51°C | 17.1W | BreastMNIST Log: MixUp | ...
+[2026-09-23 22:25:18] [Monitor] GPU: 0.0% | 1945/12227 MB | 47°C | 16.62W | Active Log: [2026-09-23 22:24:56] [Monitor] GPU: 0.0% | 2389/12227 MB | 48°C | 16.8W | BreastMNIST Log: MixUp | ...
+[2026-09-23 22:25:48] [Monitor] GPU: 0.0% | 1945/12227 MB | 45°C | 16.23W | Active Log: [2026-09-23 22:25:47] Cooldown remaining: 100s......
+[2026-09-23 22:26:18] [Monitor] GPU: 0.0% | 2253/12227 MB | 45°C | 16.04W | Active Log: [2026-09-23 22:26:07] Cooldown remaining: 80s......
+[2026-09-23 22:26:48] [Monitor] GPU: 0.0% | 2253/12227 MB | 44°C | 16.85W | Active Log: [2026-09-23 22:26:47] Cooldown remaining: 40s......
+[2026-09-23 22:27:18] [Monitor] GPU: 0.0% | 1945/12227 MB | 43°C | 16.72W | Active Log: [2026-09-23 22:27:07] Cooldown remaining: 20s......
+[2026-09-23 22:27:48] [Monitor] GPU: 0.0% | 2255/12227 MB | 44°C | 30.27W | Active Log: Preflight: convnext_tiny...
+[2026-09-23 22:28:18] [Monitor] GPU: 0.0% | 1948/12227 MB | 43°C | 15.69W | Active Log: [2026-09-23 22:27:57] EXECUTION ENCOUNTERED ERRORS....
+[2026-09-23 22:28:18] ================================================================================
+[2026-09-23 22:28:18] >>> Prior tasks finished: No active BreastMNIST/RetinaMNIST orchestrators found!
+[2026-09-23 22:28:18] ================================================================================
+[2026-09-23 22:28:18] Cleaning GPU memory and cache...
+[2026-09-23 22:28:19] Memory cleanup: Cache cleaned
+[2026-09-23 22:28:19] ================================================================================
+[2026-09-23 22:28:19] Entering cooldown period (120 seconds) to allow GPU recovery...
+[2026-09-23 22:28:19] ================================================================================
+[2026-09-23 22:28:19] Cooldown remaining: 120s...
+[2026-09-23 22:28:39] Cooldown remaining: 100s...
+[2026-09-23 22:28:59] Cooldown remaining: 80s...
+[2026-09-23 22:29:19] Cooldown remaining: 60s...
+[2026-09-23 22:29:39] Cooldown remaining: 40s...
+[2026-09-23 22:29:59] Cooldown remaining: 20s...
+[2026-09-23 22:30:19] Cooldown finished.
+[2026-09-23 22:30:19] ================================================================================
+[2026-09-23 22:30:19] STAGE 1: Smoke Test (QUICK = True)
+[2026-09-23 22:30:19] ================================================================================
+[2026-09-23 22:30:19] Configured PlantDisease_Audited_v2_1_Checked.ipynb with QUICK = True
+[2026-09-23 22:30:19] Cleaning GPU memory and cache...
+[2026-09-23 22:30:20] Memory cleanup: Cache cleaned
+[2026-09-23 22:30:20] ================================================================================
+[2026-09-23 22:30:20] Starting Smoke Test (QUICK=True): PlantDisease_Audited_v2_1_Checked.ipynb
+[2026-09-23 22:30:20] ================================================================================
+Python 3.12.14 | /home/ice/miniforge3/envs/ml/bin/python
+NVIDIA driver: NVIDIA GeForce RTX 5070, 595.91.07, 12227 MiB
+PyTorch OK: 2.13.0+cu132 (CUDA 13.2) on NVIDIA GeForce RTX 5070, capability [12, 0]
+Other packages: already installed
+
+Everything is installed. Continue with the next cells.
+Python 3.12.14 | torch 2.13.0+cu132 | CUDA build 13.2
+GPU: NVIDIA GeForce RTX 5070 | capability (12, 0) | 12.3 GB
+GPU test OK
+OK       /Research/Plant/archive(1)/plantvillage dataset
+OK       /Research/Plant/archive/train
+OK       /Research/Plant/archive/test
+OK       /Research/Plant/plant-pathology-2020-fgvc7
+QUICK = True | results -> /Research/Plant/results_audited_v2_1_quick | data -> /Research/Plant/pvdata
+/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/tqdm/auto.py:21: TqdmWarning: IProgress not found. Please update jupyter and ipywidgets. See https://ipywidgets.readthedocs.io/en/stable/user_install.html
+  from .autonotebook import tqdm as notebook_tqdm
+torch 2.13.0+cu132 | timm 1.0.30 | NVIDIA GeForce RTX 5070 | AMP dtype torch.bfloat16
+core ready
+PlantVillage color    : /Research/Plant/archive(1)/plantvillage dataset/color
+PlantVillage segmented: /Research/Plant/archive(1)/plantvillage dataset/segmented
+PlantDoc folders: ['/Research/Plant/archive/train', '/Research/Plant/archive/test']
+PlantVillage: 54305 images, 38 classes
+  training pool 37274 | baseline train subset 1506 | val 2095 | test 1041
+  baseline optimizer images = 2.77% of full dataset = 4.04% of training pool
+  official leaf-map matches = 75.70% of images; unmatched images use synthetic identifier groups
+  split fingerprint: 0520e5ade858a5c8 | run signature: 35f9d41266ae237f
+Reusing image cache pv_color_224_f193ce38e8.npy (54305 images)
+   pv_color: loaded 8.2 GB into RAM in 9s
+Segmented images matched: 100.00%
+Reusing image cache pv_segmented_224_5c47f4704a.npy (40410 images)
+   pv_segmented: loaded 6.1 GB into RAM in 12s
+PlantDoc folders used: ['/Research/Plant/archive/train', '/Research/Plant/archive/test']
+Loaded 585 Cropped-PlantDoc in 1s (0 unreadable)
+Cropped-PlantDoc: 585 images, 28 matched classes; unmatched folders: []
+Plant Pathology 2020 root: /Research/Plant/plant-pathology-2020-fgvc7
+Loaded 346 PlantPath2020 in 0s (0 unreadable)
+Plant Pathology 2020: 346 single-label images
+External test sets: {'PlantDoc': 585, 'PlantPath2020': 346}
+saved table: nb1_dataset_stats.tex
+saved table: nb1_plantdoc_mapping.tex
+saved figure: nb1_dataset_samples
+
+===== CMP_resnet18_s0 =====
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    ep 01 | train loss 3.5696 acc 0.0969 | val loss 3.3867 acc 0.2726 F1 0.0597 | 2s | 1066 img/s, GPU 36%, 1.0 GB
+  TEST acc 0.3199 F1 0.0681 | PlantDoc F1 38-way 0.0264 / restricted 0.0301 | PlantPath2020 F1 38-way 0.0058 / restricted 0.2069 | 0.0 min
+
+===== CMP_mobilenetv3_large_100_s0 =====
+    ep 01 | train loss 2.8471 acc 0.2888 | val loss 1.4054 acc 0.6482 F1 0.4290 | 11s | 174 img/s, GPU 7%, 1.7 GB
+  TEST acc 0.6599 F1 0.4425 | PlantDoc F1 38-way 0.0691 / restricted 0.0839 | PlantPath2020 F1 38-way 0.0568 / restricted 0.2310 | 0.2 min
+
+===== ABL_A0_s0: Baseline (full setting) =====
+    ep 01 | train loss 3.5696 acc 0.0969 | val loss 3.3867 acc 0.2726 F1 0.0597 | 1s | 2127 img/s, GPU 100%, 1.1 GB
+  pv_color_f1 0.0681 | pv_segmented_f1 0.0482 | PlantDoc_f1 0.0301 | PlantPath2020_f1 0.2069
+
+===== ABL_A1_s0: No ImageNet pre-training =====
+    ep 01 | train loss 3.5054 acc 0.1122 | val loss 3.3082 acc 0.2067 F1 0.0276 | 1s | 2127 img/s, GPU 100%, 1.1 GB
+    ep 02 | train loss 2.8680 acc 0.2776 | val loss 2.6725 acc 0.2897 F1 0.0605 | 1s | 2128 img/s, GPU 100%, 1.1 GB
+    ep 03 | train loss 2.4627 acc 0.3546 | val loss 2.3518 acc 0.3947 F1 0.1586 | 1s | 2117 img/s, GPU 100%, 1.1 GB
+    ep 04 | train loss 2.1984 acc 0.4462 | val loss 2.1662 acc 0.4511 F1 0.2230 | 1s | 2104 img/s, GPU 97%, 1.1 GB
+    ep 05 | train loss 1.9660 acc 0.5100 | val loss 2.0370 acc 0.4587 F1 0.2360 | 2s | 2102 img/s, GPU 100%, 1.1 GB
+    ep 06 | train loss 1.7988 acc 0.5412 | val loss 1.8588 acc 0.5384 F1 0.3050 | 1s | 2068 img/s, GPU 77%, 1.1 GB
+    ep 07 | train loss 1.6465 acc 0.5876 | val loss 1.7531 acc 0.5542 F1 0.3152 | 1s | 2042 img/s, GPU 100%, 1.1 GB
+    ep 08 | train loss 1.5006 acc 0.6162 | val loss 1.7579 acc 0.5260 F1 0.3196 | 2s | 2124 img/s, GPU 100%, 1.1 GB
+    ep 09 | train loss 1.3886 acc 0.6527 | val loss 1.6162 acc 0.5733 F1 0.3653 | 1s | 2084 img/s, GPU 100%, 1.1 GB
+    ep 10 | train loss 1.2818 acc 0.6740 | val loss 1.5094 acc 0.6024 F1 0.4034 | 1s | 2095 img/s, GPU 100%, 1.1 GB
+    ep 11 | train loss 1.1747 acc 0.6959 | val loss 1.4264 acc 0.6286 F1 0.4258 | 1s | 1989 img/s, GPU 100%, 1.1 GB
+    ep 12 | train loss 1.0993 acc 0.7218 | val loss 1.4010 acc 0.6167 F1 0.4188 | 1s | 2106 img/s, GPU 46%, 1.1 GB
+    ep 13 | train loss 1.0290 acc 0.7410 | val loss 1.3739 acc 0.6210 F1 0.4489 | 1s | 2021 img/s, GPU 90%, 1.1 GB
+    ep 14 | train loss 0.9483 acc 0.7610 | val loss 1.2921 acc 0.6296 F1 0.4440 | 1s | 2124 img/s, GPU 100%, 1.1 GB
+    ep 15 | train loss 0.8774 acc 0.7696 | val loss 1.2242 acc 0.6673 F1 0.4961 | 2s | 2123 img/s, GPU 99%, 1.1 GB
+    ep 16 | train loss 0.8448 acc 0.7835 | val loss 1.2306 acc 0.6625 F1 0.4928 | 1s | 1853 img/s, GPU 100%, 1.1 GB
+    ep 17 | train loss 0.7630 acc 0.8127 | val loss 1.2033 acc 0.6730 F1 0.4890 | 1s | 2113 img/s, GPU 100%, 1.1 GB
+    ep 18 | train loss 0.7113 acc 0.8260 | val loss 1.1919 acc 0.6816 F1 0.5292 | 2s | 1243 img/s, GPU 100%, 1.1 GB
+    ep 19 | train loss 0.6633 acc 0.8353 | val loss 1.1414 acc 0.6773 F1 0.5229 | 2s | 1436 img/s, GPU 98%, 1.1 GB
+    ep 20 | train loss 0.6261 acc 0.8466 | val loss 1.1033 acc 0.6821 F1 0.5063 | 2s | 1058 img/s, GPU 100%, 1.1 GB
+    ep 21 | train loss 0.5702 acc 0.8752 | val loss 1.1049 acc 0.6850 F1 0.5297 | 2s | 1222 img/s, GPU 100%, 1.1 GB
+    ep 22 | train loss 0.5512 acc 0.8758 | val loss 1.0831 acc 0.6897 F1 0.5351 | 2s | 1115 img/s, GPU 100%, 1.1 GB
+    ep 23 | train loss 0.5165 acc 0.8838 | val loss 1.0769 acc 0.6893 F1 0.5253 | 2s | 1055 img/s, GPU 100%, 1.1 GB
+    ep 24 | train loss 0.4902 acc 0.8918 | val loss 1.0384 acc 0.7045 F1 0.5728 | 2s | 1387 img/s, GPU 100%, 1.1 GB
+    ep 25 | train loss 0.4642 acc 0.9037 | val loss 1.1136 acc 0.6735 F1 0.5228 | 2s | 1144 img/s, GPU 100%, 1.1 GB
+    ep 26 | train loss 0.4225 acc 0.9124 | val loss 1.0749 acc 0.6893 F1 0.5265 | 2s | 1224 img/s, GPU 100%, 1.1 GB
+    ep 27 | train loss 0.3964 acc 0.9230 | val loss 1.0646 acc 0.6955 F1 0.5450 | 2s | 1055 img/s, GPU 100%, 1.1 GB
+    ep 28 | train loss 0.3946 acc 0.9177 | val loss 1.0026 acc 0.7098 F1 0.5578 | 2s | 1538 img/s, GPU 100%, 1.1 GB
+    ep 29 | train loss 0.3668 acc 0.9270 | val loss 1.0044 acc 0.7050 F1 0.5529 | 2s | 1055 img/s, GPU 100%, 1.1 GB
+    ep 30 | train loss 0.3521 acc 0.9363 | val loss 0.9520 acc 0.7260 F1 0.5796 | 1s | 1951 img/s, GPU 100%, 1.1 GB
+    ep 31 | train loss 0.3376 acc 0.9343 | val loss 0.9556 acc 0.7294 F1 0.5857 | 2s | 1056 img/s, GPU 100%, 1.1 GB
+    ep 32 | train loss 0.3259 acc 0.9442 | val loss 0.9399 acc 0.7294 F1 0.5951 | 2s | 1494 img/s, GPU 100%, 1.1 GB
+    ep 33 | train loss 0.3268 acc 0.9502 | val loss 0.9328 acc 0.7356 F1 0.5967 | 2s | 1053 img/s, GPU 85%, 1.1 GB
+    ep 34 | train loss 0.3138 acc 0.9482 | val loss 0.9439 acc 0.7327 F1 0.5946 | 2s | 1276 img/s, GPU 100%, 1.1 GB
+    ep 35 | train loss 0.3061 acc 0.9562 | val loss 0.9358 acc 0.7265 F1 0.5972 | 2s | 1152 img/s, GPU 100%, 1.1 GB
+    ep 36 | train loss 0.3135 acc 0.9535 | val loss 0.9511 acc 0.7241 F1 0.5820 | 2s | 1063 img/s, GPU 100%, 1.1 GB
+    ep 37 | train loss 0.2981 acc 0.9562 | val loss 0.9305 acc 0.7313 F1 0.5923 | 2s | 1578 img/s, GPU 100%, 1.1 GB
+    ep 38 | train loss 0.3008 acc 0.9548 | val loss 0.9295 acc 0.7294 F1 0.6046 | 2s | 1055 img/s, GPU 100%, 1.1 GB
+    ep 39 | train loss 0.2997 acc 0.9422 | val loss 0.9281 acc 0.7332 F1 0.6057 | 2s | 1951 img/s, GPU 100%, 1.1 GB
+    ep 40 | train loss 0.3053 acc 0.9489 | val loss 0.9265 acc 0.7346 F1 0.6070 | 2s | 1056 img/s, GPU 100%, 1.1 GB
+  pv_color_f1 0.6549 | pv_segmented_f1 0.0560 | PlantDoc_f1 0.0576 | PlantPath2020_f1 0.2727
+
+===== ABL_A7_s0: Segmented (background-removed) input =====
+    ep 01 | train loss 3.5406 acc 0.1348 | val loss 3.3053 acc 0.2998 F1 0.0534 | 2s | 1056 img/s, GPU 99%, 1.1 GB
+  pv_color_f1 0.0474 | pv_segmented_f1 0.0629 | PlantDoc_f1 0.0213 | PlantPath2020_f1 0.1970
+reused identical Part A training: DS_resnet18_poolf0.20_s0
+
+===== CV_resnet18_fold1 =====
+    1 epochs | last val F1 0.7329 | 1232 img/s, GPU 100%
+  fold 1: OUTER test acc 0.8433 F1 0.7211 | selected epoch 1
+
+===== CV_resnet18_fold2 =====
+    1 epochs | last val F1 0.7600 | 1293 img/s, GPU 97%
+  fold 2: OUTER test acc 0.8930 F1 0.7799 | selected epoch 1
+saved table: nb1_main_results.tex
+saved table: nb1_efficiency.tex
+Pretrained weights actually used (write these in the paper):
+saved table: nb1_cross_dataset.tex
+Reference model selected by mean validation macro-F1: mobilenetv3_large_100
+saved table: nb1_mcnemar.tex
+
+ERROR TRACEBACK:
+[31m---------------------------------------------------------------------------[39m
+[31mValueError[39m                                Traceback (most recent call last)
+[36mCell[39m[36m [39m[32mIn[11][39m[32m, line 114[39m
+[32m    110[39m                 [38;5;28;01mcontinue[39;00m
+[32m    111[39m             _z = np.load(_p)
+[32m    112[39m             [38;5;28;01mif[39;00m [33m"leaf_id"[39m [38;5;28;01mnot[39;00m [38;5;28;01min[39;00m _z.files:
+[32m    113[39m                 [38;5;28;01mraise[39;00m RuntimeError(f"{_p.name} lacks leaf_id; it is stale and must be regenerated.")
+[32m--> [39m[32m114[39m             _lo, _hi = group_bootstrap_f1(_z[[33m"y"[39m], _z[[33m"pred"[39m], _z[[33m"leaf_id"[39m], n_boot=[32m2000[39m, seed=[32m10000[39m + _seed)
+[32m    115[39m             _ci_rows.append({[33m"model"[39m: _m, [33m"seed"[39m: _seed, [33m"f1_ci_low"[39m: float(_lo), [33m"f1_ci_high"[39m: float(_hi)})
+[32m    116[39m     [38;5;28;01mif[39;00m _ci_rows:
+[32m    117[39m         pd.DataFrame(_ci_rows).to_csv(OUT_DIR / [33m"csv"[39m / [33m"group_bootstrap_f1_ci.csv"[39m, index=[38;5;28;01mFalse[39;00m)
+
+[36mFile [39m[32m~/miniforge3/envs/ml/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py:257[39m, in [36mNpzFile.__getitem__[39m[34m(self, key)[39m
+[32m    247[39m [38;5;28mbytes[39m.seek([32m0[39m)
+[32m    248[39m [38;5;28;01mif[39;00m magic == [38;5;28mformat[39m.MAGIC_PREFIX:
+[32m    249[39m     [38;5;66;03m# FIXME: This seems like it will copy strings around[39;00m
+[32m    250[39m     [38;5;66;03m#   more than is strictly necessary.  The zipfile[39;00m
+[32m   (...)[39m[32m    255[39m     [38;5;66;03m#   (or at least uncompress) the data[39;00m
+[32m    256[39m     [38;5;66;03m#   directly into the array memory.[39;00m
+[32m--> [39m[32m257[39m     [38;5;28;01mreturn[39;00m [30;43mformat[39;49m[30;43m.[39;49m[30;43mread_array[39;49m[30;43m([39;49m
+[32m    258[39m [30;43m        [39;49m[30;43mbytes[39;49m[30;43m,[39;49m
+[32m    259[39m [30;43m        [39;49m[30;43mallow_pickle[39;49m[30;43m=[39;49m[30;43mself[39;49m[30;43m.[39;49m[30;43mallow_pickle[39;49m[30;43m,[39;49m
+[32m    260[39m [30;43m        [39;49m[30;43mpickle_kwargs[39;49m[30;43m=[39;49m[30;43mself[39;49m[30;43m.[39;49m[30;43mpickle_kwargs[39;49m[30;43m,[39;49m
+[32m    261[39m [30;43m        [39;49m[30;43mmax_header_size[39;49m[30;43m=[39;49m[30;43mself[39;49m[30;43m.[39;49m[30;43mmax_header_size[39;49m
+[32m    262[39m [30;43m    [39;49m[30;43m)[39;49m
+[32m    263[39m [38;5;28;01melse[39;00m:
+[32m    264[39m     [38;5;28;01mreturn[39;00m [38;5;28mbytes[39m.read()
+
+[36mFile [39m[32m~/miniforge3/envs/ml/lib/python3.12/site-packages/numpy/lib/_format_impl.py:833[39m, in [36mread_array[39m[34m(fp, allow_pickle, pickle_kwargs, max_header_size)[39m
+[32m    830[39m [38;5;28;01mif[39;00m dtype.hasobject:
+[32m    831[39m     [38;5;66;03m# The array contained Python objects. We need to unpickle the data.[39;00m
+[32m    832[39m     [38;5;28;01mif[39;00m [38;5;129;01mnot[39;00m allow_pickle:
+[32m--> [39m[32m833[39m         [38;5;28;01mraise[39;00m [38;5;167;01mValueError[39;00m([33m"[39m[33mObject arrays cannot be loaded when [39m[33m"[39m
+[32m    834[39m                          [33m"[39m[33mallow_pickle=False[39m[33m"[39m)
+[32m    835[39m     [38;5;28;01mif[39;00m pickle_kwargs [38;5;129;01mis[39;00m [38;5;28;01mNone[39;00m:
+[32m    836[39m         pickle_kwargs = {}
+
+[31mValueError[39m: Object arrays cannot be loaded when allow_pickle=False
+[2026-09-23 22:34:03] Execution failed after 3.72 minutes: An error occurred while executing the following cell:
+------------------
+# ===================== RESULTS A: tables + figures =====================
+R_all = load_runs()
+R = R_all[R_all.get("part") == "CMP"] if len(R_all) else R_all
+if len(R):
+    order = [m for m in MODELS if m in set(R["model"])]
+    n_seeds = int(R.groupby("model").size().min())
+    cols = ["test_acc", "test_prec", "test_rec", "test_f1"]
+    mean, std, _ = agg(R, "model", cols); mean, std = mean.loc[order], std.loc[order]
+    cs = {c: pm_strings(mean[c], std[c]) for c in cols}
+    write_tex_table("nb1_main_results", ["Model", "Accuracy (\\%)", "Precision (\\%)", "Recall (\\%)", "Macro-F1 (\\%)"],
+                    [[NICE.get(m, tex_escape(m))] + [cs[c][i] for c in cols] for i, m in enumerate(order)],
+                    f"Test results on the held-out PlantVillage test set ({len(TEST_IDX):,} images) with "
+                    f"{TRAIN_POOL_FRAC*100:.0f}\\% of the fixed training pool used for optimization. Mean $\\pm$ std over {n_seeds} seeds; "
+                    "precision, recall and F1 are macro-averaged. Best in bold.", "tab:main_results")
+    out = mean.add_suffix("_mean").join(std.add_suffix("_std")); out.to_csv(OUT_DIR / "csv" / "main_results.csv"); display(out)
+
+    E = R.dropna(subset=["params_m"]).drop_duplicates("model").set_index("model") if "params_m" in R else None
+    tt = R.groupby("model")["train_time_min"].mean()
+    if E is not None and len(E):
+        rows = [[NICE.get(m, tex_escape(m)), f"{E.loc[m,'params_m']:.2f}", f"{E.loc[m,'gmacs']:.2f}",
+                 f"{E.loc[m,'latency_ms']:.2f}", f"{E.loc[m,'throughput']:.0f}", f"{tt[m]:.1f}"] for m in order if m in E.index]
+        write_tex_table("nb1_efficiency", ["Model", "Params (M)", "GMACs", "Latency (ms)", "Throughput (img/s)", "Train time (min)"],
+                        rows, f"Model complexity and speed at $224\\times224$ input on one {tex_escape(GPU_NAME)}. "
+                              f"Latency: batch size 1, FP32. Throughput: batch size 128, {AMP_NAME}. "
+                              "Training time: mean per run.", "tab:efficiency")
+        pd.DataFrame(rows, columns=["model", "params_m", "gmacs", "latency_ms", "throughput", "train_min"]).to_csv(
+            OUT_DIR / "csv" / "efficiency.csv", index=False)
+
+    if "pretrained_weights" in R:
+        pw = R.dropna(subset=["pretrained_weights"]).drop_duplicates("model")[["model", "pretrained_weights"]]
+        pw.to_csv(OUT_DIR / "csv" / "pretrained_weights.csv", index=False)
+        print("Pretrained weights actually used (write these in the paper):")
+        display(pw)
+    ext_names = [k for k in ["PlantDoc", "PlantPath2020"] if f"{k}_f1" in R.columns]
+    if ext_names:
+        # Always expose BOTH protocols: full 38-way classifier and restricted known-label-space classifier.
+        cols = ["test_acc", "test_f1"]
+        heads = ["PV Acc", "PV F1"]
+        for k in ext_names:
+            label = "Cropped-PD" if k == "PlantDoc" else "PP2020"
+            cols += [f"{k}_acc_all38", f"{k}_f1_all38", f"{k}_acc", f"{k}_f1"]
+            heads += [f"{label} Acc (38)", f"{label} F1 (38)", f"{label} Acc (R)", f"{label} F1 (R)"]
+        mean, std, _ = agg(R, "model", cols); mean, std = mean.loc[order], std.loc[order]
+        cs = {c: pm_strings(mean[c], std[c]) for c in cols}
+        write_tex_table("nb1_cross_dataset", ["Model"] + heads,
+                        [[NICE.get(m, tex_escape(m))] + [cs[c][i] for c in cols] for i, m in enumerate(order)],
+                        "Cross-dataset generalization (\\%, mean $\\pm$ std over seeds). External datasets are evaluated "
+                        "without fine-tuning. Columns marked (38) use the original unrestricted 38-class PlantVillage "
+                        "classifier. Columns marked (R) restrict prediction to the target dataset's known matched label "
+                        "space and are reported separately as an oracle/known-label-space protocol.",
+                        "tab:cross_dataset", wide=True)
+        mean.add_suffix("_mean").join(std.add_suffix("_std")).to_csv(OUT_DIR / "csv" / "cross_dataset_both_protocols.csv")
+
+    if "val_f1_best" not in R.columns or R["val_f1_best"].isna().all():
+        raise RuntimeError("val_f1_best is missing; rerun Part A with this audited protocol before selecting a model.")
+    best_model = R.groupby("model")["val_f1_best"].mean().idxmax()
+    print("Reference model selected by mean validation macro-F1:", best_model)
+    mc = []
+    for seed in SEEDS:
+        ref_path = OUT_DIR / "preds" / f"CMP_{best_model}_s{seed}.npz"
+        if not ref_path.exists():
+            continue
+        ref_s = np.load(ref_path)
+        tmp = []
+        for m in order:
+            if m == best_model:
+                continue
+            pth = OUT_DIR / "preds" / f"CMP_{m}_s{seed}.npz"
+            if not pth.exists():
+                continue
+            o = np.load(pth)
+            aok, bok = ref_s["pred"] == ref_s["y"], o["pred"] == o["y"]
+            n01, n10 = int((aok & ~bok).sum()), int((~aok & bok).sum())
+            p = binomtest(min(n01, n10), n01 + n10, 0.5).pvalue if (n01 + n10) > 0 else 1.0
+            tmp.append({"seed": seed, "model": m, "n01": n01, "n10": n10, "p_raw": p})
+        adj = holm_adjust([x["p_raw"] for x in tmp])
+        for x, pa in zip(tmp, adj):
+            x["p_holm"] = float(pa); mc.append(x)
+    mcdf = pd.DataFrame(mc)
+    if len(mcdf):
+        mcdf.to_csv(OUT_DIR / "csv" / "mcnemar_all_seeds_holm.csv", index=False)
+        s0 = mcdf[mcdf["seed"] == SEEDS[0]]
+        bn = NICE.get(best_model, tex_escape(best_model))
+        rows = [[NICE.get(r.model, tex_escape(r.model)), str(int(r.n01)), str(int(r.n10)),
+                 "$<$0.001" if r.p_holm < 0.001 else f"{r.p_holm:.3f}"] for r in s0.itertuples()]
+        write_tex_table("nb1_mcnemar", ["Compared model", "$n_{01}$", "$n_{10}$", "Holm-adjusted $p$"], rows,
+                        f"Exact McNemar comparisons between {bn} and each other architecture on the fixed leaf-group-aware "
+                        f"PlantVillage test set for seed {SEEDS[0]}. Holm correction controls the family-wise error rate "
+                        "across architecture comparisons. Seed-wise results for all seeds are saved in the accompanying CSV.",
+                        "tab:mcnemar", resize=False)
+        display(mcdf)
+
+    # Group-aware bootstrap CIs: resample physical leaf groups, not individual images.
+    def group_bootstrap_f1(y, pred, groups, n_boot=2000, seed=12345):
+        y, pred, groups = np.asarray(y), np.asarray(pred), np.asarray(groups)
+        uniq = np.unique(groups); members = {g: np.where(groups == g)[0] for g in uniq}
+        rng = np.random.RandomState(seed); vals = np.empty(n_boot, float)
+        labs = np.unique(y)
+        for bi in range(n_boot):
+            sampled = rng.choice(uniq, size=len(uniq), replace=True)
+            idx = np.concatenate([members[g] for g in sampled])
+            vals[bi] = f1_score(y[idx], pred[idx], labels=labs, average="macro", zero_division=0)
+        return np.quantile(vals, [0.025, 0.975])
+
+    _ci_rows = []
+    for _m in order:
+        for _seed in SEEDS:
+            _p = OUT_DIR / "preds" / f"CMP_{_m}_s{_seed}.npz"
+            if not _p.exists():
+                continue
+            _z = np.load(_p)
+            if "leaf_id" not in _z.files:
+                raise RuntimeError(f"{_p.name} lacks leaf_id; it is stale and must be regenerated.")
+            _lo, _hi = group_bootstrap_f1(_z["y"], _z["pred"], _z["leaf_id"], n_boot=2000, seed=10000 + _seed)
+            _ci_rows.append({"model": _m, "seed": _seed, "f1_ci_low": float(_lo), "f1_ci_high": float(_hi)})
+    if _ci_rows:
+        pd.DataFrame(_ci_rows).to_csv(OUT_DIR / "csv" / "group_bootstrap_f1_ci.csv", index=False)
+
+    # Rank transfer is descriptive/exploratory because the number of architectures is small.
+    try:
+        from scipy.stats import spearmanr
+        _rank_rows = []
+        _pv = R.groupby("model")["test_f1"].mean()
+        for _k in ext_names:
+            _c = f"{_k}_f1_all38"
+            if _c in R.columns:
+                _ex = R.groupby("model")[_c].mean()
+                _ix = _pv.index.intersection(_ex.index)
+                _rho, _pval = spearmanr(_pv.loc[_ix], _ex.loc[_ix])
+                _rank_rows.append({"external_dataset": _k, "protocol": "unrestricted_38way",
+                                   "n_models": len(_ix), "spearman_rho": float(_rho), "p_value": float(_pval)})
+        if _rank_rows:
+            pd.DataFrame(_rank_rows).to_csv(OUT_DIR / "csv" / "rank_transfer_spearman.csv", index=False)
+            display(pd.DataFrame(_rank_rows))
+    except Exception as _e:
+        print("Spearman analysis skipped:", _e)
+
+    ref = np.load(OUT_DIR / "preds" / f"CMP_{best_model}_s{SEEDS[0]}.npz")
+    rep = classification_report(ref["y"], ref["pred"], labels=np.arange(NUM_CLASSES), target_names=CLASSES,
+                                output_dict=True, zero_division=0)
+    pc = pd.DataFrame(rep).T.iloc[:NUM_CLASSES]; pc.to_csv(OUT_DIR / "csv" / "per_class_best.csv")
+    write_tex_table("nb1_per_class", ["ID", "Class", "Precision", "Recall", "F1", "Support"],
+                    [[str(i + 1), tex_escape(pretty_cls(c)), f"{pc.loc[c,'precision']*100:.1f}", f"{pc.loc[c,'recall']*100:.1f}",
+                      f"{pc.loc[c,'f1-score']*100:.1f}", str(int(pc.loc[c, 'support']))] for i, c in enumerate(CLASSES)],
+                    f"Per-class results (\\%) of {NICE.get(best_model, tex_escape(best_model))} on the PlantVillage test set (seed {SEEDS[0]}).",
+                    "tab:per_class", align="rlcccc", wide=True, resize=False)
+    cm = confusion_matrix(ref["y"], ref["pred"], labels=np.arange(NUM_CLASSES)).astype(float)
+    cmn = cm / np.maximum(cm.sum(1, keepdims=True), 1)
+    fig, ax = plt.subplots(figsize=(TEXT_W, TEXT_W * 0.85))
+    im = ax.imshow(cmn, cmap="Blues", vmin=0, vmax=1)
+    ax.set_xticks(range(NUM_CLASSES)); ax.set_yticks(range(NUM_CLASSES))
+    ax.set_xticklabels(range(1, NUM_CLASSES + 1), fontsize=5); ax.set_yticklabels(range(1, NUM_CLASSES + 1), fontsize=5)
+    ax.set_xlabel("Predicted class ID"); ax.set_ylabel("True class ID")
+    fig.colorbar(im, ax=ax, fraction=0.046, pad=0.02, label="Row-normalized rate")
+    save_fig(fig, "nb1_confusion_matrix")
+
+    fig, axes = plt.subplots(1, 2, figsize=(TEXT_W, 2.3))
+    for m in order:
+        H = [pd.DataFrame(h) for h in R[R["model"] == m]["hist"]]
+        L = min(len(h) for h in H)
+        ep = np.arange(1, L + 1)
+        for ax, key in zip(axes, ["train_loss", "val_f1"]):
+            v = np.stack([h[key].values[:L] for h in H])
+            ax.plot(ep, v.mean(0), label=NICE.get(m, m)); ax.fill_between(ep, v.mean(0) - v.std(0), v.mean(0) + v.std(0), alpha=0.2)
+    axes[0].set_xlabel("Epoch"); axes[0].set_ylabel("Training loss")
+    axes[1].set_xlabel("Epoch"); axes[1].set_ylabel("Validation macro-F1"); axes[1].legend(ncol=2, frameon=False)
+    save_fig(fig, "nb1_training_curves")
+
+    if E is not None and len(E):
+        f1m = R.groupby("model")["test_f1"].mean()
+        fig, ax = plt.subplots(figsize=(COL_W, 2.4))
+        for m in order:
+            if m in E.index:
+                ax.scatter(E.loc[m, "latency_ms"], f1m[m] * 100, s=20 + 4 * E.loc[m, "params_m"], alpha=0.7)
+                ax.annotate(NICE.get(m, m), (E.loc[m, "latency_ms"], f1m[m] * 100), fontsize=7, xytext=(4, 2), textcoords="offset points")
+        ax.set_xlabel("GPU latency, batch 1 (ms)"); ax.set_ylabel("Test macro-F1 (%)")
+        save_fig(fig, "nb1_f1_vs_latency")
+
+    if ext_names:
+        cols = ["test_f1"] + [f"{k}_f1_all38" for k in ext_names]
+        lab = ["PlantVillage test"] + [("Cropped-PlantDoc (38-way)" if k == "PlantDoc" else "Plant Pathology 2020 (38-way)") for k in ext_names]
+        mean, std, _ = agg(R, "model", cols); mean, std = mean.loc[order], std.loc[order]
+        x = np.arange(len(order)); w = 0.8 / len(cols)
+        fig, ax = plt.subplots(figsize=(TEXT_W, 2.4))
+        for j, c in enumerate(cols):
+            ax.bar(x + (j - (len(cols) - 1) / 2) * w, mean[c] * 100, w, yerr=std[c].fillna(0) * 100, capsize=2,
+                   label=lab[j], edgecolor="black", linewidth=0.4)
+        ax.set_xticks(x); ax.set_xticklabels([NICE.get(m, m) for m in order])
+        ax.set_ylabel("Macro-F1 (%)"); ax.set_ylim(0, 105); ax.legend(frameon=False, ncol=len(cols))
+        save_fig(fig, "nb1_cross_dataset")
+else:
+    print("No Part A results yet.")
+
+------------------
+
+----- stdout -----
+saved table: nb1_main_results.tex
+----- stdout -----
+saved table: nb1_efficiency.tex
+Pretrained weights actually used (write these in the paper):
+----- stdout -----
+saved table: nb1_cross_dataset.tex
+Reference model selected by mean validation macro-F1: mobilenetv3_large_100
+saved table: nb1_mcnemar.tex
+------------------
+
+[31m---------------------------------------------------------------------------[39m
+[31mValueError[39m                                Traceback (most recent call last)
+[36mCell[39m[36m [39m[32mIn[11][39m[32m, line 114[39m
+[32m    110[39m                 [38;5;28;01mcontinue[39;00m
+[32m    111[39m             _z = np.load(_p)
+[32m    112[39m             [38;5;28;01mif[39;00m [33m"leaf_id"[39m [38;5;28;01mnot[39;00m [38;5;28;01min[39;00m _z.files:
+[32m    113[39m                 [38;5;28;01mraise[39;00m RuntimeError(f"{_p.name} lacks leaf_id; it is stale and must be regenerated.")
+[32m--> [39m[32m114[39m             _lo, _hi = group_bootstrap_f1(_z[[33m"y"[39m], _z[[33m"pred"[39m], _z[[33m"leaf_id"[39m], n_boot=[32m2000[39m, seed=[32m10000[39m + _seed)
+[32m    115[39m             _ci_rows.append({[33m"model"[39m: _m, [33m"seed"[39m: _seed, [33m"f1_ci_low"[39m: float(_lo), [33m"f1_ci_high"[39m: float(_hi)})
+[32m    116[39m     [38;5;28;01mif[39;00m _ci_rows:
+[32m    117[39m         pd.DataFrame(_ci_rows).to_csv(OUT_DIR / [33m"csv"[39m / [33m"group_bootstrap_f1_ci.csv"[39m, index=[38;5;28;01mFalse[39;00m)
+
+[36mFile [39m[32m~/miniforge3/envs/ml/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py:257[39m, in [36mNpzFile.__getitem__[39m[34m(self, key)[39m
+[32m    247[39m [38;5;28mbytes[39m.seek([32m0[39m)
+[32m    248[39m [38;5;28;01mif[39;00m magic == [38;5;28mformat[39m.MAGIC_PREFIX:
+[32m    249[39m     [38;5;66;03m# FIXME: This seems like it will copy strings around[39;00m
+[32m    250[39m     [38;5;66;03m#   more than is strictly necessary.  The zipfile[39;00m
+[32m   (...)[39m[32m    255[39m     [38;5;66;03m#   (or at least uncompress) the data[39;00m
+[32m    256[39m     [38;5;66;03m#   directly into the array memory.[39;00m
+[32m--> [39m[32m257[39m     [38;5;28;01mreturn[39;00m [30;43mformat[39;49m[30;43m.[39;49m[30;43mread_array[39;49m[30;43m([39;49m
+[32m    258[39m [30;43m        [39;49m[30;43mbytes[39;49m[30;43m,[39;49m
+[32m    259[39m [30;43m        [39;49m[30;43mallow_pickle[39;49m[30;43m=[39;49m[30;43mself[39;49m[30;43m.[39;49m[30;43mallow_pickle[39;49m[30;43m,[39;49m
+[32m    260[39m [30;43m        [39;49m[30;43mpickle_kwargs[39;49m[30;43m=[39;49m[30;43mself[39;49m[30;43m.[39;49m[30;43mpickle_kwargs[39;49m[30;43m,[39;49m
+[32m    261[39m [30;43m        [39;49m[30;43mmax_header_size[39;49m[30;43m=[39;49m[30;43mself[39;49m[30;43m.[39;49m[30;43mmax_header_size[39;49m
+[32m    262[39m [30;43m    [39;49m[30;43m)[39;49m
+[32m    263[39m [38;5;28;01melse[39;00m:
+[32m    264[39m     [38;5;28;01mreturn[39;00m [38;5;28mbytes[39m.read()
+
+[36mFile [39m[32m~/miniforge3/envs/ml/lib/python3.12/site-packages/numpy/lib/_format_impl.py:833[39m, in [36mread_array[39m[34m(fp, allow_pickle, pickle_kwargs, max_header_size)[39m
+[32m    830[39m [38;5;28;01mif[39;00m dtype.hasobject:
+[32m    831[39m     [38;5;66;03m# The array contained Python objects. We need to unpickle the data.[39;00m
+[32m    832[39m     [38;5;28;01mif[39;00m [38;5;129;01mnot[39;00m allow_pickle:
+[32m--> [39m[32m833[39m         [38;5;28;01mraise[39;00m [38;5;167;01mValueError[39;00m([33m"[39m[33mObject arrays cannot be loaded when [39m[33m"[39m
+[32m    834[39m                          [33m"[39m[33mallow_pickle=False[39m[33m"[39m)
+[32m    835[39m     [38;5;28;01mif[39;00m pickle_kwargs [38;5;129;01mis[39;00m [38;5;28;01mNone[39;00m:
+[32m    836[39m         pickle_kwargs = {}
+
+[31mValueError[39m: Object arrays cannot be loaded when allow_pickle=False
+
+[2026-09-23 22:34:03] ERROR: Smoke test failed! Aborting before full run.
+[2026-09-23 22:41:25] PlantDisease Orchestrator started.
+[2026-09-23 22:41:25] ================================================================================
+[2026-09-23 22:41:25] Waiting for prior tasks (BreastMNIST & RetinaMNIST) to finish...
+[2026-09-23 22:41:25] ================================================================================
+[2026-09-23 22:41:25] [Monitor] GPU: 0.0% | 2166/12227 MB | 43°C | 15.1W | Active Log: [2026-09-23 22:41:05] Cooldown remaining: 120s......
+[2026-09-23 22:41:55] [Monitor] GPU: 0.0% | 2166/12227 MB | 42°C | 14.9W | Active Log: [2026-09-23 22:41:45] Cooldown remaining: 80s......
+[2026-09-23 22:42:25] [Monitor] GPU: 0.0% | 2166/12227 MB | 42°C | 15.29W | Active Log: [2026-09-23 22:42:25] Cooldown remaining: 40s......
+[2026-09-23 22:42:56] [Monitor] GPU: 0.0% | 1953/12227 MB | 42°C | 14.84W | Active Log: [2026-09-23 22:42:45] Cooldown remaining: 20s......
+[2026-09-23 22:43:26] [Monitor] GPU: 5.0% | 2850/12227 MB | 45°C | 41.2W | Active Log: [resume] convnext_emd seed=2026...
+[2026-09-23 22:43:56] [Monitor] GPU: 15.0% | 4330/12227 MB | 54°C | 75.18W | Active Log: convnext_balemd seed=2026 epoch=10/24 loss=0.5463 valQWK=0.8081 valAUC=0.8099 valACC=0.7083...
+[2026-09-23 22:44:26] [Monitor] GPU: 0.0% | 4330/12227 MB | 58°C | 144.94W | Active Log: convnext_balemd seed=2026 epoch=22/24 loss=0.3282 valQWK=0.8127 valAUC=0.7949 valACC=0.7167...
+[2026-09-23 22:44:56] [Monitor] GPU: 85.0% | 4386/12227 MB | 70°C | 198.34W | Active Log: efficientnet_emd seed=42 epoch=06/24 loss=0.7748 valQWK=0.6493 valAUC=0.8179 valACC=0.6250...
+[2026-09-23 22:45:26] [Monitor] GPU: 0.0% | 4386/12227 MB | 59°C | 86.61W | Active Log: efficientnet_emd seed=42 epoch=15/24 loss=0.4565 valQWK=0.6348 valAUC=0.8469 valACC=0.5917...
+[2026-09-23 22:45:56] [Monitor] GPU: 0.0% | 4386/12227 MB | 59°C | 82.8W | Active Log: efficientnet_emd seed=2026 epoch=03/24 loss=1.2751 valQWK=0.7102 valAUC=0.8521 valACC=0.6000...
+[2026-09-23 22:46:26] [Monitor] GPU: 85.0% | 4386/12227 MB | 73°C | 200.92W | Active Log: efficientnet_emd seed=2026 epoch=11/24 loss=0.4805 valQWK=0.6356 valAUC=0.8526 valACC=0.6500...
+[2026-09-23 22:46:56] [Monitor] GPU: 93.0% | 4288/12227 MB | 75°C | 226.57W | Active Log: swin_emd seed=42 epoch=05/24 loss=1.0420 valQWK=0.6756 valAUC=0.8904 valACC=0.5833...
+[2026-09-23 22:47:26] [Monitor] GPU: 95.0% | 4288/12227 MB | 73°C | 158.69W | Active Log: swin_emd seed=42 epoch=15/24 loss=0.5108 valQWK=0.7536 valAUC=0.8466 valACC=0.6500...
+[2026-09-23 22:47:56] [Monitor] GPU: 94.0% | 4288/12227 MB | 75°C | 238.13W | Active Log: SCREEN: swin_emd seed 2026...
+[2026-09-23 22:48:26] [Monitor] GPU: 92.0% | 4288/12227 MB | 76°C | 183.77W | Active Log: swin_emd seed=2026 epoch=10/24 loss=0.7037 valQWK=0.8056 valAUC=0.8524 valACC=0.6250...
+[2026-09-23 22:48:56] [Monitor] GPU: 96.0% | 4288/12227 MB | 74°C | 121.36W | Active Log: swin_emd seed=2026 epoch=20/24 loss=0.4708 valQWK=0.8081 valAUC=0.8723 valACC=0.6667...
+[2026-09-23 22:49:26] [Monitor] GPU: 96.0% | 4580/12227 MB | 74°C | 205.99W | Active Log: densenet_emd seed=42 epoch=05/24 loss=1.0451 valQWK=0.7469 valAUC=0.8731 valACC=0.6333...
+[2026-09-23 22:49:56] [Monitor] GPU: 6.0% | 4580/12227 MB | 65°C | 202.33W | Active Log: densenet_emd seed=42 epoch=15/24 loss=0.4831 valQWK=0.7407 valAUC=0.8841 valACC=0.6583...
+[2026-09-23 22:50:26] [Monitor] GPU: 94.0% | 4580/12227 MB | 73°C | 183.26W | Active Log: densenet_emd seed=2026 epoch=01/24 loss=1.6622 valQWK=0.1384 valAUC=0.5486 valACC=0.3250...
+[2026-09-23 22:50:56] [Monitor] GPU: 94.0% | 4580/12227 MB | 73°C | 214.01W | Active Log: densenet_emd seed=2026 epoch=11/24 loss=0.5233 valQWK=0.7591 valAUC=0.8640 valACC=0.6583...
+[2026-09-23 22:51:26] [Monitor] GPU: 98.0% | 4580/12227 MB | 75°C | 215.16W | Active Log: densenet_emd seed=2026 epoch=21/24 loss=0.4335 valQWK=0.7178 valAUC=0.8648 valACC=0.6333...
+[2026-09-23 22:51:56] [Monitor] GPU: 0.0% | 3326/12227 MB | 61°C | 144.27W | Active Log: dinov3_rank seed=42 epoch=08/24 loss=1.0655 valQWK=0.6891 valAUC=0.8709 valACC=0.6500...
+[2026-09-23 22:52:27] [Monitor] GPU: 73.0% | 3324/12227 MB | 72°C | 129.67W | Active Log: dinov3_rank seed=42 epoch=18/24 loss=0.6936 valQWK=0.7273 valAUC=0.8737 valACC=0.6667...
+[2026-09-23 22:52:57] [Monitor] GPU: 72.0% | 3324/12227 MB | 72°C | 184.78W | Active Log: dinov3_rank seed=2026 epoch=07/24 loss=1.1247 valQWK=0.6499 valAUC=0.8400 valACC=0.6250...
+[2026-09-23 22:53:27] [Monitor] GPU: 4.0% | 3324/12227 MB | 61°C | 89.89W | Active Log: dinov3_rank seed=2026 epoch=18/24 loss=0.6724 valQWK=0.7621 valAUC=0.8712 valACC=0.6583...
+[2026-09-23 22:53:57] [Monitor] GPU: 73.0% | 3324/12227 MB | 69°C | 181.01W | Active Log: dinov3_emd seed=42 epoch=04/24 loss=1.4330 valQWK=0.6532 valAUC=0.8476 valACC=0.6167...
+[2026-09-23 22:54:27] [Monitor] GPU: 0.0% | 3324/12227 MB | 62°C | 166.74W | Active Log: dinov3_emd seed=42 epoch=15/24 loss=0.6932 valQWK=0.6786 valAUC=0.8559 valACC=0.6417...
+[2026-09-23 22:54:57] [Monitor] GPU: 76.0% | 3324/12227 MB | 71°C | 133.58W | Active Log: dinov3_emd seed=2026 epoch=07/24 loss=1.0524 valQWK=0.6844 valAUC=0.8526 valACC=0.6250...
+[2026-09-23 22:55:27] [Monitor] GPU: 70.0% | 3324/12227 MB | 70°C | 183.35W | Active Log: dinov3_emd seed=2026 epoch=17/24 loss=0.6730 valQWK=0.7640 valAUC=0.8665 valACC=0.6667...
+[2026-09-23 22:55:57] [Monitor] GPU: 95.0% | 4330/12227 MB | 76°C | 227.97W | Active Log: convnext_emd seed=42 epoch=03/45 loss=1.1669 valQWK=0.7917 valAUC=0.8756 valACC=0.6417...
+[2026-09-23 22:56:27] [Monitor] GPU: 97.0% | 4330/12227 MB | 77°C | 230.68W | Active Log: convnext_emd seed=42 epoch=14/45 loss=0.5259 valQWK=0.7943 valAUC=0.8204 valACC=0.6667...
+[2026-09-23 22:56:57] [Monitor] GPU: 6.0% | 4330/12227 MB | 62°C | 139.69W | Active Log: convnext_emd seed=123 epoch=04/45 loss=1.1041 valQWK=0.7607 valAUC=0.9080 valACC=0.7083...
+[2026-09-23 22:57:27] [Monitor] GPU: 0.0% | 4330/12227 MB | 62°C | 97.52W | Active Log: convnext_emd seed=123 epoch=15/45 loss=0.5527 valQWK=0.6938 valAUC=0.8317 valACC=0.6583...
+[2026-09-23 22:57:57] [Monitor] GPU: 92.0% | 4330/12227 MB | 71°C | 129.87W | Active Log: convnext_emd seed=2026 epoch=06/45 loss=0.8948 valQWK=0.7724 valAUC=0.8363 valACC=0.6333...
+[2026-09-23 22:58:27] [Monitor] GPU: 95.0% | 4330/12227 MB | 77°C | 189.21W | Active Log: convnext_emd seed=2026 epoch=17/45 loss=0.4544 valQWK=0.7245 valAUC=0.8289 valACC=0.6250...
+[2026-09-23 22:58:57] [Monitor] GPU: 97.0% | 4330/12227 MB | 75°C | 228.71W | Active Log: convnext_emd seed=2026 epoch=28/45 loss=0.3839 valQWK=0.7220 valAUC=0.7118 valACC=0.6250...
+[2026-09-23 22:59:27] [Monitor] GPU: 97.0% | 4330/12227 MB | 75°C | 229.54W | Active Log: convnext_emd seed=3407 epoch=08/45 loss=0.7768 valQWK=0.7099 valAUC=0.8392 valACC=0.5583...
+[2026-09-23 22:59:57] [Monitor] GPU: 97.0% | 4330/12227 MB | 77°C | 228.24W | Active Log: convnext_emd seed=3407 epoch=19/45 loss=0.4757 valQWK=0.7893 valAUC=0.8519 valACC=0.7000...
+[2026-09-23 23:00:27] [Monitor] GPU: 52.0% | 4330/12227 MB | 69°C | 75.26W | Active Log: convnext_emd seed=7777 epoch=08/45 loss=0.7917 valQWK=0.7925 valAUC=0.8887 valACC=0.7167...
+[2026-09-23 23:00:57] [Monitor] GPU: 87.0% | 4330/12227 MB | 70°C | 84.1W | Active Log: convnext_emd seed=7777 epoch=19/45 loss=0.4695 valQWK=0.8031 valAUC=0.8301 valACC=0.6750...
+[2026-09-23 23:01:27] [Monitor] GPU: 0.0% | 4330/12227 MB | 62°C | 70.67W | Active Log: early stop at epoch 30...
+[2026-09-23 23:01:58] [Monitor] GPU: 93.0% | 4330/12227 MB | 75°C | 178.17W | Active Log: convnext_rank seed=42 epoch=10/45 loss=0.6469 valQWK=0.7486 valAUC=0.8128 valACC=0.6583...
+[2026-09-23 23:02:28] [Monitor] GPU: 94.0% | 4330/12227 MB | 73°C | 218.92W | Active Log: convnext_rank seed=42 epoch=21/45 loss=0.4473 valQWK=0.8227 valAUC=0.8228 valACC=0.6583...
+[2026-09-23 23:02:58] [Monitor] GPU: 0.0% | 2368/12227 MB | 62°C | 76.14W | Active Log: FINAL: convnext_rank seed 123...
+[2026-09-23 23:03:28] [Monitor] GPU: 97.0% | 4330/12227 MB | 74°C | 228.69W | Active Log: convnext_rank seed=123 epoch=10/45 loss=0.6993 valQWK=0.7431 valAUC=0.8824 valACC=0.6833...
+[2026-09-23 23:03:58] [Monitor] GPU: 0.0% | 4330/12227 MB | 65°C | 211.68W | Active Log: convnext_rank seed=123 epoch=21/45 loss=0.4754 valQWK=0.7237 valAUC=0.8745 valACC=0.6917...
+[2026-09-23 23:04:28] [Monitor] GPU: 0.0% | 4330/12227 MB | 62°C | 123.95W | Active Log: convnext_rank seed=2026 epoch=03/45 loss=1.2502 valQWK=0.7728 valAUC=0.8809 valACC=0.6167...
+[2026-09-23 23:04:58] [Monitor] GPU: 0.0% | 4330/12227 MB | 63°C | 111.72W | Active Log: convnext_rank seed=2026 epoch=14/45 loss=0.5284 valQWK=0.7493 valAUC=0.7978 valACC=0.6667...
+[2026-09-23 23:05:28] [Monitor] GPU: 94.0% | 4330/12227 MB | 76°C | 193.46W | Active Log: convnext_rank seed=3407 epoch=05/45 loss=1.0417 valQWK=0.7946 valAUC=0.8899 valACC=0.6917...
+[2026-09-23 23:05:58] [Monitor] GPU: 96.0% | 4330/12227 MB | 77°C | 227.97W | Active Log: convnext_rank seed=3407 epoch=16/45 loss=0.5320 valQWK=0.7394 valAUC=0.8450 valACC=0.6250...
+[2026-09-23 23:06:28] [Monitor] GPU: 98.0% | 4330/12227 MB | 75°C | 229.59W | Active Log: convnext_rank seed=7777 epoch=07/45 loss=0.8614 valQWK=0.7330 valAUC=0.8654 valACC=0.6417...
+[2026-09-23 23:06:58] [Monitor] GPU: 0.0% | 2370/12227 MB | 58°C | 38.13W | Active Log: FINAL LOCKED TEST METRICS...
+[2026-09-23 23:07:28] [Monitor] GPU: 0.0% | 2372/12227 MB | 52°C | 17.08W | Active Log: Artifacts written to: /Research/RetinaMinist/retinamnist_publication_v2...
+[2026-09-23 23:07:58] [Monitor] GPU: 0.0% | 2372/12227 MB | 49°C | 16.84W | Active Log: Artifacts written to: /Research/RetinaMinist/retinamnist_publication_v2...
+[2026-09-23 23:08:28] [Monitor] GPU: 0.0% | 1945/12227 MB | 47°C | 16.52W | Active Log: [2026-09-23 23:08:06] ALL TASKS FINISHED SUCCESSFULLY!...
+[2026-09-23 23:08:28] ================================================================================
+[2026-09-23 23:08:28] >>> Prior tasks finished: Found completion flag: /Research/RetinaMinist/execution_complete.flag!
+[2026-09-23 23:08:28] ================================================================================
+[2026-09-23 23:08:28] Cleaning GPU memory and cache...
+[2026-09-23 23:08:29] Memory cleanup: Cache cleaned
+[2026-09-23 23:08:29] ================================================================================
+[2026-09-23 23:08:29] Entering cooldown period (120 seconds) to allow GPU recovery...
+[2026-09-23 23:08:29] ================================================================================
+[2026-09-23 23:08:29] Cooldown remaining: 120s...
+[2026-09-23 23:08:49] Cooldown remaining: 100s...
+[2026-09-23 23:09:09] Cooldown remaining: 80s...
+[2026-09-23 23:09:29] Cooldown remaining: 60s...
+[2026-09-23 23:09:49] Cooldown remaining: 40s...
+[2026-09-23 23:10:09] Cooldown remaining: 20s...
+[2026-09-23 23:10:29] Cooldown finished.
+[2026-09-23 23:10:29] ================================================================================
+[2026-09-23 23:10:29] STAGE 1: Smoke Test (QUICK = True)
+[2026-09-23 23:10:29] ================================================================================
+[2026-09-23 23:10:29] Configured PlantDisease_Audited_v2_1_Checked.ipynb with QUICK = True
+[2026-09-23 23:10:29] Cleaning GPU memory and cache...
+[2026-09-23 23:10:30] Memory cleanup: Cache cleaned
+[2026-09-23 23:10:30] ================================================================================
+[2026-09-23 23:10:30] Starting Smoke Test (QUICK=True): PlantDisease_Audited_v2_1_Checked.ipynb
+[2026-09-23 23:10:30] ================================================================================
+Python 3.12.14 | /home/ice/miniforge3/envs/ml/bin/python
+NVIDIA driver: NVIDIA GeForce RTX 5070, 595.91.07, 12227 MiB
+PyTorch OK: 2.13.0+cu132 (CUDA 13.2) on NVIDIA GeForce RTX 5070, capability [12, 0]
+Other packages: already installed
+
+Everything is installed. Continue with the next cells.
+Python 3.12.14 | torch 2.13.0+cu132 | CUDA build 13.2
+GPU: NVIDIA GeForce RTX 5070 | capability (12, 0) | 12.3 GB
+GPU test OK
+OK       /Research/Plant/archive(1)/plantvillage dataset
+OK       /Research/Plant/archive/train
+OK       /Research/Plant/archive/test
+OK       /Research/Plant/plant-pathology-2020-fgvc7
+QUICK = True | results -> /Research/Plant/results_audited_v2_1_quick | data -> /Research/Plant/pvdata
+/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/tqdm/auto.py:21: TqdmWarning: IProgress not found. Please update jupyter and ipywidgets. See https://ipywidgets.readthedocs.io/en/stable/user_install.html
+  from .autonotebook import tqdm as notebook_tqdm
+torch 2.13.0+cu132 | timm 1.0.30 | NVIDIA GeForce RTX 5070 | AMP dtype torch.bfloat16
+core ready
+PlantVillage color    : /Research/Plant/archive(1)/plantvillage dataset/color
+PlantVillage segmented: /Research/Plant/archive(1)/plantvillage dataset/segmented
+PlantDoc folders: ['/Research/Plant/archive/train', '/Research/Plant/archive/test']
+PlantVillage: 54305 images, 38 classes
+  training pool 37274 | baseline train subset 1506 | val 2095 | test 1041
+  baseline optimizer images = 2.77% of full dataset = 4.04% of training pool
+  official leaf-map matches = 75.70% of images; unmatched images use synthetic identifier groups
+  split fingerprint: 0520e5ade858a5c8 | run signature: 35f9d41266ae237f
+Reusing image cache pv_color_224_f193ce38e8.npy (54305 images)
+   pv_color: loaded 8.2 GB into RAM in 9s
+Segmented images matched: 100.00%
+Reusing image cache pv_segmented_224_5c47f4704a.npy (40410 images)
+   pv_segmented: loaded 6.1 GB into RAM in 8s
+PlantDoc folders used: ['/Research/Plant/archive/train', '/Research/Plant/archive/test']
+Loaded 585 Cropped-PlantDoc in 1s (0 unreadable)
+Cropped-PlantDoc: 585 images, 28 matched classes; unmatched folders: []
+Plant Pathology 2020 root: /Research/Plant/plant-pathology-2020-fgvc7
+Loaded 346 PlantPath2020 in 0s (0 unreadable)
+Plant Pathology 2020: 346 single-label images
+External test sets: {'PlantDoc': 585, 'PlantPath2020': 346}
+saved table: nb1_dataset_stats.tex
+saved table: nb1_plantdoc_mapping.tex
+saved figure: nb1_dataset_samples
+done already: CMP_resnet18_s0
+done already: CMP_mobilenetv3_large_100_s0
+done already: ABL_A0_s0
+done already: ABL_A1_s0
+done already: ABL_A7_s0
+done already: DS_resnet18_poolf0.20_s0
+done already: CV_resnet18_fold1
+done already: CV_resnet18_fold2
+saved table: nb1_main_results.tex
+saved table: nb1_efficiency.tex
+Pretrained weights actually used (write these in the paper):
+saved table: nb1_cross_dataset.tex
+Reference model selected by mean validation macro-F1: mobilenetv3_large_100
+saved table: nb1_mcnemar.tex
+saved table: nb1_per_class.tex
+saved figure: nb1_confusion_matrix
+saved figure: nb1_training_curves
+saved figure: nb1_f1_vs_latency
+saved figure: nb1_cross_dataset
+saved table: nb2_ablation.tex
+saved figure: nb2_ablation_delta
+saved figure: nb2_gradcam_plantvillage
+saved figure: nb2_gradcam_plantdoc
+saved table: nb3_data_efficiency.tex
+saved figure: nb3_data_efficiency
+saved table: nb3_cv.tex
+saved figure: nb3_cv
+# Summary (QUICK smoke test)
+GPU: NVIDIA GeForce RTX 5070 | AMP BF16 | torch 2.13.0+cu132
+Protocol: audited_v2_1_leaf_grouped | signature=35f9d41266ae237f | resize=center_crop | deterministic=True
+Split fingerprint: 0520e5ade858a5c8
+Training pool/main-train/val/test: 37274/1506/2095/1041
+Main optimizer subset: 4.04% of training pool; 2.77% of full dataset
+
+[CMP] mobilenetv3_large_100: test_f1 44.25±0.00, Cropped-PD unrestricted-F1 6.91±0.00, Cropped-PD restricted-F1 8.39±0.00, PP2020 unrestricted-F1 5.68±0.00, PP2020 restricted-F1 23.10±0.00
+[CMP] resnet18: test_f1 6.81±0.00, Cropped-PD unrestricted-F1 2.64±0.00, Cropped-PD restricted-F1 3.01±0.00, PP2020 unrestricted-F1 0.58±0.00, PP2020 restricted-F1 20.69±0.00
+[ABL] A0: pv_color_f1 6.81±0.00, Cropped-PD unrestricted-F1 2.64±0.00, Cropped-PD restricted-F1 3.01±0.00, PP2020 unrestricted-F1 0.58±0.00, PP2020 restricted-F1 20.69±0.00
+[ABL] A1: pv_color_f1 65.49±0.00, Cropped-PD unrestricted-F1 5.54±0.00, Cropped-PD restricted-F1 5.76±0.00, PP2020 unrestricted-F1 2.54±0.00, PP2020 restricted-F1 27.27±0.00
+[ABL] A7: pv_color_f1 4.74±0.00, Cropped-PD unrestricted-F1 1.39±0.00, Cropped-PD restricted-F1 2.13±0.00, PP2020 unrestricted-F1 0.00±0.00, PP2020 restricted-F1 19.70±0.00
+[CV] resnet18: outer_test_f1 75.05±4.16
+[DS] resnet18 20% of train pool: test_f1 6.81±0.00
+
+Result records: 8
+Reused records: 1
+Distinct training executions represented: 7
+Pretrained weights: mobilenetv3_large_100.ra_in1k, resnet18.a1_in1k
+
+All audited results zipped: /Research/Plant/results_audited_v2_1_quick.zip
+AUDIT GATE PASSED | protocol=audited_v2_1_leaf_grouped | signature=35f9d41266ae237f
+Important paper wording:
+  • Call the split leaf/group-aware, not image-random.
+  • Describe TRAIN_POOL_FRAC/FRACTIONS as percentages of the fixed training pool.
+  • Report unrestricted 38-way external results as the deployment-like result.
+  • If restricted external results are shown, label them explicitly as known-label-space/oracle-restricted.
+  • Use the name Cropped-PlantDoc for this folder-classification version.
+  • Count reused result records separately from distinct training executions.
+[2026-09-23 23:11:39] Notebook execution completed successfully in 1.15 minutes.
+[2026-09-23 23:11:39] Smoke test passed! Audit gate satisfied.
+[2026-09-23 23:11:39] ================================================================================
+[2026-09-23 23:11:39] Verifying generated artifacts in /Research/Plant/results_audited_v2_1_quick...
+[2026-09-23 23:11:39] ================================================================================
+[2026-09-23 23:11:39] Summary found:
+# Summary (QUICK smoke test)
+GPU: NVIDIA GeForce RTX 5070 | AMP BF16 | torch 2.13.0+cu132
+Protocol: audited_v2_1_leaf_grouped | signature=35f9d41266ae237f | resize=center_crop | deterministic=True
+Split fingerprint: 0520e5ade858a5c8
+Training pool/main-train/val/test: 37274/1506/2095/1041
+Main optimizer subset: 4.04% of training pool; 2.77% of full dataset
+
+[CMP] mobilenetv3_large_100: test_f1 44.25±0.00, Cropped-PD unrestricted-F1 6.91±0.00, Cropped-PD restricted-F1 8.39±0.00, PP2020 unrestricted-F1 5.68±0.00, PP2020 restricted-F1 23.10±0.00
+[CMP] resnet18: test_f1 6.81±0.00, Cropped-PD unrestricted-F1 2.64±0.00, Cropped-PD restricted-F1 3.01±0.00, PP2020 unrestricted-F1 0.58±0.00, PP2020 restricted-F1 20.69±0.00
+[ABL] A0: pv_color_f1 6.81±0.00, Cropped-PD unrestricted-F1 2.64±0.00, Cropped-PD restricted-F1 3.01±0.00, PP2020 unrestricted-F1 0.58±0.00, PP2020 restricted-F1 20.69±0.00
+[ABL] A1: pv_color_f1 65.49±0.00, Cropped-PD unrestricted-F1 5.54±0.00, Cropped-PD restricted-F1 5.76±0.00, PP2020 unrestricted-F1 2.54±0.00, PP2020 restricted-F1 27.27±0.00
+[ABL] A7: pv_color_f1 4.74±0.00, Cropped-PD unrestricted-F1 1.39±0.00, Cropped-PD restricted-F1 2.13±0.00, PP2020 unrestricted-F1 0.00±0.00, PP2020 restricted-F1 19.70±0.00
+[CV] resnet18: outer_test_f1 75.05±4.16
+[DS] resnet18 20% of train pool: test_f1 6.81±0.00
+
+Result records: 8
+Reused records: 1
+Distinct training executions represented: 7
+Pretrained weights: mobilenetv3_large_100.ra_in1k, resnet18.a1_in1k
+[2026-09-23 23:11:39] CSVs (14 files): ['cross_dataset_both_protocols.csv', 'rank_transfer_spearman.csv', 'plantvillage_split_manifest.csv', 'pretrained_weights.csv', 'ablation.csv', 'mcnemar_all_seeds_holm.csv', 'data_efficiency.csv', 'per_class_best.csv', 'efficiency.csv', 'cropped_plantdoc_mapping.csv', 'group_bootstrap_f1_ci.csv', 'main_results.csv', 'class_distribution.csv', 'cv_nested_grouped.csv']
+[2026-09-23 23:11:39] LaTeX Tables (10 files): ['nb3_data_efficiency.tex', 'nb1_per_class.tex', 'nb1_cross_dataset.tex', 'nb1_dataset_stats.tex', 'nb1_efficiency.tex', 'nb2_ablation.tex', 'nb1_plantdoc_mapping.tex', 'nb1_main_results.tex', 'nb1_mcnemar.tex', 'nb3_cv.tex']
+[2026-09-23 23:11:39] Figures (20 files): ['nb2_gradcam_plantdoc.png', 'nb1_cross_dataset.png', 'nb3_cv.png', 'nb2_gradcam_plantvillage.png', 'nb1_f1_vs_latency.png', 'nb1_dataset_samples.png', 'nb2_ablation_delta.png', 'nb1_training_curves.png', 'nb1_confusion_matrix.png', 'nb3_data_efficiency.png', 'nb1_confusion_matrix.pdf', 'nb1_dataset_samples.pdf', 'nb2_ablation_delta.pdf', 'nb3_cv.pdf', 'nb2_gradcam_plantvillage.pdf', 'nb2_gradcam_plantdoc.pdf', 'nb1_cross_dataset.pdf', 'nb1_f1_vs_latency.pdf', 'nb3_data_efficiency.pdf', 'nb1_training_curves.pdf']
+[2026-09-23 23:11:39] Cleaning GPU memory and cache...
+[2026-09-23 23:11:40] Memory cleanup: Cache cleaned
+[2026-09-23 23:11:50] ================================================================================
+[2026-09-23 23:11:50] STAGE 2: Full Paper Experiments (QUICK = False)
+[2026-09-23 23:11:50] ================================================================================
+[2026-09-23 23:11:50] Configured PlantDisease_Audited_v2_1_Checked.ipynb with QUICK = False
+[2026-09-23 23:11:50] ================================================================================
+[2026-09-23 23:11:50] Starting Full Paper Run (QUICK=False): PlantDisease_Audited_v2_1_Checked.ipynb
+[2026-09-23 23:11:50] ================================================================================
+Python 3.12.14 | /home/ice/miniforge3/envs/ml/bin/python
+NVIDIA driver: NVIDIA GeForce RTX 5070, 595.91.07, 12227 MiB
+PyTorch OK: 2.13.0+cu132 (CUDA 13.2) on NVIDIA GeForce RTX 5070, capability [12, 0]
+Other packages: already installed
+
+Everything is installed. Continue with the next cells.
+Python 3.12.14 | torch 2.13.0+cu132 | CUDA build 13.2
+GPU: NVIDIA GeForce RTX 5070 | capability (12, 0) | 12.3 GB
+GPU test OK
+OK       /Research/Plant/archive(1)/plantvillage dataset
+OK       /Research/Plant/archive/train
+OK       /Research/Plant/archive/test
+OK       /Research/Plant/plant-pathology-2020-fgvc7
+QUICK = False | results -> /Research/Plant/results_audited_v2_1 | data -> /Research/Plant/pvdata
+/home/ice/miniforge3/envs/ml/lib/python3.12/site-packages/tqdm/auto.py:21: TqdmWarning: IProgress not found. Please update jupyter and ipywidgets. See https://ipywidgets.readthedocs.io/en/stable/user_install.html
+  from .autonotebook import tqdm as notebook_tqdm
+torch 2.13.0+cu132 | timm 1.0.30 | NVIDIA GeForce RTX 5070 | AMP dtype torch.bfloat16
+core ready
+PlantVillage color    : /Research/Plant/archive(1)/plantvillage dataset/color
+PlantVillage segmented: /Research/Plant/archive(1)/plantvillage dataset/segmented
+PlantDoc folders: ['/Research/Plant/archive/train', '/Research/Plant/archive/test']
+PlantVillage: 54305 images, 38 classes
+  training pool 37274 | baseline train subset 8449 | val 6377 | test 10654
+  baseline optimizer images = 15.56% of full dataset = 22.67% of training pool
+  official leaf-map matches = 75.70% of images; unmatched images use synthetic identifier groups
+  split fingerprint: b961558bfb893677 | run signature: 85193a8db8391cc7
+Reusing image cache pv_color_224_f193ce38e8.npy (54305 images)
+   pv_color: loaded 8.2 GB into RAM in 6s
+Segmented images matched: 100.00%
+Building image cache pv_segmented_224_b8ce5b2e70.npy: 54305 images (one time) ...
+   10000/54305 (4s)
+   20000/54305 (7s)
+   30000/54305 (10s)
+   40000/54305 (11s)
+   50000/54305 (12s)
+   done in 13s (0 unreadable)
+   pv_segmented: loaded 8.2 GB into RAM in 14s
+PlantDoc folders used: ['/Research/Plant/archive/train', '/Research/Plant/archive/test']
+Loaded 2922 Cropped-PlantDoc in 3s (0 unreadable)
+Cropped-PlantDoc: 2922 images, 28 matched classes; unmatched folders: []
+Plant Pathology 2020 root: /Research/Plant/plant-pathology-2020-fgvc7
+Loaded 1730 PlantPath2020 in 1s (0 unreadable)
+Plant Pathology 2020: 1730 single-label images
+External test sets: {'PlantDoc': 2922, 'PlantPath2020': 1730}
+saved table: nb1_dataset_stats.tex
+saved table: nb1_plantdoc_mapping.tex
+saved figure: nb1_dataset_samples
+
+===== CMP_resnet18_s0 =====
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    ep 01 | train loss 2.9023 acc 0.2909 | val loss 1.9509 acc 0.5263 F1 0.2521 | 7s | 1794 img/s, GPU 80%, 1.0 GB
+    ep 02 | train loss 0.8887 acc 0.7988 | val loss 0.4193 acc 0.9042 F1 0.8135 | 5s | 2147 img/s, GPU 100%, 1.0 GB
+    ep 03 | train loss 0.2338 acc 0.9484 | val loss 0.2205 acc 0.9414 F1 0.9004 | 5s | 2146 img/s, GPU 97%, 1.0 GB
+    ep 04 | train loss 0.1191 acc 0.9734 | val loss 0.2291 acc 0.9276 F1 0.9065 | 5s | 2146 img/s, GPU 98%, 1.0 GB
+    ep 05 | train loss 0.0798 acc 0.9834 | val loss 0.1478 acc 0.9575 F1 0.9416 | 5s | 2145 img/s, GPU 100%, 1.0 GB
+    ep 06 | train loss 0.0494 acc 0.9910 | val loss 0.1385 acc 0.9589 F1 0.9456 | 5s | 2141 img/s, GPU 100%, 1.0 GB
+    ep 07 | train loss 0.0369 acc 0.9933 | val loss 0.1537 acc 0.9537 F1 0.9426 | 5s | 2141 img/s, GPU 100%, 1.0 GB
+    ep 08 | train loss 0.0317 acc 0.9951 | val loss 0.1248 acc 0.9628 F1 0.9405 | 5s | 2139 img/s, GPU 100%, 1.0 GB
+    ep 09 | train loss 0.0259 acc 0.9953 | val loss 0.1176 acc 0.9628 F1 0.9537 | 5s | 2139 img/s, GPU 100%, 1.0 GB
+    ep 10 | train loss 0.0214 acc 0.9974 | val loss 0.1222 acc 0.9631 F1 0.9512 | 5s | 2137 img/s, GPU 100%, 1.0 GB
+    ep 11 | train loss 0.0194 acc 0.9969 | val loss 0.1066 acc 0.9675 F1 0.9503 | 5s | 2136 img/s, GPU 100%, 1.0 GB
+    ep 12 | train loss 0.0181 acc 0.9981 | val loss 0.1089 acc 0.9677 F1 0.9551 | 5s | 2138 img/s, GPU 100%, 1.0 GB
+    ep 13 | train loss 0.0173 acc 0.9975 | val loss 0.1050 acc 0.9694 F1 0.9607 | 5s | 2140 img/s, GPU 100%, 1.0 GB
+    ep 14 | train loss 0.0166 acc 0.9970 | val loss 0.1039 acc 0.9686 F1 0.9589 | 5s | 2140 img/s, GPU 100%, 1.0 GB
+    ep 15 | train loss 0.0170 acc 0.9974 | val loss 0.1047 acc 0.9691 F1 0.9581 | 5s | 2141 img/s, GPU 100%, 1.0 GB
+  TEST acc 0.9716 F1 0.9604 | PlantDoc F1 38-way 0.1762 / restricted 0.1900 | PlantPath2020 F1 38-way 0.3289 / restricted 0.5572 | 1.3 min
+
+===== CMP_resnet18_s1 =====
+    ep 01 | train loss 2.9884 acc 0.2669 | val loss 2.1600 acc 0.4900 F1 0.2435 | 5s | 2138 img/s, GPU 100%, 1.1 GB
+    ep 02 | train loss 0.9383 acc 0.7872 | val loss 0.4974 acc 0.8708 F1 0.7557 | 5s | 2138 img/s, GPU 100%, 1.1 GB
+    ep 03 | train loss 0.2325 acc 0.9499 | val loss 0.2771 acc 0.9211 F1 0.9035 | 5s | 2138 img/s, GPU 100%, 1.1 GB
+    ep 04 | train loss 0.1152 acc 0.9751 | val loss 0.1658 acc 0.9522 F1 0.9343 | 5s | 2139 img/s, GPU 100%, 1.1 GB
+    ep 05 | train loss 0.0696 acc 0.9862 | val loss 0.1449 acc 0.9547 F1 0.9394 | 5s | 2139 img/s, GPU 100%, 1.1 GB
+    ep 06 | train loss 0.0516 acc 0.9902 | val loss 0.1218 acc 0.9636 F1 0.9518 | 5s | 2138 img/s, GPU 100%, 1.1 GB
+    ep 07 | train loss 0.0357 acc 0.9933 | val loss 0.1350 acc 0.9572 F1 0.9434 | 5s | 2139 img/s, GPU 100%, 1.1 GB
+    ep 08 | train loss 0.0332 acc 0.9941 | val loss 0.1144 acc 0.9631 F1 0.9531 | 5s | 2138 img/s, GPU 100%, 1.1 GB
+    ep 09 | train loss 0.0283 acc 0.9948 | val loss 0.1143 acc 0.9625 F1 0.9470 | 5s | 2139 img/s, GPU 100%, 1.1 GB
+    ep 10 | train loss 0.0221 acc 0.9964 | val loss 0.1002 acc 0.9675 F1 0.9555 | 5s | 2139 img/s, GPU 100%, 1.1 GB
+    ep 11 | train loss 0.0188 acc 0.9972 | val loss 0.1240 acc 0.9602 F1 0.9475 | 5s | 2140 img/s, GPU 100%, 1.1 GB
+    ep 12 | train loss 0.0165 acc 0.9981 | val loss 0.1390 acc 0.9556 F1 0.9445 | 5s | 2139 img/s, GPU 99%, 1.1 GB
+    ep 13 | train loss 0.0174 acc 0.9976 | val loss 0.0942 acc 0.9710 F1 0.9612 | 5s | 2138 img/s, GPU 100%, 1.1 GB
+    ep 14 | train loss 0.0154 acc 0.9985 | val loss 0.1201 acc 0.9608 F1 0.9499 | 5s | 2139 img/s, GPU 100%, 1.1 GB
+    ep 15 | train loss 0.0163 acc 0.9980 | val loss 0.1157 acc 0.9627 F1 0.9520 | 5s | 2139 img/s, GPU 100%, 1.1 GB
+  TEST acc 0.9741 F1 0.9640 | PlantDoc F1 38-way 0.1565 / restricted 0.1733 | PlantPath2020 F1 38-way 0.2847 / restricted 0.5198 | 1.3 min
+
+===== CMP_resnet18_s2 =====
+    ep 01 | train loss 2.9339 acc 0.2590 | val loss 2.0510 acc 0.5335 F1 0.2645 | 5s | 2140 img/s, GPU 100%, 1.1 GB
+    ep 02 | train loss 0.9255 acc 0.7928 | val loss 0.4969 acc 0.8709 F1 0.7870 | 5s | 2139 img/s, GPU 100%, 1.1 GB
+    ep 03 | train loss 0.2486 acc 0.9440 | val loss 0.2456 acc 0.9288 F1 0.8891 | 5s | 2139 img/s, GPU 100%, 1.1 GB
+    ep 04 | train loss 0.1271 acc 0.9715 | val loss 0.1744 acc 0.9473 F1 0.9326 | 5s | 2139 img/s, GPU 100%, 1.1 GB
+    ep 05 | train loss 0.0806 acc 0.9817 | val loss 0.1572 acc 0.9530 F1 0.9366 | 5s | 2142 img/s, GPU 100%, 1.1 GB
+    ep 06 | train loss 0.0530 acc 0.9890 | val loss 0.1482 acc 0.9530 F1 0.9343 | 5s | 2139 img/s, GPU 100%, 1.1 GB
+    ep 07 | train loss 0.0437 acc 0.9914 | val loss 0.1242 acc 0.9613 F1 0.9475 | 5s | 2135 img/s, GPU 100%, 1.1 GB
+    ep 08 | train loss 0.0308 acc 0.9944 | val loss 0.1039 acc 0.9685 F1 0.9595 | 5s | 2140 img/s, GPU 100%, 1.1 GB
+    ep 09 | train loss 0.0264 acc 0.9956 | val loss 0.1253 acc 0.9608 F1 0.9492 | 5s | 2138 img/s, GPU 100%, 1.1 GB
+    ep 10 | train loss 0.0234 acc 0.9962 | val loss 0.1234 acc 0.9610 F1 0.9501 | 5s | 2141 img/s, GPU 100%, 1.1 GB
+    ep 11 | train loss 0.0201 acc 0.9962 | val loss 0.1371 acc 0.9566 F1 0.9451 | 5s | 2135 img/s, GPU 100%, 1.1 GB
+    ep 12 | train loss 0.0169 acc 0.9975 | val loss 0.1235 acc 0.9624 F1 0.9543 | 5s | 2139 img/s, GPU 100%, 1.1 GB
+    ep 13 | train loss 0.0185 acc 0.9970 | val loss 0.1021 acc 0.9685 F1 0.9593 | 5s | 2139 img/s, GPU 100%, 1.1 GB
+    ep 14 | train loss 0.0161 acc 0.9972 | val loss 0.1189 acc 0.9614 F1 0.9458 | 5s | 2139 img/s, GPU 100%, 1.1 GB
+    ep 15 | train loss 0.0163 acc 0.9980 | val loss 0.1031 acc 0.9668 F1 0.9568 | 5s | 2136 img/s, GPU 100%, 1.1 GB
+  TEST acc 0.9703 F1 0.9587 | PlantDoc F1 38-way 0.1677 / restricted 0.1868 | PlantPath2020 F1 38-way 0.3257 / restricted 0.4787 | 1.2 min
+
+===== CMP_resnet50_s0 =====
+    ep 01 | train loss 2.9387 acc 0.2539 | val loss 2.1264 acc 0.4802 F1 0.2145 | 13s | 798 img/s, GPU 100%, 3.4 GB
+    ep 02 | train loss 0.7176 acc 0.8247 | val loss 0.2515 acc 0.9243 F1 0.8800 | 13s | 804 img/s, GPU 100%, 3.4 GB
+    ep 03 | train loss 0.1180 acc 0.9693 | val loss 0.1864 acc 0.9421 F1 0.9156 | 13s | 804 img/s, GPU 100%, 3.4 GB
+    ep 04 | train loss 0.0627 acc 0.9844 | val loss 0.1759 acc 0.9461 F1 0.9372 | 13s | 804 img/s, GPU 100%, 3.4 GB
+    ep 05 | train loss 0.0392 acc 0.9912 | val loss 0.1348 acc 0.9594 F1 0.9527 | 13s | 804 img/s, GPU 100%, 3.4 GB
+    ep 06 | train loss 0.0238 acc 0.9942 | val loss 0.1185 acc 0.9646 F1 0.9553 | 13s | 804 img/s, GPU 100%, 3.4 GB
+    ep 07 | train loss 0.0170 acc 0.9961 | val loss 0.1191 acc 0.9638 F1 0.9565 | 13s | 804 img/s, GPU 99%, 3.4 GB
+    ep 08 | train loss 0.0147 acc 0.9967 | val loss 0.1086 acc 0.9682 F1 0.9604 | 13s | 804 img/s, GPU 100%, 3.4 GB
+    ep 09 | train loss 0.0123 acc 0.9978 | val loss 0.1163 acc 0.9658 F1 0.9571 | 13s | 804 img/s, GPU 99%, 3.4 GB
+    ep 10 | train loss 0.0089 acc 0.9985 | val loss 0.1201 acc 0.9642 F1 0.9563 | 13s | 804 img/s, GPU 100%, 3.4 GB
+    ep 11 | train loss 0.0085 acc 0.9982 | val loss 0.0976 acc 0.9719 F1 0.9643 | 13s | 804 img/s, GPU 100%, 3.4 GB
+    ep 12 | train loss 0.0073 acc 0.9989 | val loss 0.0999 acc 0.9696 F1 0.9634 | 13s | 804 img/s, GPU 100%, 3.4 GB
+    ep 13 | train loss 0.0073 acc 0.9988 | val loss 0.1049 acc 0.9685 F1 0.9609 | 13s | 804 img/s, GPU 100%, 3.4 GB
+    ep 14 | train loss 0.0062 acc 0.9989 | val loss 0.0907 acc 0.9722 F1 0.9647 | 13s | 804 img/s, GPU 100%, 3.4 GB
+    ep 15 | train loss 0.0059 acc 0.9992 | val loss 0.0942 acc 0.9741 F1 0.9650 | 13s | 804 img/s, GPU 100%, 3.4 GB
+  TEST acc 0.9733 F1 0.9624 | PlantDoc F1 38-way 0.2205 / restricted 0.2317 | PlantPath2020 F1 38-way 0.2519 / restricted 0.3881 | 3.3 min
+
+===== CMP_resnet50_s1 =====
+    ep 01 | train loss 2.9566 acc 0.2552 | val loss 2.2020 acc 0.5082 F1 0.2525 | 13s | 804 img/s, GPU 100%, 3.5 GB
+    ep 02 | train loss 0.7614 acc 0.8189 | val loss 0.2909 acc 0.9139 F1 0.8684 | 13s | 804 img/s, GPU 99%, 3.5 GB
+    ep 03 | train loss 0.1203 acc 0.9698 | val loss 0.2175 acc 0.9327 F1 0.9155 | 13s | 804 img/s, GPU 100%, 3.5 GB
+    ep 04 | train loss 0.0543 acc 0.9865 | val loss 0.1226 acc 0.9621 F1 0.9508 | 13s | 804 img/s, GPU 100%, 3.5 GB
+    ep 05 | train loss 0.0309 acc 0.9924 | val loss 0.1090 acc 0.9671 F1 0.9596 | 13s | 804 img/s, GPU 100%, 3.5 GB
+    ep 06 | train loss 0.0256 acc 0.9948 | val loss 0.1047 acc 0.9682 F1 0.9568 | 13s | 804 img/s, GPU 100%, 3.5 GB
+    ep 07 | train loss 0.0171 acc 0.9956 | val loss 0.1256 acc 0.9595 F1 0.9510 | 13s | 804 img/s, GPU 100%, 3.5 GB
+    ep 08 | train loss 0.0157 acc 0.9964 | val loss 0.0951 acc 0.9702 F1 0.9632 | 13s | 804 img/s, GPU 100%, 3.5 GB
+    ep 09 | train loss 0.0157 acc 0.9974 | val loss 0.1015 acc 0.9686 F1 0.9604 | 13s | 804 img/s, GPU 99%, 3.5 GB
+    ep 10 | train loss 0.0096 acc 0.9980 | val loss 0.0895 acc 0.9733 F1 0.9651 | 13s | 804 img/s, GPU 100%, 3.5 GB
+    ep 11 | train loss 0.0074 acc 0.9991 | val loss 0.1022 acc 0.9700 F1 0.9633 | 13s | 804 img/s, GPU 99%, 3.5 GB
+    ep 12 | train loss 0.0066 acc 0.9991 | val loss 0.1032 acc 0.9691 F1 0.9627 | 13s | 804 img/s, GPU 100%, 3.5 GB
+    ep 13 | train loss 0.0065 acc 0.9992 | val loss 0.0840 acc 0.9741 F1 0.9668 | 13s | 804 img/s, GPU 99%, 3.5 GB
+    ep 14 | train loss 0.0070 acc 0.9988 | val loss 0.0969 acc 0.9694 F1 0.9609 | 13s | 804 img/s, GPU 100%, 3.5 GB
+    ep 15 | train loss 0.0061 acc 0.9988 | val loss 0.1048 acc 0.9693 F1 0.9619 | 13s | 804 img/s, GPU 100%, 3.5 GB
+  TEST acc 0.9765 F1 0.9689 | PlantDoc F1 38-way 0.2158 / restricted 0.2203 | PlantPath2020 F1 38-way 0.1752 / restricted 0.3031 | 3.3 min
+
+===== CMP_resnet50_s2 =====
+    ep 01 | train loss 2.9380 acc 0.2482 | val loss 2.1229 acc 0.4954 F1 0.2250 | 13s | 804 img/s, GPU 95%, 3.5 GB
+    ep 02 | train loss 0.7180 acc 0.8254 | val loss 0.2587 acc 0.9211 F1 0.8932 | 13s | 804 img/s, GPU 100%, 3.5 GB
+    ep 03 | train loss 0.1162 acc 0.9690 | val loss 0.1351 acc 0.9553 F1 0.9422 | 14s | 804 img/s, GPU 100%, 3.5 GB
+    ep 04 | train loss 0.0532 acc 0.9877 | val loss 0.1440 acc 0.9558 F1 0.9464 | 13s | 804 img/s, GPU 100%, 3.5 GB
+    ep 05 | train loss 0.0406 acc 0.9888 | val loss 0.0950 acc 0.9704 F1 0.9623 | 13s | 804 img/s, GPU 100%, 3.5 GB
+    ep 06 | train loss 0.0240 acc 0.9946 | val loss 0.1089 acc 0.9658 F1 0.9584 | 13s | 804 img/s, GPU 100%, 3.5 GB
+    ep 07 | train loss 0.0190 acc 0.9960 | val loss 0.1152 acc 0.9646 F1 0.9531 | 13s | 804 img/s, GPU 100%, 3.5 GB
+    ep 08 | train loss 0.0135 acc 0.9974 | val loss 0.0884 acc 0.9727 F1 0.9667 | 13s | 804 img/s, GPU 100%, 3.5 GB
+    ep 09 | train loss 0.0115 acc 0.9972 | val loss 0.1058 acc 0.9694 F1 0.9619 | 13s | 804 img/s, GPU 99%, 3.5 GB
+    ep 10 | train loss 0.0096 acc 0.9983 | val loss 0.1072 acc 0.9696 F1 0.9656 | 13s | 804 img/s, GPU 100%, 3.5 GB
+    ep 11 | train loss 0.0081 acc 0.9987 | val loss 0.1191 acc 0.9641 F1 0.9541 | 13s | 804 img/s, GPU 99%, 3.5 GB
+    ep 12 | train loss 0.0070 acc 0.9986 | val loss 0.1074 acc 0.9693 F1 0.9620 | 13s | 804 img/s, GPU 100%, 3.5 GB
+    ep 13 | train loss 0.0082 acc 0.9981 | val loss 0.0921 acc 0.9748 F1 0.9690 | 13s | 804 img/s, GPU 99%, 3.5 GB
+    ep 14 | train loss 0.0071 acc 0.9993 | val loss 0.1030 acc 0.9708 F1 0.9609 | 13s | 804 img/s, GPU 100%, 3.5 GB
+    ep 15 | train loss 0.0062 acc 0.9988 | val loss 0.0967 acc 0.9722 F1 0.9668 | 13s | 804 img/s, GPU 100%, 3.5 GB
+  TEST acc 0.9728 F1 0.9630 | PlantDoc F1 38-way 0.2118 / restricted 0.2272 | PlantPath2020 F1 38-way 0.2961 / restricted 0.4226 | 3.3 min
+
+===== CMP_mobilenetv3_large_100_s0 =====
+    ep 01 | train loss 1.4906 acc 0.6266 | val loss 0.3799 acc 0.8799 F1 0.8156 | 14s | 747 img/s, GPU 32%, 1.8 GB
+    ep 02 | train loss 0.1174 acc 0.9643 | val loss 0.1934 acc 0.9401 F1 0.9144 | 4s | 2379 img/s, GPU 100%, 1.8 GB
+    ep 03 | train loss 0.0643 acc 0.9819 | val loss 0.1868 acc 0.9396 F1 0.9104 | 4s | 2379 img/s, GPU 99%, 1.8 GB
+    ep 04 | train loss 0.0451 acc 0.9862 | val loss 0.1580 acc 0.9548 F1 0.9372 | 4s | 2380 img/s, GPU 98%, 1.8 GB
+    ep 05 | train loss 0.0340 acc 0.9895 | val loss 0.1369 acc 0.9600 F1 0.9487 | 4s | 2379 img/s, GPU 100%, 1.8 GB
+    ep 06 | train loss 0.0274 acc 0.9921 | val loss 0.1283 acc 0.9621 F1 0.9467 | 4s | 2378 img/s, GPU 100%, 1.8 GB
+    ep 07 | train loss 0.0179 acc 0.9948 | val loss 0.1479 acc 0.9573 F1 0.9438 | 4s | 2380 img/s, GPU 100%, 1.8 GB
+    ep 08 | train loss 0.0145 acc 0.9956 | val loss 0.1349 acc 0.9650 F1 0.9518 | 5s | 2380 img/s, GPU 100%, 1.8 GB
+    ep 09 | train loss 0.0136 acc 0.9959 | val loss 0.1283 acc 0.9649 F1 0.9514 | 4s | 2379 img/s, GPU 100%, 1.8 GB
+    ep 10 | train loss 0.0067 acc 0.9981 | val loss 0.1519 acc 0.9608 F1 0.9374 | 4s | 2378 img/s, GPU 98%, 1.8 GB
+    ep 11 | train loss 0.0042 acc 0.9993 | val loss 0.1131 acc 0.9675 F1 0.9526 | 4s | 2380 img/s, GPU 100%, 1.8 GB
+    ep 12 | train loss 0.0044 acc 0.9992 | val loss 0.1178 acc 0.9669 F1 0.9518 | 4s | 2379 img/s, GPU 100%, 1.8 GB
+    ep 13 | train loss 0.0033 acc 0.9995 | val loss 0.1262 acc 0.9638 F1 0.9506 | 4s | 2378 img/s, GPU 100%, 1.8 GB
+    ep 14 | train loss 0.0043 acc 0.9988 | val loss 0.1077 acc 0.9686 F1 0.9529 | 4s | 2379 img/s, GPU 100%, 1.8 GB
+    ep 15 | train loss 0.0028 acc 0.9995 | val loss 0.1100 acc 0.9682 F1 0.9517 | 4s | 2379 img/s, GPU 97%, 1.8 GB
+  TEST acc 0.9683 F1 0.9573 | PlantDoc F1 38-way 0.1411 / restricted 0.1725 | PlantPath2020 F1 38-way 0.1646 / restricted 0.4756 | 1.3 min
+
+===== CMP_mobilenetv3_large_100_s1 =====
+    ep 01 | train loss 1.4525 acc 0.6366 | val loss 0.3304 acc 0.8992 F1 0.8588 | 4s | 2380 img/s, GPU 100%, 1.7 GB
+    ep 02 | train loss 0.0967 acc 0.9704 | val loss 0.2592 acc 0.9238 F1 0.8995 | 4s | 2383 img/s, GPU 100%, 1.7 GB
+    ep 03 | train loss 0.0660 acc 0.9811 | val loss 0.1328 acc 0.9581 F1 0.9402 | 4s | 2382 img/s, GPU 97%, 1.7 GB
+    ep 04 | train loss 0.0379 acc 0.9886 | val loss 0.1105 acc 0.9663 F1 0.9498 | 4s | 2383 img/s, GPU 100%, 1.7 GB
+    ep 05 | train loss 0.0234 acc 0.9935 | val loss 0.1474 acc 0.9589 F1 0.9474 | 4s | 2382 img/s, GPU 100%, 1.7 GB
+    ep 06 | train loss 0.0287 acc 0.9901 | val loss 0.1083 acc 0.9679 F1 0.9542 | 4s | 2382 img/s, GPU 100%, 1.7 GB
+    ep 07 | train loss 0.0253 acc 0.9929 | val loss 0.1398 acc 0.9625 F1 0.9455 | 4s | 2383 img/s, GPU 99%, 1.7 GB
+    ep 08 | train loss 0.0157 acc 0.9953 | val loss 0.1166 acc 0.9683 F1 0.9566 | 4s | 2382 img/s, GPU 100%, 1.7 GB
+    ep 09 | train loss 0.0114 acc 0.9963 | val loss 0.1161 acc 0.9690 F1 0.9571 | 4s | 2381 img/s, GPU 100%, 1.7 GB
+    ep 10 | train loss 0.0100 acc 0.9963 | val loss 0.1005 acc 0.9711 F1 0.9611 | 5s | 2382 img/s, GPU 100%, 1.7 GB
+    ep 11 | train loss 0.0074 acc 0.9981 | val loss 0.1207 acc 0.9669 F1 0.9554 | 4s | 2382 img/s, GPU 100%, 1.7 GB
+    ep 12 | train loss 0.0045 acc 0.9993 | val loss 0.1088 acc 0.9702 F1 0.9621 | 4s | 2382 img/s, GPU 100%, 1.7 GB
+    ep 13 | train loss 0.0030 acc 0.9994 | val loss 0.0883 acc 0.9744 F1 0.9594 | 5s | 2382 img/s, GPU 100%, 1.7 GB
+    ep 14 | train loss 0.0024 acc 0.9999 | val loss 0.1136 acc 0.9671 F1 0.9513 | 4s | 2380 img/s, GPU 100%, 1.7 GB
+    ep 15 | train loss 0.0027 acc 0.9995 | val loss 0.1070 acc 0.9683 F1 0.9540 | 4s | 2382 img/s, GPU 100%, 1.7 GB
+  TEST acc 0.9665 F1 0.9567 | PlantDoc F1 38-way 0.1682 / restricted 0.1844 | PlantPath2020 F1 38-way 0.1617 / restricted 0.4049 | 1.1 min
+
+===== CMP_mobilenetv3_large_100_s2 =====
+    ep 01 | train loss 1.5090 acc 0.6211 | val loss 0.3287 acc 0.8993 F1 0.8598 | 4s | 2379 img/s, GPU 86%, 1.7 GB
+    ep 02 | train loss 0.1055 acc 0.9658 | val loss 0.2396 acc 0.9265 F1 0.8977 | 4s | 2383 img/s, GPU 97%, 1.7 GB
+    ep 03 | train loss 0.0421 acc 0.9870 | val loss 0.1593 acc 0.9503 F1 0.9333 | 4s | 2382 img/s, GPU 100%, 1.7 GB
+    ep 04 | train loss 0.0380 acc 0.9890 | val loss 0.2117 acc 0.9340 F1 0.9217 | 4s | 2382 img/s, GPU 100%, 1.7 GB
+    ep 05 | train loss 0.0268 acc 0.9916 | val loss 0.1642 acc 0.9519 F1 0.9049 | 4s | 2382 img/s, GPU 100%, 1.7 GB
+    ep 06 | train loss 0.0215 acc 0.9942 | val loss 0.1176 acc 0.9636 F1 0.9547 | 4s | 2382 img/s, GPU 100%, 1.7 GB
+    ep 07 | train loss 0.0193 acc 0.9936 | val loss 0.1100 acc 0.9679 F1 0.9551 | 4s | 2383 img/s, GPU 98%, 1.7 GB
+    ep 08 | train loss 0.0182 acc 0.9950 | val loss 0.1009 acc 0.9729 F1 0.9631 | 4s | 2382 img/s, GPU 100%, 1.7 GB
+    ep 09 | train loss 0.0147 acc 0.9959 | val loss 0.1227 acc 0.9655 F1 0.9522 | 4s | 2382 img/s, GPU 100%, 1.7 GB
+    ep 10 | train loss 0.0073 acc 0.9985 | val loss 0.1174 acc 0.9661 F1 0.9562 | 4s | 2383 img/s, GPU 100%, 1.7 GB
+    ep 11 | train loss 0.0042 acc 0.9993 | val loss 0.1221 acc 0.9652 F1 0.9484 | 4s | 2382 img/s, GPU 100%, 1.7 GB
+    ep 12 | train loss 0.0036 acc 0.9992 | val loss 0.1464 acc 0.9594 F1 0.9430 | 4s | 2382 img/s, GPU 99%, 1.7 GB
+    ep 13 | train loss 0.0038 acc 0.9993 | val loss 0.1062 acc 0.9719 F1 0.9620 | 4s | 2383 img/s, GPU 100%, 1.7 GB
+    ep 14 | train loss 0.0036 acc 0.9992 | val loss 0.1109 acc 0.9683 F1 0.9502 | 4s | 2383 img/s, GPU 100%, 1.7 GB
+    ep 15 | train loss 0.0031 acc 0.9996 | val loss 0.1128 acc 0.9690 F1 0.9586 | 4s | 2383 img/s, GPU 100%, 1.7 GB
+  TEST acc 0.9668 F1 0.9522 | PlantDoc F1 38-way 0.1866 / restricted 0.2011 | PlantPath2020 F1 38-way 0.1186 / restricted 0.4446 | 1.1 min
+
+===== CMP_efficientnet_b0_s0 =====
+    ep 01 | train loss 1.5944 acc 0.6207 | val loss 0.3089 acc 0.9075 F1 0.8715 | 14s | 735 img/s, GPU 60%, 3.1 GB
+    ep 02 | train loss 0.0877 acc 0.9761 | val loss 0.1461 acc 0.9556 F1 0.9433 | 8s | 1343 img/s, GPU 100%, 3.1 GB
+    ep 03 | train loss 0.0234 acc 0.9944 | val loss 0.1210 acc 0.9616 F1 0.9443 | 8s | 1343 img/s, GPU 100%, 3.1 GB
+    ep 04 | train loss 0.0176 acc 0.9956 | val loss 0.1113 acc 0.9655 F1 0.9525 | 8s | 1343 img/s, GPU 99%, 3.1 GB
+    ep 05 | train loss 0.0174 acc 0.9957 | val loss 0.1135 acc 0.9666 F1 0.9553 | 8s | 1343 img/s, GPU 100%, 3.1 GB
+    ep 06 | train loss 0.0105 acc 0.9974 | val loss 0.0974 acc 0.9715 F1 0.9625 | 8s | 1343 img/s, GPU 100%, 3.1 GB
+    ep 07 | train loss 0.0064 acc 0.9987 | val loss 0.0921 acc 0.9738 F1 0.9662 | 8s | 1343 img/s, GPU 100%, 3.1 GB
+    ep 08 | train loss 0.0067 acc 0.9987 | val loss 0.1364 acc 0.9606 F1 0.9425 | 8s | 1343 img/s, GPU 100%, 3.1 GB
+    ep 09 | train loss 0.0074 acc 0.9985 | val loss 0.0957 acc 0.9730 F1 0.9616 | 8s | 1342 img/s, GPU 100%, 3.1 GB
+    ep 10 | train loss 0.0034 acc 0.9996 | val loss 0.0902 acc 0.9738 F1 0.9633 | 8s | 1343 img/s, GPU 100%, 3.1 GB
+    ep 11 | train loss 0.0030 acc 0.9998 | val loss 0.0965 acc 0.9727 F1 0.9606 | 8s | 1343 img/s, GPU 99%, 3.1 GB
+    ep 12 | train loss 0.0023 acc 0.9996 | val loss 0.0871 acc 0.9754 F1 0.9699 | 8s | 1343 img/s, GPU 100%, 3.1 GB
+    ep 13 | train loss 0.0028 acc 0.9995 | val loss 0.0889 acc 0.9733 F1 0.9612 | 8s | 1342 img/s, GPU 100%, 3.1 GB
+    ep 14 | train loss 0.0022 acc 0.9998 | val loss 0.0795 acc 0.9759 F1 0.9644 | 8s | 1343 img/s, GPU 100%, 3.1 GB
+    ep 15 | train loss 0.0027 acc 0.9995 | val loss 0.0832 acc 0.9737 F1 0.9613 | 8s | 1343 img/s, GPU 99%, 3.1 GB
+  TEST acc 0.9762 F1 0.9694 | PlantDoc F1 38-way 0.1548 / restricted 0.1721 | PlantPath2020 F1 38-way 0.0897 / restricted 0.4927 | 2.0 min
+
+===== CMP_efficientnet_b0_s1 =====
+    ep 01 | train loss 1.5517 acc 0.6232 | val loss 0.3294 acc 0.9036 F1 0.8670 | 8s | 1343 img/s, GPU 100%, 3.1 GB
+    ep 02 | train loss 0.0799 acc 0.9774 | val loss 0.1591 acc 0.9528 F1 0.9258 | 8s | 1344 img/s, GPU 100%, 3.1 GB
+    ep 03 | train loss 0.0288 acc 0.9917 | val loss 0.1853 acc 0.9465 F1 0.9342 | 8s | 1343 img/s, GPU 98%, 3.1 GB
+    ep 04 | train loss 0.0175 acc 0.9962 | val loss 0.1161 acc 0.9644 F1 0.9498 | 8s | 1343 img/s, GPU 100%, 3.1 GB
+    ep 05 | train loss 0.0110 acc 0.9974 | val loss 0.1106 acc 0.9690 F1 0.9543 | 8s | 1343 img/s, GPU 100%, 3.1 GB
+    ep 06 | train loss 0.0114 acc 0.9975 | val loss 0.1048 acc 0.9699 F1 0.9581 | 8s | 1343 img/s, GPU 100%, 3.1 GB
+    ep 07 | train loss 0.0078 acc 0.9982 | val loss 0.1097 acc 0.9686 F1 0.9522 | 8s | 1343 img/s, GPU 98%, 3.1 GB
+    ep 08 | train loss 0.0071 acc 0.9985 | val loss 0.1035 acc 0.9708 F1 0.9600 | 8s | 1343 img/s, GPU 100%, 3.1 GB
+    ep 09 | train loss 0.0064 acc 0.9983 | val loss 0.0965 acc 0.9707 F1 0.9602 | 8s | 1343 img/s, GPU 100%, 3.1 GB
+    ep 10 | train loss 0.0043 acc 0.9994 | val loss 0.0957 acc 0.9737 F1 0.9660 | 8s | 1343 img/s, GPU 98%, 3.1 GB
+    ep 11 | train loss 0.0032 acc 0.9994 | val loss 0.1200 acc 0.9669 F1 0.9567 | 8s | 1343 img/s, GPU 100%, 3.1 GB
+    ep 12 | train loss 0.0029 acc 0.9996 | val loss 0.1089 acc 0.9690 F1 0.9596 | 8s | 1344 img/s, GPU 100%, 3.1 GB
+    ep 13 | train loss 0.0023 acc 0.9995 | val loss 0.0931 acc 0.9749 F1 0.9631 | 8s | 1343 img/s, GPU 100%, 3.1 GB
+    ep 14 | train loss 0.0021 acc 0.9998 | val loss 0.1088 acc 0.9690 F1 0.9573 | 8s | 1344 img/s, GPU 100%, 3.1 GB
+    ep 15 | train loss 0.0023 acc 0.9998 | val loss 0.1008 acc 0.9743 F1 0.9662 | 8s | 1343 img/s, GPU 99%, 3.1 GB
+  TEST acc 0.9733 F1 0.9628 | PlantDoc F1 38-way 0.1726 / restricted 0.1923 | PlantPath2020 F1 38-way 0.2301 / restricted 0.3803 | 1.9 min
+
+===== CMP_efficientnet_b0_s2 =====
+    ep 01 | train loss 1.5660 acc 0.6235 | val loss 0.3732 acc 0.8846 F1 0.8529 | 8s | 1343 img/s, GPU 96%, 3.1 GB
+    ep 02 | train loss 0.0840 acc 0.9761 | val loss 0.2699 acc 0.9186 F1 0.9070 | 8s | 1343 img/s, GPU 100%, 3.1 GB
+    ep 03 | train loss 0.0291 acc 0.9925 | val loss 0.1452 acc 0.9564 F1 0.9370 | 8s | 1343 img/s, GPU 100%, 3.1 GB
+    ep 04 | train loss 0.0214 acc 0.9944 | val loss 0.1641 acc 0.9531 F1 0.9456 | 8s | 1343 img/s, GPU 100%, 3.1 GB
+    ep 05 | train loss 0.0108 acc 0.9980 | val loss 0.1041 acc 0.9679 F1 0.9615 | 8s | 1343 img/s, GPU 100%, 3.1 GB
+    ep 06 | train loss 0.0076 acc 0.9987 | val loss 0.1077 acc 0.9677 F1 0.9610 | 8s | 1343 img/s, GPU 100%, 3.1 GB
+    ep 07 | train loss 0.0080 acc 0.9979 | val loss 0.1031 acc 0.9699 F1 0.9614 | 8s | 1343 img/s, GPU 100%, 3.1 GB
+    ep 08 | train loss 0.0056 acc 0.9986 | val loss 0.1060 acc 0.9704 F1 0.9593 | 8s | 1343 img/s, GPU 100%, 3.1 GB
+    ep 09 | train loss 0.0077 acc 0.9980 | val loss 0.1113 acc 0.9677 F1 0.9559 | 8s | 1344 img/s, GPU 100%, 3.1 GB
+    ep 10 | train loss 0.0042 acc 0.9993 | val loss 0.0901 acc 0.9735 F1 0.9666 | 8s | 1343 img/s, GPU 100%, 3.1 GB
+    ep 11 | train loss 0.0033 acc 0.9994 | val loss 0.0991 acc 0.9693 F1 0.9582 | 8s | 1343 img/s, GPU 100%, 3.1 GB
+    ep 12 | train loss 0.0025 acc 0.9998 | val loss 0.0927 acc 0.9722 F1 0.9641 | 8s | 1343 img/s, GPU 99%, 3.1 GB
+    ep 13 | train loss 0.0021 acc 0.9999 | val loss 0.0799 acc 0.9754 F1 0.9682 | 8s | 1343 img/s, GPU 100%, 3.1 GB
+    ep 14 | train loss 0.0022 acc 0.9999 | val loss 0.0963 acc 0.9711 F1 0.9603 | 8s | 1344 img/s, GPU 100%, 3.1 GB
+    ep 15 | train loss 0.0021 acc 0.9998 | val loss 0.0754 acc 0.9777 F1 0.9711 | 8s | 1343 img/s, GPU 100%, 3.1 GB
+  TEST acc 0.9771 F1 0.9688 | PlantDoc F1 38-way 0.1470 / restricted 0.1773 | PlantPath2020 F1 38-way 0.1570 / restricted 0.3893 | 1.9 min
+
+===== CMP_convnext_tiny_s0 =====
+    ep 01 | train loss 0.9032 acc 0.7778 | val loss 0.2955 acc 0.9081 F1 0.8876 | 19s | 550 img/s, GPU 84%, 4.5 GB
+    ep 02 | train loss 0.0852 acc 0.9743 | val loss 0.1477 acc 0.9523 F1 0.9414 | 16s | 665 img/s, GPU 100%, 4.5 GB
+    ep 03 | train loss 0.0288 acc 0.9923 | val loss 0.0775 acc 0.9752 F1 0.9665 | 16s | 665 img/s, GPU 99%, 4.5 GB
+    ep 04 | train loss 0.0255 acc 0.9916 | val loss 0.0838 acc 0.9730 F1 0.9697 | 16s | 665 img/s, GPU 100%, 4.5 GB
+    ep 05 | train loss 0.0093 acc 0.9980 | val loss 0.0493 acc 0.9856 F1 0.9820 | 16s | 665 img/s, GPU 100%, 4.5 GB
+    ep 06 | train loss 0.0172 acc 0.9948 | val loss 0.1257 acc 0.9635 F1 0.9586 | 16s | 665 img/s, GPU 100%, 4.5 GB
+    ep 07 | train loss 0.0128 acc 0.9964 | val loss 0.0434 acc 0.9862 F1 0.9825 | 16s | 665 img/s, GPU 99%, 4.5 GB
+    ep 08 | train loss 0.0006 acc 1.0000 | val loss 0.0376 acc 0.9870 F1 0.9828 | 16s | 665 img/s, GPU 100%, 4.5 GB
+    ep 09 | train loss 0.0002 acc 1.0000 | val loss 0.0375 acc 0.9873 F1 0.9840 | 16s | 665 img/s, GPU 100%, 4.5 GB
+    ep 10 | train loss 0.0002 acc 1.0000 | val loss 0.0378 acc 0.9868 F1 0.9836 | 16s | 665 img/s, GPU 100%, 4.5 GB
+    ep 11 | train loss 0.0002 acc 1.0000 | val loss 0.0378 acc 0.9868 F1 0.9830 | 16s | 665 img/s, GPU 100%, 4.5 GB
+    ep 12 | train loss 0.0003 acc 1.0000 | val loss 0.0418 acc 0.9854 F1 0.9740 | 16s | 665 img/s, GPU 100%, 4.5 GB
+    ep 13 | train loss 0.0002 acc 1.0000 | val loss 0.0407 acc 0.9860 F1 0.9767 | 16s | 665 img/s, GPU 100%, 4.5 GB
+    ep 14 | train loss 0.0002 acc 1.0000 | val loss 0.0405 acc 0.9864 F1 0.9780 | 16s | 665 img/s, GPU 100%, 4.5 GB
+    ep 15 | train loss 0.0002 acc 1.0000 | val loss 0.0405 acc 0.9864 F1 0.9780 | 16s | 665 img/s, GPU 100%, 4.5 GB
+  TEST acc 0.9879 F1 0.9847 | PlantDoc F1 38-way 0.2804 / restricted 0.3017 | PlantPath2020 F1 38-way 0.3122 / restricted 0.5312 | 4.1 min
+
+===== CMP_convnext_tiny_s1 =====
+    ep 01 | train loss 0.8829 acc 0.7812 | val loss 0.1705 acc 0.9457 F1 0.9186 | 16s | 666 img/s, GPU 96%, 4.7 GB
+    ep 02 | train loss 0.0762 acc 0.9767 | val loss 0.1124 acc 0.9672 F1 0.9417 | 16s | 666 img/s, GPU 99%, 4.7 GB
+    ep 03 | train loss 0.0373 acc 0.9896 | val loss 0.2109 acc 0.9403 F1 0.9169 | 16s | 666 img/s, GPU 100%, 4.7 GB
+    ep 04 | train loss 0.0514 acc 0.9845 | val loss 0.0776 acc 0.9771 F1 0.9686 | 16s | 666 img/s, GPU 100%, 4.7 GB
+    ep 05 | train loss 0.0104 acc 0.9973 | val loss 0.0600 acc 0.9826 F1 0.9754 | 16s | 666 img/s, GPU 100%, 4.7 GB
+    ep 06 | train loss 0.0145 acc 0.9956 | val loss 0.0534 acc 0.9835 F1 0.9795 | 16s | 666 img/s, GPU 100%, 4.7 GB
+    ep 07 | train loss 0.0028 acc 0.9994 | val loss 0.0531 acc 0.9842 F1 0.9776 | 16s | 666 img/s, GPU 100%, 4.7 GB
+    ep 08 | train loss 0.0010 acc 0.9999 | val loss 0.0437 acc 0.9876 F1 0.9814 | 16s | 666 img/s, GPU 100%, 4.7 GB
+    ep 09 | train loss 0.0002 acc 1.0000 | val loss 0.0423 acc 0.9879 F1 0.9824 | 16s | 666 img/s, GPU 100%, 4.7 GB
+    ep 10 | train loss 0.0002 acc 1.0000 | val loss 0.0417 acc 0.9884 F1 0.9830 | 16s | 666 img/s, GPU 100%, 4.7 GB
+    ep 11 | train loss 0.0002 acc 1.0000 | val loss 0.0424 acc 0.9875 F1 0.9821 | 16s | 666 img/s, GPU 100%, 4.7 GB
+    ep 12 | train loss 0.0001 acc 1.0000 | val loss 0.0420 acc 0.9878 F1 0.9824 | 16s | 666 img/s, GPU 100%, 4.7 GB
+    ep 13 | train loss 0.0002 acc 1.0000 | val loss 0.0415 acc 0.9882 F1 0.9829 | 16s | 666 img/s, GPU 100%, 4.7 GB
+    ep 14 | train loss 0.0001 acc 1.0000 | val loss 0.0415 acc 0.9882 F1 0.9829 | 16s | 666 img/s, GPU 100%, 4.7 GB
+    ep 15 | train loss 0.0001 acc 1.0000 | val loss 0.0415 acc 0.9881 F1 0.9827 | 16s | 666 img/s, GPU 100%, 4.7 GB
+  TEST acc 0.9883 F1 0.9841 | PlantDoc F1 38-way 0.2877 / restricted 0.3002 | PlantPath2020 F1 38-way 0.3232 / restricted 0.4492 | 4.1 min
+
+===== CMP_convnext_tiny_s2 =====
+    ep 01 | train loss 0.9349 acc 0.7730 | val loss 0.3722 acc 0.8851 F1 0.8526 | 16s | 666 img/s, GPU 96%, 4.7 GB
+    ep 02 | train loss 0.0857 acc 0.9740 | val loss 0.1271 acc 0.9616 F1 0.9488 | 16s | 666 img/s, GPU 100%, 4.7 GB
+    ep 03 | train loss 0.0316 acc 0.9899 | val loss 0.1575 acc 0.9548 F1 0.9338 | 16s | 666 img/s, GPU 100%, 4.7 GB
+    ep 04 | train loss 0.0730 acc 0.9805 | val loss 0.0848 acc 0.9721 F1 0.9662 | 17s | 666 img/s, GPU 100%, 4.7 GB
+    ep 05 | train loss 0.0136 acc 0.9955 | val loss 0.0727 acc 0.9763 F1 0.9703 | 16s | 666 img/s, GPU 100%, 4.7 GB
+    ep 06 | train loss 0.0052 acc 0.9985 | val loss 0.0768 acc 0.9776 F1 0.9716 | 16s | 666 img/s, GPU 100%, 4.7 GB
+    ep 07 | train loss 0.0008 acc 0.9999 | val loss 0.0657 acc 0.9837 F1 0.9787 | 16s | 666 img/s, GPU 100%, 4.7 GB
+    ep 08 | train loss 0.0005 acc 1.0000 | val loss 0.0610 acc 0.9843 F1 0.9792 | 16s | 666 img/s, GPU 100%, 4.7 GB
+    ep 09 | train loss 0.0003 acc 1.0000 | val loss 0.0613 acc 0.9851 F1 0.9806 | 16s | 666 img/s, GPU 100%, 4.7 GB
+    ep 10 | train loss 0.0002 acc 1.0000 | val loss 0.0642 acc 0.9845 F1 0.9803 | 16s | 666 img/s, GPU 100%, 4.7 GB
+    ep 11 | train loss 0.0002 acc 1.0000 | val loss 0.0638 acc 0.9849 F1 0.9808 | 17s | 666 img/s, GPU 100%, 4.7 GB
+    ep 12 | train loss 0.0002 acc 1.0000 | val loss 0.0637 acc 0.9846 F1 0.9805 | 16s | 665 img/s, GPU 100%, 4.7 GB
+    ep 13 | train loss 0.0002 acc 1.0000 | val loss 0.0637 acc 0.9843 F1 0.9800 | 16s | 666 img/s, GPU 100%, 4.7 GB
+    ep 14 | train loss 0.0002 acc 1.0000 | val loss 0.0635 acc 0.9846 F1 0.9802 | 16s | 666 img/s, GPU 99%, 4.7 GB
+    ep 15 | train loss 0.0002 acc 1.0000 | val loss 0.0634 acc 0.9846 F1 0.9802 | 17s | 666 img/s, GPU 100%, 4.7 GB
+  TEST acc 0.9851 F1 0.9811 | PlantDoc F1 38-way 0.2793 / restricted 0.3216 | PlantPath2020 F1 38-way 0.3634 / restricted 0.6209 | 4.1 min
+
+===== CMP_vit_small_patch16_224_s0 =====
+    ep 01 | train loss 1.3759 acc 0.6804 | val loss 0.2450 acc 0.9385 F1 0.9123 | 10s | 1058 img/s, GPU 100%, 2.9 GB
+    ep 02 | train loss 0.1121 acc 0.9742 | val loss 0.1020 acc 0.9718 F1 0.9635 | 10s | 1063 img/s, GPU 100%, 2.9 GB
+    ep 03 | train loss 0.0279 acc 0.9940 | val loss 0.0857 acc 0.9763 F1 0.9635 | 10s | 1063 img/s, GPU 100%, 2.9 GB
+    ep 04 | train loss 0.0092 acc 0.9988 | val loss 0.0545 acc 0.9834 F1 0.9789 | 10s | 1063 img/s, GPU 100%, 2.9 GB
+    ep 05 | train loss 0.0110 acc 0.9975 | val loss 0.0669 acc 0.9791 F1 0.9743 | 10s | 1065 img/s, GPU 100%, 2.9 GB
+    ep 06 | train loss 0.0069 acc 0.9991 | val loss 0.0480 acc 0.9862 F1 0.9823 | 10s | 1065 img/s, GPU 100%, 2.9 GB
+    ep 07 | train loss 0.0043 acc 0.9993 | val loss 0.0456 acc 0.9859 F1 0.9808 | 10s | 1064 img/s, GPU 98%, 2.9 GB
+    ep 08 | train loss 0.0014 acc 1.0000 | val loss 0.0409 acc 0.9867 F1 0.9821 | 10s | 1064 img/s, GPU 100%, 2.9 GB
+    ep 09 | train loss 0.0012 acc 1.0000 | val loss 0.0392 acc 0.9871 F1 0.9830 | 10s | 1063 img/s, GPU 100%, 2.9 GB
+    ep 10 | train loss 0.0008 acc 1.0000 | val loss 0.0396 acc 0.9867 F1 0.9826 | 10s | 1063 img/s, GPU 98%, 2.9 GB
+    ep 11 | train loss 0.0010 acc 1.0000 | val loss 0.0428 acc 0.9867 F1 0.9829 | 10s | 1064 img/s, GPU 100%, 2.9 GB
+    ep 12 | train loss 0.0014 acc 0.9999 | val loss 0.0393 acc 0.9878 F1 0.9826 | 10s | 1063 img/s, GPU 100%, 2.9 GB
+    ep 13 | train loss 0.0007 acc 1.0000 | val loss 0.0393 acc 0.9881 F1 0.9830 | 10s | 1064 img/s, GPU 100%, 2.9 GB
+    ep 14 | train loss 0.0007 acc 1.0000 | val loss 0.0396 acc 0.9882 F1 0.9833 | 10s | 1063 img/s, GPU 99%, 2.9 GB
+    ep 15 | train loss 0.0008 acc 1.0000 | val loss 0.0396 acc 0.9884 F1 0.9835 | 10s | 1064 img/s, GPU 98%, 2.9 GB
+  TEST acc 0.9868 F1 0.9837 | PlantDoc F1 38-way 0.2912 / restricted 0.3016 | PlantPath2020 F1 38-way 0.4868 / restricted 0.6424 | 2.5 min
+
+===== CMP_vit_small_patch16_224_s1 =====
+    ep 01 | train loss 1.2957 acc 0.6997 | val loss 0.2091 acc 0.9542 F1 0.9271 | 10s | 1064 img/s, GPU 95%, 2.8 GB
+    ep 02 | train loss 0.0661 acc 0.9846 | val loss 0.1217 acc 0.9652 F1 0.9561 | 10s | 1064 img/s, GPU 100%, 2.8 GB
+    ep 03 | train loss 0.0311 acc 0.9923 | val loss 0.0999 acc 0.9696 F1 0.9604 | 10s | 1064 img/s, GPU 100%, 2.8 GB
+    ep 04 | train loss 0.0236 acc 0.9950 | val loss 0.0586 acc 0.9818 F1 0.9734 | 10s | 1064 img/s, GPU 100%, 2.8 GB
+    ep 05 | train loss 0.0183 acc 0.9948 | val loss 0.1269 acc 0.9644 F1 0.9596 | 10s | 1064 img/s, GPU 100%, 2.8 GB
+    ep 06 | train loss 0.0124 acc 0.9969 | val loss 0.0635 acc 0.9821 F1 0.9726 | 10s | 1062 img/s, GPU 100%, 2.8 GB
+    ep 07 | train loss 0.0058 acc 0.9985 | val loss 0.0508 acc 0.9840 F1 0.9779 | 10s | 1061 img/s, GPU 100%, 2.8 GB
+    ep 08 | train loss 0.0020 acc 0.9996 | val loss 0.0415 acc 0.9871 F1 0.9835 | 10s | 1063 img/s, GPU 100%, 2.8 GB
+    ep 09 | train loss 0.0010 acc 0.9999 | val loss 0.0391 acc 0.9878 F1 0.9843 | 10s | 1062 img/s, GPU 98%, 2.8 GB
+    ep 10 | train loss 0.0007 acc 1.0000 | val loss 0.0384 acc 0.9878 F1 0.9846 | 10s | 1061 img/s, GPU 100%, 2.8 GB
+    ep 11 | train loss 0.0006 acc 1.0000 | val loss 0.0373 acc 0.9881 F1 0.9847 | 10s | 1063 img/s, GPU 98%, 2.8 GB
+    ep 12 | train loss 0.0005 acc 1.0000 | val loss 0.0369 acc 0.9882 F1 0.9850 | 10s | 1063 img/s, GPU 100%, 2.8 GB
+    ep 13 | train loss 0.0005 acc 1.0000 | val loss 0.0364 acc 0.9884 F1 0.9852 | 10s | 1063 img/s, GPU 100%, 2.8 GB
+    ep 14 | train loss 0.0005 acc 1.0000 | val loss 0.0363 acc 0.9884 F1 0.9852 | 10s | 1062 img/s, GPU 100%, 2.8 GB
+    ep 15 | train loss 0.0005 acc 1.0000 | val loss 0.0364 acc 0.9884 F1 0.9852 | 10s | 1064 img/s, GPU 99%, 2.8 GB
+  TEST acc 0.9871 F1 0.9835 | PlantDoc F1 38-way 0.3218 / restricted 0.3409 | PlantPath2020 F1 38-way 0.5067 / restricted 0.6832 | 2.5 min
+
+===== CMP_vit_small_patch16_224_s2 =====
+    ep 01 | train loss 1.2958 acc 0.7024 | val loss 0.2511 acc 0.9415 F1 0.9177 | 10s | 1064 img/s, GPU 100%, 2.8 GB
+    ep 02 | train loss 0.0689 acc 0.9864 | val loss 0.1166 acc 0.9696 F1 0.9664 | 10s | 1065 img/s, GPU 100%, 2.8 GB
+    ep 03 | train loss 0.0239 acc 0.9944 | val loss 0.0629 acc 0.9826 F1 0.9789 | 10s | 1065 img/s, GPU 100%, 2.8 GB
+    ep 04 | train loss 0.0162 acc 0.9955 | val loss 0.1238 acc 0.9649 F1 0.9522 | 10s | 1065 img/s, GPU 100%, 2.8 GB
+    ep 05 | train loss 0.0166 acc 0.9962 | val loss 0.0787 acc 0.9768 F1 0.9731 | 10s | 1063 img/s, GPU 100%, 2.8 GB
+    ep 06 | train loss 0.0122 acc 0.9963 | val loss 0.0848 acc 0.9765 F1 0.9698 | 10s | 1064 img/s, GPU 100%, 2.8 GB
+    ep 07 | train loss 0.0048 acc 0.9991 | val loss 0.0504 acc 0.9846 F1 0.9804 | 10s | 1063 img/s, GPU 100%, 2.8 GB
+    ep 08 | train loss 0.0014 acc 1.0000 | val loss 0.0469 acc 0.9867 F1 0.9821 | 10s | 1062 img/s, GPU 100%, 2.8 GB
+    ep 09 | train loss 0.0028 acc 0.9994 | val loss 0.0564 acc 0.9843 F1 0.9805 | 10s | 1063 img/s, GPU 100%, 2.8 GB
+    ep 10 | train loss 0.0008 acc 1.0000 | val loss 0.0522 acc 0.9860 F1 0.9815 | 10s | 1063 img/s, GPU 100%, 2.8 GB
+    ep 11 | train loss 0.0006 acc 1.0000 | val loss 0.0502 acc 0.9859 F1 0.9814 | 10s | 1064 img/s, GPU 100%, 2.8 GB
+    ep 12 | train loss 0.0006 acc 1.0000 | val loss 0.0500 acc 0.9865 F1 0.9825 | 10s | 1061 img/s, GPU 100%, 2.8 GB
+    ep 13 | train loss 0.0005 acc 1.0000 | val loss 0.0497 acc 0.9864 F1 0.9823 | 10s | 1062 img/s, GPU 100%, 2.8 GB
+    ep 14 | train loss 0.0005 acc 1.0000 | val loss 0.0497 acc 0.9865 F1 0.9825 | 10s | 1063 img/s, GPU 100%, 2.8 GB
+    ep 15 | train loss 0.0006 acc 1.0000 | val loss 0.0496 acc 0.9865 F1 0.9825 | 10s | 1064 img/s, GPU 100%, 2.8 GB
+  TEST acc 0.9845 F1 0.9795 | PlantDoc F1 38-way 0.3137 / restricted 0.3276 | PlantPath2020 F1 38-way 0.6172 / restricted 0.7842 | 2.5 min
+
+===== ABL_A0_s0: Baseline (full setting) =====
+    ep 01 | train loss 2.9023 acc 0.2909 | val loss 1.9509 acc 0.5263 F1 0.2521 | 6s | 2135 img/s, GPU 100%, 1.2 GB
+    ep 02 | train loss 0.8887 acc 0.7988 | val loss 0.4193 acc 0.9042 F1 0.8135 | 6s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 03 | train loss 0.2338 acc 0.9484 | val loss 0.2205 acc 0.9414 F1 0.9004 | 5s | 2138 img/s, GPU 97%, 1.2 GB
+    ep 04 | train loss 0.1191 acc 0.9734 | val loss 0.2291 acc 0.9276 F1 0.9065 | 5s | 2136 img/s, GPU 100%, 1.2 GB
+    ep 05 | train loss 0.0798 acc 0.9834 | val loss 0.1478 acc 0.9575 F1 0.9416 | 6s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 06 | train loss 0.0494 acc 0.9910 | val loss 0.1385 acc 0.9589 F1 0.9456 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 07 | train loss 0.0369 acc 0.9933 | val loss 0.1537 acc 0.9537 F1 0.9426 | 5s | 2140 img/s, GPU 100%, 1.2 GB
+    ep 08 | train loss 0.0317 acc 0.9951 | val loss 0.1248 acc 0.9628 F1 0.9405 | 5s | 2139 img/s, GPU 100%, 1.2 GB
+    ep 09 | train loss 0.0259 acc 0.9953 | val loss 0.1176 acc 0.9628 F1 0.9537 | 6s | 2140 img/s, GPU 100%, 1.2 GB
+    ep 10 | train loss 0.0214 acc 0.9974 | val loss 0.1222 acc 0.9631 F1 0.9512 | 6s | 2139 img/s, GPU 100%, 1.2 GB
+    ep 11 | train loss 0.0194 acc 0.9969 | val loss 0.1066 acc 0.9675 F1 0.9503 | 6s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 12 | train loss 0.0181 acc 0.9981 | val loss 0.1089 acc 0.9677 F1 0.9551 | 7s | 2139 img/s, GPU 100%, 1.2 GB
+    ep 13 | train loss 0.0173 acc 0.9975 | val loss 0.1050 acc 0.9694 F1 0.9607 | 6s | 2139 img/s, GPU 100%, 1.2 GB
+    ep 14 | train loss 0.0166 acc 0.9970 | val loss 0.1039 acc 0.9686 F1 0.9589 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 15 | train loss 0.0170 acc 0.9974 | val loss 0.1047 acc 0.9691 F1 0.9581 | 5s | 2139 img/s, GPU 100%, 1.2 GB
+  pv_color_f1 0.9604 | pv_segmented_f1 0.8360 | PlantDoc_f1 0.1900 | PlantPath2020_f1 0.5572
+
+===== ABL_A0_s1: Baseline (full setting) =====
+    ep 01 | train loss 2.9884 acc 0.2669 | val loss 2.1600 acc 0.4900 F1 0.2435 | 6s | 2139 img/s, GPU 100%, 1.2 GB
+    ep 02 | train loss 0.9383 acc 0.7872 | val loss 0.4974 acc 0.8708 F1 0.7557 | 6s | 2140 img/s, GPU 100%, 1.2 GB
+    ep 03 | train loss 0.2325 acc 0.9499 | val loss 0.2771 acc 0.9211 F1 0.9035 | 7s | 2140 img/s, GPU 100%, 1.2 GB
+    ep 04 | train loss 0.1152 acc 0.9751 | val loss 0.1658 acc 0.9522 F1 0.9343 | 6s | 2140 img/s, GPU 100%, 1.2 GB
+    ep 05 | train loss 0.0696 acc 0.9862 | val loss 0.1449 acc 0.9547 F1 0.9394 | 7s | 2140 img/s, GPU 100%, 1.2 GB
+    ep 06 | train loss 0.0516 acc 0.9902 | val loss 0.1218 acc 0.9636 F1 0.9518 | 6s | 2139 img/s, GPU 100%, 1.2 GB
+    ep 07 | train loss 0.0357 acc 0.9933 | val loss 0.1350 acc 0.9572 F1 0.9434 | 6s | 2139 img/s, GPU 100%, 1.2 GB
+    ep 08 | train loss 0.0332 acc 0.9941 | val loss 0.1144 acc 0.9631 F1 0.9531 | 6s | 2140 img/s, GPU 100%, 1.2 GB
+    ep 09 | train loss 0.0283 acc 0.9948 | val loss 0.1143 acc 0.9625 F1 0.9470 | 7s | 2140 img/s, GPU 100%, 1.2 GB
+    ep 10 | train loss 0.0221 acc 0.9964 | val loss 0.1002 acc 0.9675 F1 0.9555 | 5s | 2140 img/s, GPU 100%, 1.2 GB
+    ep 11 | train loss 0.0188 acc 0.9972 | val loss 0.1240 acc 0.9602 F1 0.9475 | 6s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 12 | train loss 0.0165 acc 0.9981 | val loss 0.1390 acc 0.9556 F1 0.9445 | 6s | 2140 img/s, GPU 98%, 1.2 GB
+    ep 13 | train loss 0.0174 acc 0.9976 | val loss 0.0942 acc 0.9710 F1 0.9612 | 6s | 2140 img/s, GPU 98%, 1.2 GB
+    ep 14 | train loss 0.0154 acc 0.9985 | val loss 0.1201 acc 0.9608 F1 0.9499 | 6s | 2140 img/s, GPU 100%, 1.2 GB
+    ep 15 | train loss 0.0163 acc 0.9980 | val loss 0.1157 acc 0.9627 F1 0.9520 | 6s | 2141 img/s, GPU 100%, 1.2 GB
+  pv_color_f1 0.9640 | pv_segmented_f1 0.8391 | PlantDoc_f1 0.1733 | PlantPath2020_f1 0.5198
+
+===== ABL_A0_s2: Baseline (full setting) =====
+    ep 01 | train loss 2.9339 acc 0.2590 | val loss 2.0510 acc 0.5335 F1 0.2645 | 6s | 2139 img/s, GPU 100%, 1.2 GB
+    ep 02 | train loss 0.9255 acc 0.7928 | val loss 0.4969 acc 0.8709 F1 0.7870 | 6s | 2140 img/s, GPU 100%, 1.2 GB
+    ep 03 | train loss 0.2486 acc 0.9440 | val loss 0.2456 acc 0.9288 F1 0.8891 | 7s | 2140 img/s, GPU 91%, 1.2 GB
+    ep 04 | train loss 0.1271 acc 0.9715 | val loss 0.1744 acc 0.9473 F1 0.9326 | 6s | 2140 img/s, GPU 100%, 1.2 GB
+    ep 05 | train loss 0.0806 acc 0.9817 | val loss 0.1572 acc 0.9530 F1 0.9366 | 6s | 2140 img/s, GPU 97%, 1.2 GB
+    ep 06 | train loss 0.0530 acc 0.9890 | val loss 0.1482 acc 0.9530 F1 0.9343 | 6s | 2139 img/s, GPU 97%, 1.2 GB
+    ep 07 | train loss 0.0437 acc 0.9914 | val loss 0.1242 acc 0.9613 F1 0.9475 | 6s | 2140 img/s, GPU 100%, 1.2 GB
+    ep 08 | train loss 0.0308 acc 0.9944 | val loss 0.1039 acc 0.9685 F1 0.9595 | 6s | 2139 img/s, GPU 97%, 1.2 GB
+    ep 09 | train loss 0.0264 acc 0.9956 | val loss 0.1253 acc 0.9608 F1 0.9492 | 6s | 2140 img/s, GPU 100%, 1.2 GB
+    ep 10 | train loss 0.0234 acc 0.9962 | val loss 0.1234 acc 0.9610 F1 0.9501 | 6s | 2139 img/s, GPU 100%, 1.2 GB
+    ep 11 | train loss 0.0201 acc 0.9962 | val loss 0.1371 acc 0.9566 F1 0.9451 | 6s | 2140 img/s, GPU 100%, 1.2 GB
+    ep 12 | train loss 0.0169 acc 0.9975 | val loss 0.1235 acc 0.9624 F1 0.9543 | 6s | 2139 img/s, GPU 100%, 1.2 GB
+    ep 13 | train loss 0.0185 acc 0.9970 | val loss 0.1021 acc 0.9685 F1 0.9593 | 6s | 2141 img/s, GPU 99%, 1.2 GB
+    ep 14 | train loss 0.0161 acc 0.9972 | val loss 0.1189 acc 0.9614 F1 0.9458 | 6s | 2140 img/s, GPU 100%, 1.2 GB
+    ep 15 | train loss 0.0163 acc 0.9980 | val loss 0.1031 acc 0.9668 F1 0.9568 | 6s | 2140 img/s, GPU 98%, 1.2 GB
+  pv_color_f1 0.9587 | pv_segmented_f1 0.8668 | PlantDoc_f1 0.1868 | PlantPath2020_f1 0.4787
+
+===== ABL_A1_s0: No ImageNet pre-training =====
+    ep 01 | train loss 2.9165 acc 0.2716 | val loss 2.3333 acc 0.3985 F1 0.1602 | 6s | 2137 img/s, GPU 86%, 1.2 GB
+    ep 02 | train loss 1.7627 acc 0.5424 | val loss 1.6470 acc 0.5539 F1 0.3273 | 6s | 2139 img/s, GPU 100%, 1.2 GB
+    ep 03 | train loss 1.2768 acc 0.6623 | val loss 1.3386 acc 0.6349 F1 0.4350 | 6s | 2139 img/s, GPU 97%, 1.2 GB
+    ep 04 | train loss 0.9813 acc 0.7346 | val loss 1.2941 acc 0.6254 F1 0.4889 | 6s | 2139 img/s, GPU 100%, 1.2 GB
+    ep 05 | train loss 0.7699 acc 0.7871 | val loss 1.0636 acc 0.6994 F1 0.5666 | 6s | 2139 img/s, GPU 100%, 1.2 GB
+    ep 06 | train loss 0.6057 acc 0.8310 | val loss 0.7619 acc 0.7930 F1 0.7045 | 6s | 2139 img/s, GPU 100%, 1.2 GB
+    ep 07 | train loss 0.5191 acc 0.8536 | val loss 0.7544 acc 0.7839 F1 0.7014 | 6s | 2139 img/s, GPU 97%, 1.2 GB
+    ep 08 | train loss 0.4336 acc 0.8729 | val loss 0.7303 acc 0.7935 F1 0.6934 | 6s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 09 | train loss 0.3695 acc 0.8931 | val loss 0.9360 acc 0.7449 F1 0.6590 | 6s | 2140 img/s, GPU 100%, 1.2 GB
+    ep 10 | train loss 0.3181 acc 0.9086 | val loss 0.6789 acc 0.7955 F1 0.7182 | 6s | 2140 img/s, GPU 100%, 1.2 GB
+    ep 11 | train loss 0.2752 acc 0.9221 | val loss 1.0027 acc 0.7289 F1 0.6748 | 6s | 2139 img/s, GPU 100%, 1.2 GB
+    ep 12 | train loss 0.2553 acc 0.9257 | val loss 0.7057 acc 0.7972 F1 0.7536 | 6s | 2140 img/s, GPU 100%, 1.2 GB
+    ep 13 | train loss 0.2166 acc 0.9392 | val loss 0.5111 acc 0.8534 F1 0.8070 | 6s | 2137 img/s, GPU 100%, 1.2 GB
+    ep 14 | train loss 0.1878 acc 0.9464 | val loss 0.8798 acc 0.7753 F1 0.7056 | 6s | 2140 img/s, GPU 100%, 1.2 GB
+    ep 15 | train loss 0.1781 acc 0.9473 | val loss 0.4327 acc 0.8846 F1 0.8451 | 5s | 2138 img/s, GPU 98%, 1.2 GB
+    ep 16 | train loss 0.1519 acc 0.9588 | val loss 0.4178 acc 0.8835 F1 0.8390 | 5s | 2139 img/s, GPU 100%, 1.2 GB
+    ep 17 | train loss 0.1335 acc 0.9643 | val loss 0.4065 acc 0.8910 F1 0.8634 | 6s | 2135 img/s, GPU 100%, 1.2 GB
+    ep 18 | train loss 0.1156 acc 0.9699 | val loss 0.5766 acc 0.8371 F1 0.7724 | 5s | 2138 img/s, GPU 98%, 1.2 GB
+    ep 19 | train loss 0.1132 acc 0.9709 | val loss 0.6136 acc 0.8183 F1 0.7587 | 5s | 2139 img/s, GPU 100%, 1.2 GB
+    ep 20 | train loss 0.0993 acc 0.9746 | val loss 0.5310 acc 0.8615 F1 0.8170 | 5s | 2141 img/s, GPU 100%, 1.2 GB
+    ep 21 | train loss 0.0908 acc 0.9763 | val loss 0.4450 acc 0.8738 F1 0.8168 | 6s | 2140 img/s, GPU 98%, 1.2 GB
+    ep 22 | train loss 0.0884 acc 0.9762 | val loss 0.3046 acc 0.9265 F1 0.8976 | 5s | 2140 img/s, GPU 98%, 1.2 GB
+    ep 23 | train loss 0.0758 acc 0.9806 | val loss 0.2666 acc 0.9324 F1 0.8985 | 5s | 2140 img/s, GPU 100%, 1.2 GB
+    ep 24 | train loss 0.0650 acc 0.9860 | val loss 0.2989 acc 0.9225 F1 0.8927 | 5s | 2140 img/s, GPU 100%, 1.2 GB
+    ep 25 | train loss 0.0573 acc 0.9879 | val loss 0.3004 acc 0.9197 F1 0.8867 | 5s | 2141 img/s, GPU 100%, 1.2 GB
+    ep 26 | train loss 0.0545 acc 0.9872 | val loss 0.2536 acc 0.9349 F1 0.9069 | 5s | 2142 img/s, GPU 100%, 1.2 GB
+    ep 27 | train loss 0.0494 acc 0.9893 | val loss 0.2530 acc 0.9283 F1 0.8994 | 5s | 2141 img/s, GPU 97%, 1.2 GB
+    ep 28 | train loss 0.0466 acc 0.9910 | val loss 0.3069 acc 0.9163 F1 0.8682 | 6s | 2142 img/s, GPU 100%, 1.2 GB
+    ep 29 | train loss 0.0429 acc 0.9903 | val loss 0.2888 acc 0.9214 F1 0.8865 | 5s | 2142 img/s, GPU 100%, 1.2 GB
+    ep 30 | train loss 0.0398 acc 0.9925 | val loss 0.2581 acc 0.9318 F1 0.9059 | 5s | 2141 img/s, GPU 100%, 1.2 GB
+    ep 31 | train loss 0.0366 acc 0.9929 | val loss 0.3072 acc 0.9161 F1 0.8762 | 5s | 2141 img/s, GPU 98%, 1.2 GB
+    ep 32 | train loss 0.0351 acc 0.9937 | val loss 0.3541 acc 0.9112 F1 0.8857 | 5s | 2140 img/s, GPU 100%, 1.2 GB
+    ep 33 | train loss 0.0321 acc 0.9928 | val loss 0.2476 acc 0.9359 F1 0.9011 | 5s | 2141 img/s, GPU 100%, 1.2 GB
+    ep 34 | train loss 0.0305 acc 0.9941 | val loss 0.2996 acc 0.9183 F1 0.8781 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 35 | train loss 0.0284 acc 0.9953 | val loss 0.3419 acc 0.9095 F1 0.8847 | 6s | 2137 img/s, GPU 98%, 1.2 GB
+    ep 36 | train loss 0.0275 acc 0.9954 | val loss 0.3181 acc 0.9117 F1 0.8722 | 5s | 2141 img/s, GPU 100%, 1.2 GB
+    ep 37 | train loss 0.0269 acc 0.9956 | val loss 0.2635 acc 0.9285 F1 0.8912 | 5s | 2137 img/s, GPU 100%, 1.2 GB
+    ep 38 | train loss 0.0267 acc 0.9950 | val loss 0.2492 acc 0.9307 F1 0.8936 | 5s | 2137 img/s, GPU 100%, 1.2 GB
+    ep 39 | train loss 0.0267 acc 0.9955 | val loss 0.3862 acc 0.8998 F1 0.8667 | 6s | 2140 img/s, GPU 100%, 1.2 GB
+    ep 40 | train loss 0.0257 acc 0.9967 | val loss 0.3061 acc 0.9210 F1 0.8835 | 5s | 2139 img/s, GPU 100%, 1.2 GB
+  pv_color_f1 0.9061 | pv_segmented_f1 0.0816 | PlantDoc_f1 0.0884 | PlantPath2020_f1 0.2496
+
+===== ABL_A1_s1: No ImageNet pre-training =====
+    ep 01 | train loss 2.9253 acc 0.2752 | val loss 2.4053 acc 0.3637 F1 0.1432 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 02 | train loss 1.7262 acc 0.5501 | val loss 1.6457 acc 0.5430 F1 0.3165 | 5s | 2139 img/s, GPU 100%, 1.2 GB
+    ep 03 | train loss 1.2243 acc 0.6712 | val loss 1.7898 acc 0.4971 F1 0.3613 | 5s | 2136 img/s, GPU 94%, 1.2 GB
+    ep 04 | train loss 0.9067 acc 0.7546 | val loss 0.9720 acc 0.7318 F1 0.5890 | 5s | 2137 img/s, GPU 100%, 1.2 GB
+    ep 05 | train loss 0.7123 acc 0.8049 | val loss 1.5254 acc 0.5979 F1 0.4803 | 5s | 2135 img/s, GPU 100%, 1.2 GB
+    ep 06 | train loss 0.5851 acc 0.8379 | val loss 0.9782 acc 0.7284 F1 0.6342 | 5s | 2136 img/s, GPU 100%, 1.2 GB
+    ep 07 | train loss 0.4806 acc 0.8635 | val loss 0.7935 acc 0.7728 F1 0.6893 | 5s | 2136 img/s, GPU 100%, 1.2 GB
+    ep 08 | train loss 0.4154 acc 0.8831 | val loss 0.6711 acc 0.8081 F1 0.7406 | 5s | 2136 img/s, GPU 100%, 1.2 GB
+    ep 09 | train loss 0.3482 acc 0.9005 | val loss 0.5948 acc 0.8258 F1 0.7713 | 5s | 2136 img/s, GPU 100%, 1.2 GB
+    ep 10 | train loss 0.3056 acc 0.9145 | val loss 0.5320 acc 0.8573 F1 0.8048 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 11 | train loss 0.2615 acc 0.9260 | val loss 0.4530 acc 0.8742 F1 0.8299 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 12 | train loss 0.2310 acc 0.9340 | val loss 1.1283 acc 0.7032 F1 0.6466 | 5s | 2137 img/s, GPU 98%, 1.2 GB
+    ep 13 | train loss 0.2039 acc 0.9431 | val loss 1.0674 acc 0.7044 F1 0.6413 | 5s | 2137 img/s, GPU 100%, 1.2 GB
+    ep 14 | train loss 0.1915 acc 0.9485 | val loss 0.6425 acc 0.8103 F1 0.7562 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 15 | train loss 0.1639 acc 0.9538 | val loss 0.3485 acc 0.9098 F1 0.8791 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 16 | train loss 0.1435 acc 0.9586 | val loss 0.7041 acc 0.8019 F1 0.7593 | 5s | 2138 img/s, GPU 99%, 1.2 GB
+    ep 17 | train loss 0.1259 acc 0.9644 | val loss 0.3810 acc 0.8978 F1 0.8565 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 18 | train loss 0.1243 acc 0.9646 | val loss 0.3417 acc 0.9032 F1 0.8717 | 5s | 2138 img/s, GPU 98%, 1.2 GB
+    ep 19 | train loss 0.1047 acc 0.9736 | val loss 0.3542 acc 0.9067 F1 0.8662 | 6s | 2137 img/s, GPU 100%, 1.2 GB
+    ep 20 | train loss 0.0999 acc 0.9731 | val loss 0.3325 acc 0.9139 F1 0.8790 | 5s | 2139 img/s, GPU 100%, 1.2 GB
+    ep 21 | train loss 0.0920 acc 0.9757 | val loss 0.3649 acc 0.8907 F1 0.8446 | 6s | 2139 img/s, GPU 97%, 1.2 GB
+    ep 22 | train loss 0.0780 acc 0.9805 | val loss 0.2883 acc 0.9225 F1 0.8971 | 5s | 2136 img/s, GPU 100%, 1.2 GB
+    ep 23 | train loss 0.0659 acc 0.9845 | val loss 0.3243 acc 0.9147 F1 0.8840 | 6s | 2138 img/s, GPU 99%, 1.2 GB
+    ep 24 | train loss 0.0616 acc 0.9847 | val loss 0.3535 acc 0.9014 F1 0.8765 | 5s | 2138 img/s, GPU 98%, 1.2 GB
+    ep 25 | train loss 0.0562 acc 0.9886 | val loss 0.3125 acc 0.9189 F1 0.8917 | 6s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 26 | train loss 0.0535 acc 0.9888 | val loss 0.2565 acc 0.9343 F1 0.9106 | 5s | 2138 img/s, GPU 98%, 1.2 GB
+    ep 27 | train loss 0.0488 acc 0.9889 | val loss 0.3398 acc 0.9103 F1 0.8751 | 6s | 2136 img/s, GPU 100%, 1.2 GB
+    ep 28 | train loss 0.0433 acc 0.9917 | val loss 0.2969 acc 0.9232 F1 0.8944 | 6s | 2139 img/s, GPU 98%, 1.2 GB
+    ep 29 | train loss 0.0407 acc 0.9920 | val loss 0.2955 acc 0.9228 F1 0.8914 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 30 | train loss 0.0376 acc 0.9928 | val loss 0.2825 acc 0.9261 F1 0.9008 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 31 | train loss 0.0345 acc 0.9942 | val loss 0.2723 acc 0.9296 F1 0.9079 | 5s | 2137 img/s, GPU 100%, 1.2 GB
+    ep 32 | train loss 0.0335 acc 0.9944 | val loss 0.3228 acc 0.9125 F1 0.8812 | 6s | 2136 img/s, GPU 100%, 1.2 GB
+    ep 33 | train loss 0.0287 acc 0.9957 | val loss 0.2647 acc 0.9327 F1 0.9074 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 34 | train loss 0.0287 acc 0.9953 | val loss 0.2739 acc 0.9272 F1 0.9012 | 5s | 2139 img/s, GPU 100%, 1.2 GB
+    ep 35 | train loss 0.0260 acc 0.9968 | val loss 0.2799 acc 0.9290 F1 0.8971 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 36 | train loss 0.0245 acc 0.9970 | val loss 0.2944 acc 0.9247 F1 0.8932 | 5s | 2135 img/s, GPU 98%, 1.2 GB
+    ep 37 | train loss 0.0226 acc 0.9975 | val loss 0.2988 acc 0.9265 F1 0.9036 | 5s | 2139 img/s, GPU 100%, 1.2 GB
+    ep 38 | train loss 0.0230 acc 0.9974 | val loss 0.3322 acc 0.9147 F1 0.8859 | 5s | 2136 img/s, GPU 100%, 1.2 GB
+    ep 39 | train loss 0.0248 acc 0.9966 | val loss 0.2318 acc 0.9448 F1 0.9186 | 6s | 2137 img/s, GPU 100%, 1.2 GB
+    ep 40 | train loss 0.0237 acc 0.9969 | val loss 0.2488 acc 0.9376 F1 0.9112 | 5s | 2139 img/s, GPU 100%, 1.2 GB
+  pv_color_f1 0.9231 | pv_segmented_f1 0.0929 | PlantDoc_f1 0.0868 | PlantPath2020_f1 0.2481
+
+===== ABL_A1_s2: No ImageNet pre-training =====
+    ep 01 | train loss 2.8716 acc 0.2837 | val loss 2.3430 acc 0.4229 F1 0.1767 | 5s | 2138 img/s, GPU 86%, 1.2 GB
+    ep 02 | train loss 1.7245 acc 0.5528 | val loss 1.7267 acc 0.5300 F1 0.3151 | 5s | 2136 img/s, GPU 100%, 1.2 GB
+    ep 03 | train loss 1.2329 acc 0.6717 | val loss 1.1787 acc 0.6746 F1 0.4695 | 5s | 2137 img/s, GPU 97%, 1.2 GB
+    ep 04 | train loss 0.9460 acc 0.7387 | val loss 1.3052 acc 0.6315 F1 0.4937 | 5s | 2137 img/s, GPU 100%, 1.2 GB
+    ep 05 | train loss 0.7585 acc 0.7861 | val loss 0.9627 acc 0.7184 F1 0.5760 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 06 | train loss 0.6048 acc 0.8317 | val loss 0.8892 acc 0.7430 F1 0.6496 | 5s | 2136 img/s, GPU 97%, 1.2 GB
+    ep 07 | train loss 0.5207 acc 0.8519 | val loss 0.7777 acc 0.7769 F1 0.7051 | 6s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 08 | train loss 0.4305 acc 0.8801 | val loss 0.6587 acc 0.8187 F1 0.7431 | 5s | 2137 img/s, GPU 97%, 1.2 GB
+    ep 09 | train loss 0.3615 acc 0.8975 | val loss 1.2465 acc 0.6622 F1 0.5720 | 5s | 2134 img/s, GPU 100%, 1.2 GB
+    ep 10 | train loss 0.3222 acc 0.9072 | val loss 0.6144 acc 0.8280 F1 0.7643 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 11 | train loss 0.2866 acc 0.9214 | val loss 0.5104 acc 0.8651 F1 0.8180 | 6s | 2137 img/s, GPU 99%, 1.2 GB
+    ep 12 | train loss 0.2389 acc 0.9292 | val loss 0.7102 acc 0.7997 F1 0.7543 | 5s | 2136 img/s, GPU 100%, 1.2 GB
+    ep 13 | train loss 0.2252 acc 0.9344 | val loss 0.4196 acc 0.8846 F1 0.8500 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 14 | train loss 0.1999 acc 0.9425 | val loss 0.4388 acc 0.8833 F1 0.8464 | 5s | 2137 img/s, GPU 97%, 1.2 GB
+    ep 15 | train loss 0.1753 acc 0.9511 | val loss 0.5563 acc 0.8469 F1 0.8106 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 16 | train loss 0.1620 acc 0.9536 | val loss 0.4778 acc 0.8669 F1 0.8190 | 5s | 2137 img/s, GPU 100%, 1.2 GB
+    ep 17 | train loss 0.1389 acc 0.9628 | val loss 0.4635 acc 0.8767 F1 0.8473 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 18 | train loss 0.1198 acc 0.9678 | val loss 0.4875 acc 0.8716 F1 0.8336 | 5s | 2135 img/s, GPU 98%, 1.2 GB
+    ep 19 | train loss 0.1173 acc 0.9688 | val loss 0.4569 acc 0.8725 F1 0.8380 | 6s | 2137 img/s, GPU 100%, 1.2 GB
+    ep 20 | train loss 0.1048 acc 0.9733 | val loss 0.5080 acc 0.8593 F1 0.8097 | 5s | 2139 img/s, GPU 100%, 1.2 GB
+    ep 21 | train loss 0.0960 acc 0.9749 | val loss 0.3879 acc 0.8987 F1 0.8699 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 22 | train loss 0.0793 acc 0.9813 | val loss 0.3768 acc 0.9084 F1 0.8763 | 5s | 2137 img/s, GPU 100%, 1.2 GB
+    ep 23 | train loss 0.0743 acc 0.9805 | val loss 0.3052 acc 0.9233 F1 0.8918 | 5s | 2137 img/s, GPU 99%, 1.2 GB
+    ep 24 | train loss 0.0667 acc 0.9840 | val loss 0.3932 acc 0.8916 F1 0.8531 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 25 | train loss 0.0613 acc 0.9872 | val loss 0.2996 acc 0.9252 F1 0.8961 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 26 | train loss 0.0581 acc 0.9870 | val loss 0.2960 acc 0.9221 F1 0.8922 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 27 | train loss 0.0549 acc 0.9872 | val loss 0.3010 acc 0.9200 F1 0.8935 | 5s | 2136 img/s, GPU 100%, 1.2 GB
+    ep 28 | train loss 0.0486 acc 0.9902 | val loss 0.3175 acc 0.9163 F1 0.8861 | 5s | 2136 img/s, GPU 100%, 1.2 GB
+    ep 29 | train loss 0.0431 acc 0.9905 | val loss 0.3236 acc 0.9145 F1 0.8728 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 30 | train loss 0.0408 acc 0.9917 | val loss 0.2947 acc 0.9279 F1 0.8987 | 6s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 31 | train loss 0.0357 acc 0.9936 | val loss 0.2622 acc 0.9293 F1 0.9069 | 6s | 2136 img/s, GPU 100%, 1.2 GB
+    ep 32 | train loss 0.0335 acc 0.9940 | val loss 0.2579 acc 0.9316 F1 0.9063 | 5s | 2136 img/s, GPU 100%, 1.2 GB
+    ep 33 | train loss 0.0348 acc 0.9942 | val loss 0.4023 acc 0.8920 F1 0.8616 | 5s | 2136 img/s, GPU 100%, 1.2 GB
+    ep 34 | train loss 0.0315 acc 0.9948 | val loss 0.2631 acc 0.9355 F1 0.9059 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 35 | train loss 0.0327 acc 0.9941 | val loss 0.2553 acc 0.9385 F1 0.9195 | 5s | 2139 img/s, GPU 100%, 1.2 GB
+    ep 36 | train loss 0.0309 acc 0.9949 | val loss 0.2629 acc 0.9334 F1 0.9041 | 5s | 2136 img/s, GPU 99%, 1.2 GB
+    ep 37 | train loss 0.0276 acc 0.9949 | val loss 0.3207 acc 0.9170 F1 0.8804 | 5s | 2137 img/s, GPU 99%, 1.2 GB
+    ep 38 | train loss 0.0285 acc 0.9957 | val loss 0.2685 acc 0.9323 F1 0.9071 | 5s | 2137 img/s, GPU 100%, 1.2 GB
+    ep 39 | train loss 0.0272 acc 0.9956 | val loss 0.2916 acc 0.9274 F1 0.9005 | 5s | 2137 img/s, GPU 100%, 1.2 GB
+    ep 40 | train loss 0.0251 acc 0.9970 | val loss 0.2752 acc 0.9316 F1 0.9062 | 5s | 2137 img/s, GPU 100%, 1.2 GB
+  pv_color_f1 0.9207 | pv_segmented_f1 0.0857 | PlantDoc_f1 0.0894 | PlantPath2020_f1 0.2733
+
+===== ABL_A2_s0: Frozen backbone (linear probe) =====
+    ep 01 | train loss 3.1011 acc 0.2539 | val loss 2.5769 acc 0.3568 F1 0.1208 | 3s | 5006 img/s, GPU 85%, 0.6 GB
+    ep 02 | train loss 1.8789 acc 0.5871 | val loss 1.7022 acc 0.6454 F1 0.4228 | 3s | 5009 img/s, GPU 100%, 0.6 GB
+    ep 03 | train loss 1.2963 acc 0.7434 | val loss 1.3039 acc 0.7536 F1 0.5662 | 4s | 5012 img/s, GPU 91%, 0.6 GB
+    ep 04 | train loss 1.0116 acc 0.8094 | val loss 1.0923 acc 0.7888 F1 0.6426 | 3s | 5002 img/s, GPU 100%, 0.6 GB
+    ep 05 | train loss 0.8426 acc 0.8450 | val loss 0.9612 acc 0.8037 F1 0.6728 | 3s | 5005 img/s, GPU 100%, 0.6 GB
+    ep 06 | train loss 0.7382 acc 0.8697 | val loss 0.8624 acc 0.8248 F1 0.7186 | 3s | 5000 img/s, GPU 100%, 0.6 GB
+    ep 07 | train loss 0.6671 acc 0.8815 | val loss 0.8041 acc 0.8325 F1 0.7381 | 4s | 5005 img/s, GPU 100%, 0.6 GB
+    ep 08 | train loss 0.6158 acc 0.8848 | val loss 0.7607 acc 0.8350 F1 0.7382 | 3s | 5006 img/s, GPU 93%, 0.6 GB
+    ep 09 | train loss 0.5845 acc 0.8951 | val loss 0.7307 acc 0.8430 F1 0.7611 | 3s | 5005 img/s, GPU 100%, 0.6 GB
+    ep 10 | train loss 0.5552 acc 0.8995 | val loss 0.7100 acc 0.8449 F1 0.7608 | 3s | 5005 img/s, GPU 100%, 0.6 GB
+    ep 11 | train loss 0.5378 acc 0.9028 | val loss 0.6949 acc 0.8469 F1 0.7666 | 3s | 5005 img/s, GPU 100%, 0.6 GB
+    ep 12 | train loss 0.5227 acc 0.9085 | val loss 0.6863 acc 0.8507 F1 0.7730 | 3s | 5006 img/s, GPU 100%, 0.6 GB
+    ep 13 | train loss 0.5150 acc 0.9066 | val loss 0.6815 acc 0.8507 F1 0.7733 | 3s | 5001 img/s, GPU 93%, 0.6 GB
+    ep 14 | train loss 0.5116 acc 0.9052 | val loss 0.6800 acc 0.8504 F1 0.7732 | 3s | 4998 img/s, GPU 97%, 0.6 GB
+    ep 15 | train loss 0.5120 acc 0.9079 | val loss 0.6798 acc 0.8507 F1 0.7735 | 3s | 5006 img/s, GPU 96%, 0.6 GB
+  pv_color_f1 0.7892 | pv_segmented_f1 0.5778 | PlantDoc_f1 0.1324 | PlantPath2020_f1 0.1722
+
+===== ABL_A2_s1: Frozen backbone (linear probe) =====
+    ep 01 | train loss 3.1101 acc 0.2607 | val loss 2.6070 acc 0.3241 F1 0.1038 | 4s | 5005 img/s, GPU 67%, 0.6 GB
+    ep 02 | train loss 1.8770 acc 0.5739 | val loss 1.7154 acc 0.6528 F1 0.4332 | 4s | 5006 img/s, GPU 67%, 0.6 GB
+    NOTE: GPU utilization 67%. Small models (ResNet-18, MobileNetV3) at batch 64 cannot fill a large GPU, which is normal. If it stays low for big models too, image loading is the limit: set CACHE_IN_RAM = True (needs >= 24 GB RAM) and keep DATA_DIR on an SSD.
+    ep 03 | train loss 1.2866 acc 0.7531 | val loss 1.3094 acc 0.7460 F1 0.5688 | 4s | 5012 img/s, GPU 100%, 0.6 GB
+    ep 04 | train loss 1.0010 acc 0.8184 | val loss 1.0867 acc 0.7863 F1 0.6331 | 4s | 5005 img/s, GPU 100%, 0.6 GB
+    ep 05 | train loss 0.8384 acc 0.8468 | val loss 0.9507 acc 0.8183 F1 0.7052 | 4s | 5005 img/s, GPU 93%, 0.6 GB
+    ep 06 | train loss 0.7291 acc 0.8723 | val loss 0.8619 acc 0.8269 F1 0.7162 | 3s | 5002 img/s, GPU 100%, 0.6 GB
+    ep 07 | train loss 0.6607 acc 0.8845 | val loss 0.8021 acc 0.8325 F1 0.7471 | 3s | 5003 img/s, GPU 99%, 0.6 GB
+    ep 08 | train loss 0.6108 acc 0.8935 | val loss 0.7562 acc 0.8443 F1 0.7608 | 4s | 4999 img/s, GPU 100%, 0.6 GB
+    ep 09 | train loss 0.5733 acc 0.9012 | val loss 0.7290 acc 0.8460 F1 0.7661 | 3s | 5010 img/s, GPU 93%, 0.6 GB
+    ep 10 | train loss 0.5496 acc 0.9019 | val loss 0.7069 acc 0.8468 F1 0.7697 | 5s | 5000 img/s, GPU 93%, 0.6 GB
+    ep 11 | train loss 0.5322 acc 0.9060 | val loss 0.6918 acc 0.8510 F1 0.7772 | 4s | 5009 img/s, GPU 71%, 0.6 GB
+    ep 12 | train loss 0.5167 acc 0.9092 | val loss 0.6831 acc 0.8515 F1 0.7778 | 4s | 5001 img/s, GPU 100%, 0.6 GB
+    ep 13 | train loss 0.5147 acc 0.9072 | val loss 0.6787 acc 0.8515 F1 0.7774 | 4s | 5001 img/s, GPU 100%, 0.6 GB
+    ep 14 | train loss 0.5134 acc 0.9102 | val loss 0.6765 acc 0.8518 F1 0.7783 | 4s | 5008 img/s, GPU 100%, 0.6 GB
+    ep 15 | train loss 0.5078 acc 0.9105 | val loss 0.6763 acc 0.8520 F1 0.7790 | 4s | 5002 img/s, GPU 93%, 0.6 GB
+  pv_color_f1 0.7909 | pv_segmented_f1 0.5881 | PlantDoc_f1 0.1365 | PlantPath2020_f1 0.1733
+
+===== ABL_A2_s2: Frozen backbone (linear probe) =====
+    ep 01 | train loss 3.1355 acc 0.2342 | val loss 2.5988 acc 0.3751 F1 0.1265 | 3s | 5004 img/s, GPU 100%, 0.6 GB
+    ep 02 | train loss 1.8893 acc 0.5749 | val loss 1.7226 acc 0.6475 F1 0.4207 | 3s | 5006 img/s, GPU 100%, 0.6 GB
+    ep 03 | train loss 1.3017 acc 0.7448 | val loss 1.3176 acc 0.7414 F1 0.5480 | 4s | 5008 img/s, GPU 100%, 0.6 GB
+    ep 04 | train loss 1.0120 acc 0.8168 | val loss 1.0986 acc 0.7836 F1 0.6316 | 4s | 5007 img/s, GPU 100%, 0.6 GB
+    ep 05 | train loss 0.8476 acc 0.8444 | val loss 0.9623 acc 0.8135 F1 0.6921 | 3s | 5004 img/s, GPU 100%, 0.6 GB
+    ep 06 | train loss 0.7372 acc 0.8724 | val loss 0.8756 acc 0.8143 F1 0.7067 | 4s | 5008 img/s, GPU 100%, 0.6 GB
+    ep 07 | train loss 0.6653 acc 0.8814 | val loss 0.8049 acc 0.8344 F1 0.7396 | 4s | 5007 img/s, GPU 100%, 0.6 GB
+    ep 08 | train loss 0.6199 acc 0.8900 | val loss 0.7631 acc 0.8375 F1 0.7421 | 3s | 5007 img/s, GPU 100%, 0.6 GB
+    ep 09 | train loss 0.5774 acc 0.8956 | val loss 0.7308 acc 0.8457 F1 0.7608 | 3s | 5004 img/s, GPU 100%, 0.6 GB
+    ep 10 | train loss 0.5498 acc 0.9003 | val loss 0.7135 acc 0.8460 F1 0.7649 | 4s | 5004 img/s, GPU 100%, 0.6 GB
+    ep 11 | train loss 0.5379 acc 0.9051 | val loss 0.6972 acc 0.8469 F1 0.7674 | 4s | 5001 img/s, GPU 100%, 0.6 GB
+    ep 12 | train loss 0.5239 acc 0.9069 | val loss 0.6883 acc 0.8498 F1 0.7716 | 4s | 5006 img/s, GPU 93%, 0.6 GB
+    ep 13 | train loss 0.5166 acc 0.9066 | val loss 0.6838 acc 0.8502 F1 0.7727 | 3s | 5005 img/s, GPU 93%, 0.6 GB
+    ep 14 | train loss 0.5149 acc 0.9085 | val loss 0.6814 acc 0.8507 F1 0.7732 | 4s | 5004 img/s, GPU 100%, 0.6 GB
+    ep 15 | train loss 0.5158 acc 0.9065 | val loss 0.6811 acc 0.8509 F1 0.7735 | 4s | 5007 img/s, GPU 100%, 0.6 GB
+  pv_color_f1 0.7848 | pv_segmented_f1 0.5905 | PlantDoc_f1 0.1311 | PlantPath2020_f1 0.1698
+
+===== ABL_A3_s0: No data augmentation =====
+    ep 01 | train loss 2.8993 acc 0.2962 | val loss 1.8673 acc 0.5504 F1 0.2822 | 5s | 2429 img/s, GPU 99%, 1.2 GB
+    ep 02 | train loss 0.7971 acc 0.8258 | val loss 0.3755 acc 0.9111 F1 0.8232 | 5s | 2427 img/s, GPU 99%, 1.2 GB
+    ep 03 | train loss 0.1889 acc 0.9606 | val loss 0.1904 acc 0.9517 F1 0.9161 | 5s | 2429 img/s, GPU 100%, 1.2 GB
+    ep 04 | train loss 0.0826 acc 0.9862 | val loss 0.1664 acc 0.9498 F1 0.9299 | 5s | 2429 img/s, GPU 96%, 1.2 GB
+    ep 05 | train loss 0.0463 acc 0.9942 | val loss 0.1293 acc 0.9614 F1 0.9448 | 6s | 2429 img/s, GPU 100%, 1.2 GB
+    ep 06 | train loss 0.0261 acc 0.9974 | val loss 0.1306 acc 0.9606 F1 0.9442 | 5s | 2430 img/s, GPU 100%, 1.2 GB
+    ep 07 | train loss 0.0179 acc 0.9985 | val loss 0.1313 acc 0.9608 F1 0.9445 | 6s | 2429 img/s, GPU 98%, 1.2 GB
+    ep 08 | train loss 0.0152 acc 0.9988 | val loss 0.1211 acc 0.9630 F1 0.9444 | 5s | 2431 img/s, GPU 100%, 1.2 GB
+    ep 09 | train loss 0.0130 acc 0.9991 | val loss 0.1107 acc 0.9655 F1 0.9513 | 5s | 2431 img/s, GPU 100%, 1.2 GB
+    ep 10 | train loss 0.0114 acc 0.9992 | val loss 0.1145 acc 0.9638 F1 0.9485 | 5s | 2429 img/s, GPU 96%, 1.2 GB
+    ep 11 | train loss 0.0099 acc 0.9993 | val loss 0.1124 acc 0.9664 F1 0.9522 | 5s | 2428 img/s, GPU 100%, 1.2 GB
+    ep 12 | train loss 0.0087 acc 0.9996 | val loss 0.1087 acc 0.9661 F1 0.9546 | 6s | 2426 img/s, GPU 100%, 1.2 GB
+    ep 13 | train loss 0.0082 acc 0.9996 | val loss 0.1078 acc 0.9657 F1 0.9542 | 5s | 2429 img/s, GPU 100%, 1.2 GB
+    ep 14 | train loss 0.0076 acc 0.9994 | val loss 0.1059 acc 0.9671 F1 0.9564 | 5s | 2427 img/s, GPU 100%, 1.2 GB
+    ep 15 | train loss 0.0080 acc 0.9994 | val loss 0.1054 acc 0.9677 F1 0.9554 | 5s | 2431 img/s, GPU 100%, 1.2 GB
+  pv_color_f1 0.9585 | pv_segmented_f1 0.8176 | PlantDoc_f1 0.1694 | PlantPath2020_f1 0.5970
+
+===== ABL_A3_s1: No data augmentation =====
+    ep 01 | train loss 2.9638 acc 0.2732 | val loss 2.1181 acc 0.4921 F1 0.2456 | 6s | 2428 img/s, GPU 93%, 1.2 GB
+    ep 02 | train loss 0.8794 acc 0.8029 | val loss 0.4594 acc 0.8891 F1 0.7695 | 6s | 2430 img/s, GPU 100%, 1.2 GB
+    ep 03 | train loss 0.1953 acc 0.9612 | val loss 0.2197 acc 0.9448 F1 0.9282 | 5s | 2430 img/s, GPU 100%, 1.2 GB
+    ep 04 | train loss 0.0805 acc 0.9857 | val loss 0.1445 acc 0.9584 F1 0.9384 | 5s | 2430 img/s, GPU 100%, 1.2 GB
+    ep 05 | train loss 0.0415 acc 0.9942 | val loss 0.1230 acc 0.9636 F1 0.9505 | 5s | 2429 img/s, GPU 100%, 1.2 GB
+    ep 06 | train loss 0.0278 acc 0.9972 | val loss 0.1215 acc 0.9627 F1 0.9493 | 5s | 2428 img/s, GPU 100%, 1.2 GB
+    ep 07 | train loss 0.0177 acc 0.9982 | val loss 0.1104 acc 0.9649 F1 0.9507 | 5s | 2431 img/s, GPU 100%, 1.2 GB
+    ep 08 | train loss 0.0174 acc 0.9981 | val loss 0.1043 acc 0.9666 F1 0.9532 | 5s | 2429 img/s, GPU 96%, 1.2 GB
+    ep 09 | train loss 0.0143 acc 0.9989 | val loss 0.1050 acc 0.9685 F1 0.9541 | 5s | 2430 img/s, GPU 100%, 1.2 GB
+    ep 10 | train loss 0.0108 acc 0.9993 | val loss 0.0987 acc 0.9672 F1 0.9530 | 5s | 2427 img/s, GPU 100%, 1.2 GB
+    ep 11 | train loss 0.0093 acc 0.9994 | val loss 0.1069 acc 0.9680 F1 0.9570 | 5s | 2430 img/s, GPU 98%, 1.2 GB
+    ep 12 | train loss 0.0084 acc 0.9995 | val loss 0.1227 acc 0.9622 F1 0.9515 | 5s | 2430 img/s, GPU 100%, 1.2 GB
+    ep 13 | train loss 0.0078 acc 0.9994 | val loss 0.0950 acc 0.9707 F1 0.9593 | 5s | 2429 img/s, GPU 100%, 1.2 GB
+    ep 14 | train loss 0.0081 acc 0.9994 | val loss 0.1059 acc 0.9664 F1 0.9536 | 5s | 2429 img/s, GPU 100%, 1.2 GB
+    ep 15 | train loss 0.0082 acc 0.9996 | val loss 0.1043 acc 0.9680 F1 0.9546 | 5s | 2430 img/s, GPU 100%, 1.2 GB
+  pv_color_f1 0.9614 | pv_segmented_f1 0.7999 | PlantDoc_f1 0.1800 | PlantPath2020_f1 0.4940
+
+===== ABL_A3_s2: No data augmentation =====
+    ep 01 | train loss 2.9484 acc 0.2559 | val loss 2.1214 acc 0.4813 F1 0.2269 | 5s | 2429 img/s, GPU 100%, 1.2 GB
+    ep 02 | train loss 0.9319 acc 0.7943 | val loss 0.4576 acc 0.8862 F1 0.7863 | 5s | 2427 img/s, GPU 96%, 1.2 GB
+    ep 03 | train loss 0.2212 acc 0.9523 | val loss 0.2111 acc 0.9492 F1 0.9181 | 5s | 2427 img/s, GPU 100%, 1.2 GB
+    ep 04 | train loss 0.0959 acc 0.9838 | val loss 0.1680 acc 0.9495 F1 0.9361 | 5s | 2429 img/s, GPU 100%, 1.2 GB
+    ep 05 | train loss 0.0514 acc 0.9928 | val loss 0.1246 acc 0.9647 F1 0.9515 | 5s | 2428 img/s, GPU 96%, 1.2 GB
+    ep 06 | train loss 0.0317 acc 0.9961 | val loss 0.1220 acc 0.9627 F1 0.9475 | 5s | 2428 img/s, GPU 100%, 1.2 GB
+    ep 07 | train loss 0.0233 acc 0.9973 | val loss 0.1216 acc 0.9658 F1 0.9573 | 5s | 2429 img/s, GPU 100%, 1.2 GB
+    ep 08 | train loss 0.0176 acc 0.9976 | val loss 0.0996 acc 0.9722 F1 0.9634 | 5s | 2427 img/s, GPU 99%, 1.2 GB
+    ep 09 | train loss 0.0130 acc 0.9988 | val loss 0.1038 acc 0.9710 F1 0.9596 | 5s | 2429 img/s, GPU 100%, 1.2 GB
+    ep 10 | train loss 0.0117 acc 0.9991 | val loss 0.1004 acc 0.9704 F1 0.9616 | 5s | 2430 img/s, GPU 100%, 1.2 GB
+    ep 11 | train loss 0.0095 acc 0.9996 | val loss 0.1140 acc 0.9671 F1 0.9561 | 5s | 2427 img/s, GPU 100%, 1.2 GB
+    ep 12 | train loss 0.0086 acc 0.9996 | val loss 0.1122 acc 0.9679 F1 0.9568 | 5s | 2427 img/s, GPU 98%, 1.2 GB
+    ep 13 | train loss 0.0095 acc 0.9996 | val loss 0.0943 acc 0.9724 F1 0.9636 | 5s | 2430 img/s, GPU 100%, 1.2 GB
+    ep 14 | train loss 0.0082 acc 0.9995 | val loss 0.1047 acc 0.9691 F1 0.9556 | 5s | 2429 img/s, GPU 99%, 1.2 GB
+    ep 15 | train loss 0.0082 acc 0.9995 | val loss 0.0926 acc 0.9737 F1 0.9637 | 5s | 2430 img/s, GPU 100%, 1.2 GB
+  pv_color_f1 0.9616 | pv_segmented_f1 0.8492 | PlantDoc_f1 0.1886 | PlantPath2020_f1 0.4052
+
+===== ABL_A4_s0: Horizontal flip only =====
+    ep 01 | train loss 2.9329 acc 0.2856 | val loss 2.0552 acc 0.4753 F1 0.2147 | 5s | 2390 img/s, GPU 95%, 1.2 GB
+    ep 02 | train loss 0.8979 acc 0.7938 | val loss 0.4102 acc 0.9012 F1 0.7978 | 5s | 2391 img/s, GPU 100%, 1.2 GB
+    ep 03 | train loss 0.2215 acc 0.9503 | val loss 0.2012 acc 0.9495 F1 0.9115 | 5s | 2393 img/s, GPU 100%, 1.2 GB
+    ep 04 | train loss 0.1020 acc 0.9789 | val loss 0.1738 acc 0.9462 F1 0.9269 | 5s | 2392 img/s, GPU 100%, 1.2 GB
+    ep 05 | train loss 0.0675 acc 0.9860 | val loss 0.1261 acc 0.9622 F1 0.9492 | 5s | 2390 img/s, GPU 100%, 1.2 GB
+    ep 06 | train loss 0.0412 acc 0.9931 | val loss 0.1171 acc 0.9642 F1 0.9522 | 5s | 2391 img/s, GPU 100%, 1.2 GB
+    ep 07 | train loss 0.0276 acc 0.9956 | val loss 0.1254 acc 0.9614 F1 0.9485 | 5s | 2391 img/s, GPU 100%, 1.2 GB
+    ep 08 | train loss 0.0210 acc 0.9974 | val loss 0.1116 acc 0.9646 F1 0.9504 | 5s | 2389 img/s, GPU 98%, 1.2 GB
+    ep 09 | train loss 0.0198 acc 0.9969 | val loss 0.1028 acc 0.9671 F1 0.9560 | 5s | 2387 img/s, GPU 100%, 1.2 GB
+    ep 10 | train loss 0.0152 acc 0.9986 | val loss 0.1021 acc 0.9682 F1 0.9567 | 5s | 2392 img/s, GPU 100%, 1.2 GB
+    ep 11 | train loss 0.0132 acc 0.9988 | val loss 0.1004 acc 0.9707 F1 0.9602 | 5s | 2390 img/s, GPU 100%, 1.2 GB
+    ep 12 | train loss 0.0127 acc 0.9991 | val loss 0.0965 acc 0.9704 F1 0.9591 | 5s | 2389 img/s, GPU 100%, 1.2 GB
+    ep 13 | train loss 0.0120 acc 0.9991 | val loss 0.0921 acc 0.9705 F1 0.9620 | 5s | 2392 img/s, GPU 100%, 1.2 GB
+    ep 14 | train loss 0.0109 acc 0.9989 | val loss 0.0898 acc 0.9724 F1 0.9633 | 5s | 2389 img/s, GPU 100%, 1.2 GB
+    ep 15 | train loss 0.0123 acc 0.9988 | val loss 0.0939 acc 0.9715 F1 0.9621 | 5s | 2389 img/s, GPU 100%, 1.2 GB
+  pv_color_f1 0.9631 | pv_segmented_f1 0.7952 | PlantDoc_f1 0.1713 | PlantPath2020_f1 0.6073
+
+===== ABL_A4_s1: Horizontal flip only =====
+    ep 01 | train loss 2.9684 acc 0.2744 | val loss 2.1190 acc 0.4835 F1 0.2337 | 5s | 2388 img/s, GPU 100%, 1.2 GB
+    ep 02 | train loss 0.8890 acc 0.7978 | val loss 0.4734 acc 0.8833 F1 0.7685 | 5s | 2393 img/s, GPU 100%, 1.2 GB
+    ep 03 | train loss 0.2097 acc 0.9562 | val loss 0.2128 acc 0.9462 F1 0.9278 | 5s | 2392 img/s, GPU 97%, 1.2 GB
+    ep 04 | train loss 0.0956 acc 0.9821 | val loss 0.1354 acc 0.9594 F1 0.9402 | 5s | 2389 img/s, GPU 97%, 1.2 GB
+    ep 05 | train loss 0.0552 acc 0.9901 | val loss 0.1314 acc 0.9594 F1 0.9464 | 5s | 2390 img/s, GPU 100%, 1.2 GB
+    ep 06 | train loss 0.0373 acc 0.9953 | val loss 0.1117 acc 0.9658 F1 0.9536 | 5s | 2391 img/s, GPU 100%, 1.2 GB
+    ep 07 | train loss 0.0258 acc 0.9964 | val loss 0.0987 acc 0.9690 F1 0.9571 | 5s | 2389 img/s, GPU 100%, 1.2 GB
+    ep 08 | train loss 0.0245 acc 0.9968 | val loss 0.0972 acc 0.9685 F1 0.9566 | 5s | 2391 img/s, GPU 100%, 1.2 GB
+    ep 09 | train loss 0.0222 acc 0.9966 | val loss 0.0956 acc 0.9707 F1 0.9578 | 5s | 2390 img/s, GPU 100%, 1.2 GB
+    ep 10 | train loss 0.0155 acc 0.9980 | val loss 0.0877 acc 0.9721 F1 0.9596 | 5s | 2391 img/s, GPU 98%, 1.2 GB
+    ep 11 | train loss 0.0124 acc 0.9988 | val loss 0.0976 acc 0.9707 F1 0.9596 | 5s | 2391 img/s, GPU 100%, 1.2 GB
+    ep 12 | train loss 0.0108 acc 0.9994 | val loss 0.1097 acc 0.9650 F1 0.9536 | 6s | 2390 img/s, GPU 100%, 1.2 GB
+    ep 13 | train loss 0.0105 acc 0.9993 | val loss 0.0871 acc 0.9719 F1 0.9608 | 5s | 2391 img/s, GPU 100%, 1.2 GB
+    ep 14 | train loss 0.0109 acc 0.9985 | val loss 0.0968 acc 0.9707 F1 0.9592 | 5s | 2392 img/s, GPU 100%, 1.2 GB
+    ep 15 | train loss 0.0118 acc 0.9986 | val loss 0.0930 acc 0.9705 F1 0.9590 | 5s | 2390 img/s, GPU 100%, 1.2 GB
+  pv_color_f1 0.9675 | pv_segmented_f1 0.8117 | PlantDoc_f1 0.1814 | PlantPath2020_f1 0.4754
+
+===== ABL_A4_s2: Horizontal flip only =====
+    ep 01 | train loss 2.9173 acc 0.2664 | val loss 1.9227 acc 0.5382 F1 0.2768 | 5s | 2392 img/s, GPU 100%, 1.2 GB
+    ep 02 | train loss 0.8382 acc 0.8150 | val loss 0.4263 acc 0.8992 F1 0.8087 | 5s | 2390 img/s, GPU 100%, 1.2 GB
+    ep 03 | train loss 0.2152 acc 0.9514 | val loss 0.1993 acc 0.9457 F1 0.9114 | 5s | 2392 img/s, GPU 100%, 1.2 GB
+    ep 04 | train loss 0.1088 acc 0.9774 | val loss 0.1482 acc 0.9547 F1 0.9416 | 5s | 2392 img/s, GPU 100%, 1.2 GB
+    ep 05 | train loss 0.0630 acc 0.9880 | val loss 0.1181 acc 0.9652 F1 0.9521 | 5s | 2391 img/s, GPU 100%, 1.2 GB
+    ep 06 | train loss 0.0397 acc 0.9933 | val loss 0.1118 acc 0.9671 F1 0.9533 | 5s | 2390 img/s, GPU 97%, 1.2 GB
+    ep 07 | train loss 0.0292 acc 0.9961 | val loss 0.0989 acc 0.9715 F1 0.9612 | 5s | 2387 img/s, GPU 100%, 1.2 GB
+    ep 08 | train loss 0.0234 acc 0.9966 | val loss 0.0791 acc 0.9777 F1 0.9685 | 5s | 2392 img/s, GPU 97%, 1.2 GB
+    ep 09 | train loss 0.0176 acc 0.9981 | val loss 0.0857 acc 0.9740 F1 0.9629 | 5s | 2391 img/s, GPU 99%, 1.2 GB
+    ep 10 | train loss 0.0153 acc 0.9986 | val loss 0.0840 acc 0.9744 F1 0.9642 | 5s | 2392 img/s, GPU 100%, 1.2 GB
+    ep 11 | train loss 0.0126 acc 0.9987 | val loss 0.0932 acc 0.9705 F1 0.9604 | 5s | 2391 img/s, GPU 100%, 1.2 GB
+    ep 12 | train loss 0.0116 acc 0.9988 | val loss 0.0859 acc 0.9746 F1 0.9655 | 5s | 2391 img/s, GPU 100%, 1.2 GB
+    ep 13 | train loss 0.0122 acc 0.9993 | val loss 0.0758 acc 0.9757 F1 0.9661 | 6s | 2389 img/s, GPU 100%, 1.2 GB
+    ep 14 | train loss 0.0104 acc 0.9993 | val loss 0.0858 acc 0.9749 F1 0.9634 | 5s | 2390 img/s, GPU 100%, 1.2 GB
+    ep 15 | train loss 0.0110 acc 0.9987 | val loss 0.0721 acc 0.9784 F1 0.9687 | 5s | 2390 img/s, GPU 98%, 1.2 GB
+  pv_color_f1 0.9662 | pv_segmented_f1 0.8433 | PlantDoc_f1 0.1821 | PlantPath2020_f1 0.4584
+
+===== ABL_A5_s0: Flip + rotation (no color jitter) =====
+    ep 01 | train loss 2.8905 acc 0.2993 | val loss 1.9395 acc 0.5183 F1 0.2419 | 6s | 2256 img/s, GPU 95%, 1.2 GB
+    ep 02 | train loss 0.8572 acc 0.8089 | val loss 0.3905 acc 0.9070 F1 0.8137 | 6s | 2258 img/s, GPU 97%, 1.2 GB
+    ep 03 | train loss 0.2187 acc 0.9516 | val loss 0.2245 acc 0.9406 F1 0.9015 | 5s | 2256 img/s, GPU 100%, 1.2 GB
+    ep 04 | train loss 0.1080 acc 0.9764 | val loss 0.1975 acc 0.9401 F1 0.9227 | 6s | 2257 img/s, GPU 100%, 1.2 GB
+    ep 05 | train loss 0.0689 acc 0.9844 | val loss 0.1607 acc 0.9536 F1 0.9328 | 5s | 2259 img/s, GPU 100%, 1.2 GB
+    ep 06 | train loss 0.0443 acc 0.9922 | val loss 0.1289 acc 0.9628 F1 0.9496 | 5s | 2256 img/s, GPU 100%, 1.2 GB
+    ep 07 | train loss 0.0340 acc 0.9933 | val loss 0.1536 acc 0.9534 F1 0.9420 | 5s | 2259 img/s, GPU 100%, 1.2 GB
+    ep 08 | train loss 0.0263 acc 0.9968 | val loss 0.1231 acc 0.9630 F1 0.9428 | 6s | 2257 img/s, GPU 100%, 1.2 GB
+    ep 09 | train loss 0.0229 acc 0.9964 | val loss 0.1201 acc 0.9625 F1 0.9498 | 6s | 2260 img/s, GPU 99%, 1.2 GB
+    ep 10 | train loss 0.0197 acc 0.9972 | val loss 0.1250 acc 0.9613 F1 0.9492 | 5s | 2259 img/s, GPU 100%, 1.2 GB
+    ep 11 | train loss 0.0157 acc 0.9982 | val loss 0.1205 acc 0.9621 F1 0.9433 | 5s | 2256 img/s, GPU 98%, 1.2 GB
+    ep 12 | train loss 0.0154 acc 0.9985 | val loss 0.1086 acc 0.9674 F1 0.9539 | 5s | 2259 img/s, GPU 100%, 1.2 GB
+    ep 13 | train loss 0.0150 acc 0.9983 | val loss 0.1048 acc 0.9685 F1 0.9573 | 6s | 2257 img/s, GPU 100%, 1.2 GB
+    ep 14 | train loss 0.0132 acc 0.9986 | val loss 0.1043 acc 0.9697 F1 0.9577 | 6s | 2258 img/s, GPU 100%, 1.2 GB
+    ep 15 | train loss 0.0153 acc 0.9979 | val loss 0.1112 acc 0.9664 F1 0.9515 | 6s | 2259 img/s, GPU 100%, 1.2 GB
+  pv_color_f1 0.9593 | pv_segmented_f1 0.5779 | PlantDoc_f1 0.1773 | PlantPath2020_f1 0.5125
+
+===== ABL_A5_s1: Flip + rotation (no color jitter) =====
+    ep 01 | train loss 2.9741 acc 0.2716 | val loss 2.1410 acc 0.5111 F1 0.2587 | 5s | 2259 img/s, GPU 99%, 1.2 GB
+    ep 02 | train loss 0.8931 acc 0.8000 | val loss 0.4981 acc 0.8794 F1 0.7807 | 6s | 2256 img/s, GPU 100%, 1.2 GB
+    ep 03 | train loss 0.2160 acc 0.9525 | val loss 0.2511 acc 0.9329 F1 0.9136 | 5s | 2258 img/s, GPU 100%, 1.2 GB
+    ep 04 | train loss 0.1041 acc 0.9780 | val loss 0.1621 acc 0.9504 F1 0.9184 | 5s | 2257 img/s, GPU 100%, 1.2 GB
+    ep 05 | train loss 0.0636 acc 0.9882 | val loss 0.1459 acc 0.9541 F1 0.9411 | 7s | 2257 img/s, GPU 99%, 1.2 GB
+    ep 06 | train loss 0.0452 acc 0.9910 | val loss 0.1223 acc 0.9630 F1 0.9507 | 6s | 2259 img/s, GPU 100%, 1.2 GB
+    ep 07 | train loss 0.0327 acc 0.9946 | val loss 0.1230 acc 0.9628 F1 0.9522 | 6s | 2258 img/s, GPU 100%, 1.2 GB
+    ep 08 | train loss 0.0294 acc 0.9944 | val loss 0.1106 acc 0.9657 F1 0.9557 | 6s | 2257 img/s, GPU 100%, 1.2 GB
+    ep 09 | train loss 0.0238 acc 0.9963 | val loss 0.1026 acc 0.9674 F1 0.9544 | 6s | 2259 img/s, GPU 100%, 1.2 GB
+    ep 10 | train loss 0.0188 acc 0.9970 | val loss 0.0963 acc 0.9699 F1 0.9599 | 5s | 2258 img/s, GPU 100%, 1.2 GB
+    ep 11 | train loss 0.0166 acc 0.9981 | val loss 0.1194 acc 0.9627 F1 0.9505 | 5s | 2257 img/s, GPU 99%, 1.2 GB
+    ep 12 | train loss 0.0145 acc 0.9983 | val loss 0.1244 acc 0.9617 F1 0.9509 | 6s | 2258 img/s, GPU 100%, 1.2 GB
+    ep 13 | train loss 0.0141 acc 0.9985 | val loss 0.0888 acc 0.9715 F1 0.9598 | 6s | 2259 img/s, GPU 100%, 1.2 GB
+    ep 14 | train loss 0.0133 acc 0.9981 | val loss 0.1166 acc 0.9617 F1 0.9505 | 5s | 2259 img/s, GPU 100%, 1.2 GB
+    ep 15 | train loss 0.0142 acc 0.9982 | val loss 0.1122 acc 0.9649 F1 0.9547 | 5s | 2257 img/s, GPU 100%, 1.2 GB
+  pv_color_f1 0.9596 | pv_segmented_f1 0.7994 | PlantDoc_f1 0.1680 | PlantPath2020_f1 0.5147
+
+===== ABL_A5_s2: Flip + rotation (no color jitter) =====
+    ep 01 | train loss 2.9565 acc 0.2521 | val loss 2.1675 acc 0.4842 F1 0.2202 | 6s | 2257 img/s, GPU 98%, 1.2 GB
+    ep 02 | train loss 0.9491 acc 0.7900 | val loss 0.4805 acc 0.8862 F1 0.8103 | 5s | 2260 img/s, GPU 100%, 1.2 GB
+    ep 03 | train loss 0.2334 acc 0.9483 | val loss 0.2589 acc 0.9210 F1 0.8735 | 5s | 2258 img/s, GPU 97%, 1.2 GB
+    ep 04 | train loss 0.1188 acc 0.9760 | val loss 0.1885 acc 0.9440 F1 0.9197 | 5s | 2259 img/s, GPU 100%, 1.2 GB
+    ep 05 | train loss 0.0694 acc 0.9857 | val loss 0.1441 acc 0.9548 F1 0.9409 | 5s | 2259 img/s, GPU 100%, 1.2 GB
+    ep 06 | train loss 0.0468 acc 0.9902 | val loss 0.1314 acc 0.9616 F1 0.9419 | 5s | 2258 img/s, GPU 100%, 1.2 GB
+    ep 07 | train loss 0.0364 acc 0.9924 | val loss 0.1225 acc 0.9646 F1 0.9511 | 5s | 2258 img/s, GPU 100%, 1.2 GB
+    ep 08 | train loss 0.0284 acc 0.9947 | val loss 0.1006 acc 0.9697 F1 0.9540 | 5s | 2258 img/s, GPU 100%, 1.2 GB
+    ep 09 | train loss 0.0218 acc 0.9966 | val loss 0.1367 acc 0.9552 F1 0.9402 | 5s | 2257 img/s, GPU 99%, 1.2 GB
+    ep 10 | train loss 0.0186 acc 0.9978 | val loss 0.1087 acc 0.9653 F1 0.9537 | 6s | 2258 img/s, GPU 98%, 1.2 GB
+    ep 11 | train loss 0.0178 acc 0.9968 | val loss 0.1284 acc 0.9586 F1 0.9476 | 6s | 2259 img/s, GPU 98%, 1.2 GB
+    ep 12 | train loss 0.0153 acc 0.9978 | val loss 0.1203 acc 0.9628 F1 0.9491 | 5s | 2258 img/s, GPU 100%, 1.2 GB
+    ep 13 | train loss 0.0152 acc 0.9985 | val loss 0.0947 acc 0.9718 F1 0.9612 | 6s | 2257 img/s, GPU 100%, 1.2 GB
+    ep 14 | train loss 0.0138 acc 0.9985 | val loss 0.1149 acc 0.9661 F1 0.9508 | 6s | 2258 img/s, GPU 100%, 1.2 GB
+    ep 15 | train loss 0.0141 acc 0.9980 | val loss 0.1001 acc 0.9702 F1 0.9593 | 5s | 2258 img/s, GPU 100%, 1.2 GB
+  pv_color_f1 0.9623 | pv_segmented_f1 0.5434 | PlantDoc_f1 0.1761 | PlantPath2020_f1 0.4506
+
+===== ABL_A6_s0: Strong augmentation =====
+    ep 01 | train loss 2.9992 acc 0.2624 | val loss 2.1713 acc 0.4326 F1 0.1749 | 6s | 2096 img/s, GPU 100%, 1.2 GB
+    ep 02 | train loss 1.1204 acc 0.7256 | val loss 0.5771 acc 0.8669 F1 0.7495 | 5s | 2110 img/s, GPU 99%, 1.2 GB
+    ep 03 | train loss 0.3575 acc 0.9144 | val loss 0.3938 acc 0.8827 F1 0.8176 | 6s | 2108 img/s, GPU 99%, 1.2 GB
+    ep 04 | train loss 0.1945 acc 0.9510 | val loss 0.2638 acc 0.9167 F1 0.8917 | 6s | 2111 img/s, GPU 100%, 1.2 GB
+    ep 05 | train loss 0.1401 acc 0.9638 | val loss 0.2284 acc 0.9338 F1 0.9120 | 6s | 2109 img/s, GPU 100%, 1.2 GB
+    ep 06 | train loss 0.0962 acc 0.9760 | val loss 0.1862 acc 0.9468 F1 0.9310 | 6s | 2110 img/s, GPU 97%, 1.2 GB
+    ep 07 | train loss 0.0756 acc 0.9817 | val loss 0.2140 acc 0.9349 F1 0.9198 | 6s | 2110 img/s, GPU 100%, 1.2 GB
+    ep 08 | train loss 0.0679 acc 0.9834 | val loss 0.1554 acc 0.9525 F1 0.9426 | 6s | 2110 img/s, GPU 100%, 1.2 GB
+    ep 09 | train loss 0.0577 acc 0.9863 | val loss 0.1566 acc 0.9533 F1 0.9431 | 6s | 2110 img/s, GPU 100%, 1.2 GB
+    ep 10 | train loss 0.0477 acc 0.9889 | val loss 0.1710 acc 0.9495 F1 0.9407 | 6s | 2108 img/s, GPU 100%, 1.2 GB
+    ep 11 | train loss 0.0457 acc 0.9893 | val loss 0.1381 acc 0.9578 F1 0.9458 | 6s | 2108 img/s, GPU 100%, 1.2 GB
+    ep 12 | train loss 0.0418 acc 0.9917 | val loss 0.1335 acc 0.9591 F1 0.9508 | 6s | 2109 img/s, GPU 100%, 1.2 GB
+    ep 13 | train loss 0.0426 acc 0.9914 | val loss 0.1408 acc 0.9578 F1 0.9501 | 6s | 2109 img/s, GPU 98%, 1.2 GB
+    ep 14 | train loss 0.0387 acc 0.9911 | val loss 0.1327 acc 0.9610 F1 0.9505 | 6s | 2110 img/s, GPU 100%, 1.2 GB
+    ep 15 | train loss 0.0402 acc 0.9909 | val loss 0.1344 acc 0.9599 F1 0.9507 | 10s | 2111 img/s, GPU 100%, 1.2 GB
+  pv_color_f1 0.9547 | pv_segmented_f1 0.8536 | PlantDoc_f1 0.1894 | PlantPath2020_f1 0.5366
+
+===== ABL_A6_s1: Strong augmentation =====
+    ep 01 | train loss 3.0699 acc 0.2404 | val loss 2.3736 acc 0.3895 F1 0.1501 | 5s | 2109 img/s, GPU 100%, 1.2 GB
+    ep 02 | train loss 1.1730 acc 0.7135 | val loss 0.7412 acc 0.8118 F1 0.6456 | 6s | 2110 img/s, GPU 100%, 1.2 GB
+    ep 03 | train loss 0.3663 acc 0.9038 | val loss 0.3612 acc 0.8995 F1 0.8615 | 6s | 2108 img/s, GPU 97%, 1.2 GB
+    ep 04 | train loss 0.1985 acc 0.9499 | val loss 0.2452 acc 0.9254 F1 0.8954 | 6s | 2109 img/s, GPU 100%, 1.2 GB
+    ep 05 | train loss 0.1342 acc 0.9656 | val loss 0.2273 acc 0.9315 F1 0.9074 | 6s | 2110 img/s, GPU 97%, 1.2 GB
+    ep 06 | train loss 0.1047 acc 0.9706 | val loss 0.1837 acc 0.9481 F1 0.9211 | 6s | 2108 img/s, GPU 100%, 1.2 GB
+    ep 07 | train loss 0.0791 acc 0.9794 | val loss 0.1787 acc 0.9467 F1 0.9278 | 6s | 2108 img/s, GPU 97%, 1.2 GB
+    ep 08 | train loss 0.0739 acc 0.9813 | val loss 0.1746 acc 0.9476 F1 0.9310 | 6s | 2109 img/s, GPU 100%, 1.2 GB
+    ep 09 | train loss 0.0608 acc 0.9858 | val loss 0.1435 acc 0.9575 F1 0.9420 | 6s | 2110 img/s, GPU 100%, 1.2 GB
+    ep 10 | train loss 0.0528 acc 0.9875 | val loss 0.1441 acc 0.9548 F1 0.9362 | 5s | 2109 img/s, GPU 100%, 1.2 GB
+    ep 11 | train loss 0.0462 acc 0.9896 | val loss 0.1678 acc 0.9495 F1 0.9365 | 6s | 2110 img/s, GPU 100%, 1.2 GB
+    ep 12 | train loss 0.0414 acc 0.9901 | val loss 0.2035 acc 0.9388 F1 0.9245 | 6s | 2109 img/s, GPU 100%, 1.2 GB
+    ep 13 | train loss 0.0417 acc 0.9906 | val loss 0.1275 acc 0.9611 F1 0.9468 | 5s | 2109 img/s, GPU 98%, 1.2 GB
+    ep 14 | train loss 0.0427 acc 0.9902 | val loss 0.1529 acc 0.9545 F1 0.9425 | 6s | 2109 img/s, GPU 98%, 1.2 GB
+    ep 15 | train loss 0.0439 acc 0.9892 | val loss 0.1669 acc 0.9493 F1 0.9366 | 6s | 2108 img/s, GPU 100%, 1.2 GB
+  pv_color_f1 0.9512 | pv_segmented_f1 0.7636 | PlantDoc_f1 0.2170 | PlantPath2020_f1 0.4716
+
+===== ABL_A6_s2: Strong augmentation =====
+    ep 01 | train loss 3.0285 acc 0.2300 | val loss 2.2953 acc 0.4080 F1 0.1532 | 6s | 2108 img/s, GPU 97%, 1.2 GB
+    ep 02 | train loss 1.1747 acc 0.7145 | val loss 0.6821 acc 0.8299 F1 0.7093 | 6s | 2109 img/s, GPU 100%, 1.2 GB
+    ep 03 | train loss 0.3802 acc 0.9054 | val loss 0.3807 acc 0.8854 F1 0.8165 | 6s | 2110 img/s, GPU 100%, 1.2 GB
+    ep 04 | train loss 0.2075 acc 0.9495 | val loss 0.2579 acc 0.9272 F1 0.9047 | 6s | 2110 img/s, GPU 100%, 1.2 GB
+    ep 05 | train loss 0.1440 acc 0.9612 | val loss 0.2284 acc 0.9241 F1 0.9069 | 5s | 2110 img/s, GPU 99%, 1.2 GB
+    ep 06 | train loss 0.1032 acc 0.9760 | val loss 0.1723 acc 0.9431 F1 0.9267 | 5s | 2110 img/s, GPU 99%, 1.2 GB
+    ep 07 | train loss 0.0899 acc 0.9762 | val loss 0.1825 acc 0.9437 F1 0.9264 | 6s | 2109 img/s, GPU 100%, 1.2 GB
+    ep 08 | train loss 0.0677 acc 0.9831 | val loss 0.1367 acc 0.9580 F1 0.9463 | 6s | 2110 img/s, GPU 98%, 1.2 GB
+    ep 09 | train loss 0.0581 acc 0.9850 | val loss 0.1901 acc 0.9365 F1 0.9231 | 5s | 2109 img/s, GPU 100%, 1.2 GB
+    ep 10 | train loss 0.0527 acc 0.9879 | val loss 0.1720 acc 0.9479 F1 0.9393 | 6s | 2108 img/s, GPU 100%, 1.2 GB
+    ep 11 | train loss 0.0431 acc 0.9906 | val loss 0.2137 acc 0.9354 F1 0.9230 | 6s | 2110 img/s, GPU 100%, 1.2 GB
+    ep 12 | train loss 0.0412 acc 0.9896 | val loss 0.1820 acc 0.9437 F1 0.9336 | 6s | 2110 img/s, GPU 98%, 1.2 GB
+    ep 13 | train loss 0.0427 acc 0.9895 | val loss 0.1455 acc 0.9541 F1 0.9426 | 6s | 2111 img/s, GPU 100%, 1.2 GB
+    ep 14 | train loss 0.0399 acc 0.9910 | val loss 0.1489 acc 0.9541 F1 0.9391 | 6s | 2109 img/s, GPU 97%, 1.2 GB
+    ep 15 | train loss 0.0384 acc 0.9915 | val loss 0.1564 acc 0.9517 F1 0.9419 | 6s | 2111 img/s, GPU 97%, 1.2 GB
+  pv_color_f1 0.9491 | pv_segmented_f1 0.8615 | PlantDoc_f1 0.2102 | PlantPath2020_f1 0.5374
+
+===== ABL_A7_s0: Segmented (background-removed) input =====
+    ep 01 | train loss 2.8579 acc 0.3127 | val loss 1.8451 acc 0.5256 F1 0.2481 | 6s | 2141 img/s, GPU 100%, 1.2 GB
+    ep 02 | train loss 0.8559 acc 0.8087 | val loss 0.4519 acc 0.8905 F1 0.8036 | 6s | 2144 img/s, GPU 97%, 1.2 GB
+    ep 03 | train loss 0.2445 acc 0.9434 | val loss 0.3148 acc 0.9163 F1 0.8661 | 6s | 2145 img/s, GPU 100%, 1.2 GB
+    ep 04 | train loss 0.1299 acc 0.9695 | val loss 0.2148 acc 0.9401 F1 0.9260 | 6s | 2145 img/s, GPU 97%, 1.2 GB
+    ep 05 | train loss 0.0892 acc 0.9802 | val loss 0.1467 acc 0.9619 F1 0.9511 | 6s | 2144 img/s, GPU 100%, 1.2 GB
+    ep 06 | train loss 0.0601 acc 0.9870 | val loss 0.1177 acc 0.9674 F1 0.9590 | 6s | 2144 img/s, GPU 100%, 1.2 GB
+    ep 07 | train loss 0.0460 acc 0.9898 | val loss 0.1352 acc 0.9595 F1 0.9463 | 5s | 2145 img/s, GPU 98%, 1.2 GB
+    ep 08 | train loss 0.0366 acc 0.9936 | val loss 0.1097 acc 0.9699 F1 0.9626 | 6s | 2145 img/s, GPU 100%, 1.2 GB
+    ep 09 | train loss 0.0292 acc 0.9951 | val loss 0.1104 acc 0.9682 F1 0.9605 | 5s | 2144 img/s, GPU 97%, 1.2 GB
+    ep 10 | train loss 0.0248 acc 0.9955 | val loss 0.1232 acc 0.9631 F1 0.9559 | 6s | 2144 img/s, GPU 100%, 1.2 GB
+    ep 11 | train loss 0.0234 acc 0.9962 | val loss 0.0985 acc 0.9705 F1 0.9622 | 6s | 2144 img/s, GPU 100%, 1.2 GB
+    ep 12 | train loss 0.0231 acc 0.9960 | val loss 0.1044 acc 0.9707 F1 0.9636 | 5s | 2145 img/s, GPU 100%, 1.2 GB
+    ep 13 | train loss 0.0198 acc 0.9968 | val loss 0.0957 acc 0.9749 F1 0.9693 | 6s | 2145 img/s, GPU 100%, 1.2 GB
+    ep 14 | train loss 0.0192 acc 0.9972 | val loss 0.0999 acc 0.9719 F1 0.9654 | 6s | 2143 img/s, GPU 100%, 1.2 GB
+    ep 15 | train loss 0.0185 acc 0.9969 | val loss 0.1046 acc 0.9711 F1 0.9644 | 6s | 2142 img/s, GPU 100%, 1.2 GB
+  pv_color_f1 0.7749 | pv_segmented_f1 0.9597 | PlantDoc_f1 0.1978 | PlantPath2020_f1 0.5644
+
+===== ABL_A7_s1: Segmented (background-removed) input =====
+    ep 01 | train loss 2.9027 acc 0.2962 | val loss 1.9685 acc 0.5496 F1 0.2851 | 6s | 2143 img/s, GPU 100%, 1.2 GB
+    ep 02 | train loss 0.8805 acc 0.8016 | val loss 0.5449 acc 0.8640 F1 0.7454 | 6s | 2141 img/s, GPU 100%, 1.2 GB
+    ep 03 | train loss 0.2551 acc 0.9413 | val loss 0.3400 acc 0.9134 F1 0.8847 | 6s | 2140 img/s, GPU 100%, 1.2 GB
+    ep 04 | train loss 0.1333 acc 0.9693 | val loss 0.2018 acc 0.9417 F1 0.9267 | 6s | 2143 img/s, GPU 100%, 1.2 GB
+    ep 05 | train loss 0.0844 acc 0.9809 | val loss 0.1481 acc 0.9562 F1 0.9395 | 6s | 2142 img/s, GPU 97%, 1.2 GB
+    ep 06 | train loss 0.0674 acc 0.9828 | val loss 0.1382 acc 0.9573 F1 0.9497 | 5s | 2142 img/s, GPU 100%, 1.2 GB
+    ep 07 | train loss 0.0478 acc 0.9898 | val loss 0.1389 acc 0.9581 F1 0.9472 | 6s | 2141 img/s, GPU 100%, 1.2 GB
+    ep 08 | train loss 0.0423 acc 0.9909 | val loss 0.1218 acc 0.9624 F1 0.9504 | 6s | 2140 img/s, GPU 99%, 1.2 GB
+    ep 09 | train loss 0.0335 acc 0.9938 | val loss 0.1066 acc 0.9686 F1 0.9585 | 6s | 2141 img/s, GPU 100%, 1.2 GB
+    ep 10 | train loss 0.0260 acc 0.9961 | val loss 0.1133 acc 0.9666 F1 0.9561 | 6s | 2140 img/s, GPU 97%, 1.2 GB
+    ep 11 | train loss 0.0241 acc 0.9957 | val loss 0.1168 acc 0.9663 F1 0.9575 | 6s | 2141 img/s, GPU 100%, 1.2 GB
+    ep 12 | train loss 0.0214 acc 0.9967 | val loss 0.1044 acc 0.9677 F1 0.9592 | 6s | 2142 img/s, GPU 100%, 1.2 GB
+    ep 13 | train loss 0.0212 acc 0.9962 | val loss 0.1007 acc 0.9708 F1 0.9619 | 6s | 2142 img/s, GPU 100%, 1.2 GB
+    ep 14 | train loss 0.0204 acc 0.9969 | val loss 0.1148 acc 0.9650 F1 0.9554 | 6s | 2142 img/s, GPU 100%, 1.2 GB
+    ep 15 | train loss 0.0196 acc 0.9972 | val loss 0.1146 acc 0.9653 F1 0.9562 | 6s | 2143 img/s, GPU 100%, 1.2 GB
+  pv_color_f1 0.7540 | pv_segmented_f1 0.9535 | PlantDoc_f1 0.1741 | PlantPath2020_f1 0.4179
+
+===== ABL_A7_s2: Segmented (background-removed) input =====
+    ep 01 | train loss 2.8741 acc 0.2824 | val loss 1.9703 acc 0.5620 F1 0.2814 | 5s | 2142 img/s, GPU 86%, 1.2 GB
+    ep 02 | train loss 0.9102 acc 0.7924 | val loss 0.4500 acc 0.8874 F1 0.7895 | 6s | 2140 img/s, GPU 100%, 1.2 GB
+    ep 03 | train loss 0.2671 acc 0.9390 | val loss 0.1990 acc 0.9475 F1 0.9234 | 5s | 2140 img/s, GPU 97%, 1.2 GB
+    ep 04 | train loss 0.1463 acc 0.9653 | val loss 0.1667 acc 0.9531 F1 0.9421 | 6s | 2140 img/s, GPU 100%, 1.2 GB
+    ep 05 | train loss 0.0937 acc 0.9787 | val loss 0.1882 acc 0.9461 F1 0.9233 | 6s | 2143 img/s, GPU 100%, 1.2 GB
+    ep 06 | train loss 0.0590 acc 0.9883 | val loss 0.1330 acc 0.9600 F1 0.9476 | 5s | 2142 img/s, GPU 98%, 1.2 GB
+    ep 07 | train loss 0.0520 acc 0.9885 | val loss 0.1306 acc 0.9630 F1 0.9483 | 6s | 2141 img/s, GPU 97%, 1.2 GB
+    ep 08 | train loss 0.0361 acc 0.9929 | val loss 0.1075 acc 0.9675 F1 0.9571 | 6s | 2142 img/s, GPU 100%, 1.2 GB
+    ep 09 | train loss 0.0329 acc 0.9933 | val loss 0.1387 acc 0.9580 F1 0.9497 | 6s | 2142 img/s, GPU 100%, 1.2 GB
+    ep 10 | train loss 0.0287 acc 0.9940 | val loss 0.1158 acc 0.9655 F1 0.9591 | 6s | 2141 img/s, GPU 100%, 1.2 GB
+    ep 11 | train loss 0.0227 acc 0.9964 | val loss 0.1199 acc 0.9627 F1 0.9519 | 6s | 2143 img/s, GPU 100%, 1.2 GB
+    ep 12 | train loss 0.0222 acc 0.9964 | val loss 0.1246 acc 0.9633 F1 0.9555 | 5s | 2142 img/s, GPU 98%, 1.2 GB
+    ep 13 | train loss 0.0228 acc 0.9955 | val loss 0.1102 acc 0.9671 F1 0.9594 | 5s | 2143 img/s, GPU 100%, 1.2 GB
+    ep 14 | train loss 0.0207 acc 0.9959 | val loss 0.1154 acc 0.9653 F1 0.9511 | 6s | 2141 img/s, GPU 100%, 1.2 GB
+    ep 15 | train loss 0.0193 acc 0.9968 | val loss 0.1083 acc 0.9686 F1 0.9629 | 6s | 2142 img/s, GPU 100%, 1.2 GB
+  pv_color_f1 0.7606 | pv_segmented_f1 0.9560 | PlantDoc_f1 0.1582 | PlantPath2020_f1 0.4202
+
+===== ABL_A8_s0: Input resolution 128 px =====
+    ep 01 | train loss 2.9541 acc 0.2786 | val loss 2.0849 acc 0.5027 F1 0.2369 | 3s | 5508 img/s, GPU 67%, 0.7 GB
+    ep 02 | train loss 0.9866 acc 0.7722 | val loss 0.5143 acc 0.8705 F1 0.7606 | 3s | 6024 img/s, GPU 100%, 0.7 GB
+    ep 03 | train loss 0.3023 acc 0.9261 | val loss 0.3426 acc 0.8984 F1 0.8521 | 2s | 6023 img/s, GPU 66%, 0.7 GB
+    ep 04 | train loss 0.1639 acc 0.9595 | val loss 0.3209 acc 0.8995 F1 0.8679 | 3s | 6026 img/s, GPU 70%, 0.7 GB
+    ep 05 | train loss 0.1118 acc 0.9743 | val loss 0.2240 acc 0.9318 F1 0.9052 | 3s | 6022 img/s, GPU 64%, 0.7 GB
+    ep 06 | train loss 0.0743 acc 0.9821 | val loss 0.1882 acc 0.9437 F1 0.9276 | 3s | 6026 img/s, GPU 100%, 0.7 GB
+    ep 07 | train loss 0.0550 acc 0.9871 | val loss 0.1991 acc 0.9382 F1 0.9197 | 2s | 6025 img/s, GPU 52%, 0.7 GB
+    ep 08 | train loss 0.0480 acc 0.9888 | val loss 0.1815 acc 0.9475 F1 0.9284 | 3s | 6025 img/s, GPU 57%, 0.7 GB
+    ep 09 | train loss 0.0399 acc 0.9911 | val loss 0.1884 acc 0.9432 F1 0.9258 | 3s | 6023 img/s, GPU 100%, 0.7 GB
+    ep 10 | train loss 0.0326 acc 0.9933 | val loss 0.1715 acc 0.9479 F1 0.9326 | 2s | 6030 img/s, GPU 100%, 0.7 GB
+    ep 11 | train loss 0.0274 acc 0.9948 | val loss 0.1449 acc 0.9573 F1 0.9432 | 2s | 6027 img/s, GPU 100%, 0.7 GB
+    ep 12 | train loss 0.0271 acc 0.9948 | val loss 0.1518 acc 0.9542 F1 0.9418 | 3s | 6023 img/s, GPU 100%, 0.7 GB
+    ep 13 | train loss 0.0252 acc 0.9957 | val loss 0.1570 acc 0.9547 F1 0.9412 | 3s | 6024 img/s, GPU 92%, 0.7 GB
+    ep 14 | train loss 0.0246 acc 0.9946 | val loss 0.1340 acc 0.9621 F1 0.9490 | 2s | 6025 img/s, GPU 100%, 0.7 GB
+    ep 15 | train loss 0.0238 acc 0.9955 | val loss 0.1503 acc 0.9558 F1 0.9413 | 3s | 6025 img/s, GPU 100%, 0.7 GB
+  pv_color_f1 0.9462 | pv_segmented_f1 0.6501 | PlantDoc_f1 0.1519 | PlantPath2020_f1 0.5519
+
+===== ABL_A8_s1: Input resolution 128 px =====
+    ep 01 | train loss 3.0155 acc 0.2699 | val loss 2.1570 acc 0.4789 F1 0.2126 | 2s | 6028 img/s, GPU 56%, 0.7 GB
+    ep 02 | train loss 1.0216 acc 0.7545 | val loss 0.6456 acc 0.8248 F1 0.6835 | 3s | 6023 img/s, GPU 79%, 0.7 GB
+    ep 03 | train loss 0.3372 acc 0.9149 | val loss 0.4166 acc 0.8796 F1 0.8323 | 3s | 6027 img/s, GPU 100%, 0.7 GB
+    ep 04 | train loss 0.1728 acc 0.9574 | val loss 0.2562 acc 0.9282 F1 0.9008 | 3s | 6029 img/s, GPU 89%, 0.7 GB
+    ep 05 | train loss 0.1107 acc 0.9723 | val loss 0.2450 acc 0.9266 F1 0.9134 | 3s | 6025 img/s, GPU 100%, 0.7 GB
+    ep 06 | train loss 0.0877 acc 0.9776 | val loss 0.1809 acc 0.9486 F1 0.9342 | 3s | 6021 img/s, GPU 100%, 0.7 GB
+    ep 07 | train loss 0.0571 acc 0.9866 | val loss 0.2209 acc 0.9371 F1 0.9203 | 3s | 6026 img/s, GPU 88%, 0.7 GB
+    ep 08 | train loss 0.0503 acc 0.9904 | val loss 0.1905 acc 0.9440 F1 0.9310 | 3s | 6030 img/s, GPU 100%, 0.7 GB
+    ep 09 | train loss 0.0421 acc 0.9899 | val loss 0.1760 acc 0.9451 F1 0.9315 | 3s | 6029 img/s, GPU 100%, 0.7 GB
+    ep 10 | train loss 0.0379 acc 0.9916 | val loss 0.1673 acc 0.9476 F1 0.9350 | 3s | 6028 img/s, GPU 100%, 0.7 GB
+    ep 11 | train loss 0.0292 acc 0.9951 | val loss 0.1988 acc 0.9382 F1 0.9270 | 3s | 6026 img/s, GPU 88%, 0.7 GB
+    ep 12 | train loss 0.0278 acc 0.9942 | val loss 0.2087 acc 0.9363 F1 0.9279 | 3s | 6025 img/s, GPU 100%, 0.7 GB
+    ep 13 | train loss 0.0258 acc 0.9954 | val loss 0.1680 acc 0.9464 F1 0.9333 | 3s | 6029 img/s, GPU 100%, 0.7 GB
+    ep 14 | train loss 0.0251 acc 0.9949 | val loss 0.2037 acc 0.9401 F1 0.9286 | 3s | 6024 img/s, GPU 100%, 0.7 GB
+    ep 15 | train loss 0.0256 acc 0.9953 | val loss 0.1843 acc 0.9454 F1 0.9352 | 3s | 6028 img/s, GPU 100%, 0.7 GB
+  pv_color_f1 0.9318 | pv_segmented_f1 0.8168 | PlantDoc_f1 0.1367 | PlantPath2020_f1 0.4391
+
+===== ABL_A8_s2: Input resolution 128 px =====
+    ep 01 | train loss 2.9439 acc 0.2722 | val loss 2.0833 acc 0.5172 F1 0.2612 | 3s | 6027 img/s, GPU 100%, 0.7 GB
+    ep 02 | train loss 0.9937 acc 0.7668 | val loss 0.6581 acc 0.8306 F1 0.7336 | 3s | 6028 img/s, GPU 100%, 0.7 GB
+    ep 03 | train loss 0.3227 acc 0.9207 | val loss 0.3775 acc 0.8843 F1 0.8179 | 2s | 6021 img/s, GPU 100%, 0.7 GB
+    ep 04 | train loss 0.1769 acc 0.9542 | val loss 0.2501 acc 0.9271 F1 0.9047 | 2s | 6021 img/s, GPU 100%, 0.7 GB
+    ep 05 | train loss 0.1180 acc 0.9712 | val loss 0.2210 acc 0.9291 F1 0.9094 | 3s | 6027 img/s, GPU 100%, 0.7 GB
+    ep 06 | train loss 0.0827 acc 0.9805 | val loss 0.2161 acc 0.9324 F1 0.9184 | 2s | 6029 img/s, GPU 100%, 0.7 GB
+    ep 07 | train loss 0.0652 acc 0.9854 | val loss 0.1917 acc 0.9393 F1 0.9210 | 3s | 6025 img/s, GPU 100%, 0.7 GB
+    ep 08 | train loss 0.0481 acc 0.9891 | val loss 0.1702 acc 0.9451 F1 0.9311 | 3s | 6024 img/s, GPU 96%, 0.7 GB
+    ep 09 | train loss 0.0405 acc 0.9909 | val loss 0.2178 acc 0.9299 F1 0.9147 | 2s | 6025 img/s, GPU 54%, 0.7 GB
+    ep 10 | train loss 0.0375 acc 0.9909 | val loss 0.2123 acc 0.9334 F1 0.9232 | 2s | 6026 img/s, GPU 75%, 0.7 GB
+    ep 11 | train loss 0.0335 acc 0.9929 | val loss 0.1864 acc 0.9407 F1 0.9272 | 3s | 6024 img/s, GPU 91%, 0.7 GB
+    ep 12 | train loss 0.0283 acc 0.9942 | val loss 0.1971 acc 0.9428 F1 0.9323 | 3s | 6030 img/s, GPU 67%, 0.7 GB
+    ep 13 | train loss 0.0298 acc 0.9938 | val loss 0.1607 acc 0.9487 F1 0.9385 | 3s | 6026 img/s, GPU 100%, 0.7 GB
+    ep 14 | train loss 0.0278 acc 0.9946 | val loss 0.1784 acc 0.9426 F1 0.9280 | 3s | 6024 img/s, GPU 78%, 0.7 GB
+    ep 15 | train loss 0.0260 acc 0.9948 | val loss 0.1676 acc 0.9475 F1 0.9372 | 3s | 6027 img/s, GPU 100%, 0.7 GB
+  pv_color_f1 0.9414 | pv_segmented_f1 0.8379 | PlantDoc_f1 0.1341 | PlantPath2020_f1 0.4663
+
+===== ABL_A9_s0: Label smoothing 0.1 =====
+    ep 01 | train loss 3.0102 acc 0.2951 | val loss 1.9207 acc 0.5601 F1 0.2883 | 6s | 2123 img/s, GPU 86%, 1.2 GB
+    ep 02 | train loss 1.3305 acc 0.8214 | val loss 0.4820 acc 0.9067 F1 0.8303 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 03 | train loss 0.8724 acc 0.9550 | val loss 0.3407 acc 0.9412 F1 0.9034 | 5s | 2138 img/s, GPU 96%, 1.2 GB
+    ep 04 | train loss 0.7962 acc 0.9773 | val loss 0.3317 acc 0.9398 F1 0.9176 | 5s | 2139 img/s, GPU 100%, 1.2 GB
+    ep 05 | train loss 0.7635 acc 0.9862 | val loss 0.2863 acc 0.9578 F1 0.9435 | 5s | 2137 img/s, GPU 100%, 1.2 GB
+    ep 06 | train loss 0.7398 acc 0.9923 | val loss 0.2770 acc 0.9625 F1 0.9477 | 5s | 2136 img/s, GPU 99%, 1.2 GB
+    ep 07 | train loss 0.7275 acc 0.9942 | val loss 0.2818 acc 0.9583 F1 0.9470 | 5s | 2134 img/s, GPU 100%, 1.2 GB
+    ep 08 | train loss 0.7212 acc 0.9955 | val loss 0.2697 acc 0.9621 F1 0.9411 | 6s | 2135 img/s, GPU 100%, 1.2 GB
+    ep 09 | train loss 0.7156 acc 0.9970 | val loss 0.2633 acc 0.9674 F1 0.9587 | 5s | 2137 img/s, GPU 100%, 1.2 GB
+    ep 10 | train loss 0.7104 acc 0.9975 | val loss 0.2732 acc 0.9647 F1 0.9542 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 11 | train loss 0.7069 acc 0.9974 | val loss 0.2478 acc 0.9705 F1 0.9570 | 5s | 2139 img/s, GPU 100%, 1.2 GB
+    ep 12 | train loss 0.7067 acc 0.9991 | val loss 0.2643 acc 0.9693 F1 0.9585 | 6s | 2139 img/s, GPU 98%, 1.2 GB
+    ep 13 | train loss 0.7044 acc 0.9988 | val loss 0.2509 acc 0.9708 F1 0.9609 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 14 | train loss 0.7035 acc 0.9985 | val loss 0.2569 acc 0.9719 F1 0.9619 | 5s | 2137 img/s, GPU 100%, 1.2 GB
+    ep 15 | train loss 0.7037 acc 0.9981 | val loss 0.2621 acc 0.9711 F1 0.9603 | 6s | 2139 img/s, GPU 100%, 1.2 GB
+  pv_color_f1 0.9636 | pv_segmented_f1 0.8072 | PlantDoc_f1 0.1945 | PlantPath2020_f1 0.5036
+
+===== ABL_A9_s1: Label smoothing 0.1 =====
+    ep 01 | train loss 3.0851 acc 0.2696 | val loss 2.1599 acc 0.5330 F1 0.2719 | 6s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 02 | train loss 1.3706 acc 0.8086 | val loss 0.5588 acc 0.8827 F1 0.7965 | 6s | 2136 img/s, GPU 97%, 1.2 GB
+    ep 03 | train loss 0.8749 acc 0.9561 | val loss 0.3880 acc 0.9301 F1 0.9115 | 6s | 2136 img/s, GPU 100%, 1.2 GB
+    ep 04 | train loss 0.7922 acc 0.9801 | val loss 0.3051 acc 0.9500 F1 0.9355 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 05 | train loss 0.7581 acc 0.9882 | val loss 0.2773 acc 0.9594 F1 0.9485 | 6s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 06 | train loss 0.7420 acc 0.9915 | val loss 0.2803 acc 0.9650 F1 0.9527 | 6s | 2136 img/s, GPU 100%, 1.2 GB
+    ep 07 | train loss 0.7251 acc 0.9943 | val loss 0.2844 acc 0.9611 F1 0.9454 | 6s | 2137 img/s, GPU 100%, 1.2 GB
+    ep 08 | train loss 0.7214 acc 0.9953 | val loss 0.2573 acc 0.9669 F1 0.9554 | 6s | 2138 img/s, GPU 98%, 1.2 GB
+    ep 09 | train loss 0.7152 acc 0.9963 | val loss 0.2781 acc 0.9660 F1 0.9497 | 5s | 2136 img/s, GPU 100%, 1.2 GB
+    ep 10 | train loss 0.7107 acc 0.9976 | val loss 0.2499 acc 0.9694 F1 0.9571 | 6s | 2138 img/s, GPU 99%, 1.2 GB
+    ep 11 | train loss 0.7076 acc 0.9978 | val loss 0.2713 acc 0.9642 F1 0.9520 | 6s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 12 | train loss 0.7049 acc 0.9985 | val loss 0.2779 acc 0.9619 F1 0.9515 | 6s | 2137 img/s, GPU 100%, 1.2 GB
+    ep 13 | train loss 0.7041 acc 0.9986 | val loss 0.2435 acc 0.9721 F1 0.9604 | 6s | 2137 img/s, GPU 100%, 1.2 GB
+    ep 14 | train loss 0.7029 acc 0.9986 | val loss 0.2756 acc 0.9636 F1 0.9516 | 6s | 2135 img/s, GPU 100%, 1.2 GB
+    ep 15 | train loss 0.7040 acc 0.9987 | val loss 0.2693 acc 0.9658 F1 0.9557 | 6s | 2136 img/s, GPU 100%, 1.2 GB
+  pv_color_f1 0.9658 | pv_segmented_f1 0.8350 | PlantDoc_f1 0.2009 | PlantPath2020_f1 0.5069
+
+===== ABL_A9_s2: Label smoothing 0.1 =====
+    ep 01 | train loss 3.0385 acc 0.2648 | val loss 2.0617 acc 0.5777 F1 0.3088 | 5s | 2136 img/s, GPU 100%, 1.2 GB
+    ep 02 | train loss 1.3614 acc 0.8149 | val loss 0.5488 acc 0.8813 F1 0.8082 | 6s | 2137 img/s, GPU 100%, 1.2 GB
+    ep 03 | train loss 0.8832 acc 0.9510 | val loss 0.3345 acc 0.9374 F1 0.8991 | 5s | 2139 img/s, GPU 97%, 1.2 GB
+    ep 04 | train loss 0.8023 acc 0.9761 | val loss 0.3101 acc 0.9503 F1 0.9342 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 05 | train loss 0.7643 acc 0.9854 | val loss 0.2898 acc 0.9584 F1 0.9409 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 06 | train loss 0.7420 acc 0.9917 | val loss 0.2783 acc 0.9559 F1 0.9398 | 6s | 2136 img/s, GPU 100%, 1.2 GB
+    ep 07 | train loss 0.7331 acc 0.9936 | val loss 0.2762 acc 0.9611 F1 0.9474 | 5s | 2136 img/s, GPU 100%, 1.2 GB
+    ep 08 | train loss 0.7204 acc 0.9953 | val loss 0.2551 acc 0.9711 F1 0.9606 | 6s | 2136 img/s, GPU 100%, 1.2 GB
+    ep 09 | train loss 0.7148 acc 0.9972 | val loss 0.2738 acc 0.9636 F1 0.9510 | 5s | 2137 img/s, GPU 100%, 1.2 GB
+    ep 10 | train loss 0.7124 acc 0.9972 | val loss 0.2733 acc 0.9644 F1 0.9538 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 11 | train loss 0.7091 acc 0.9979 | val loss 0.3027 acc 0.9592 F1 0.9477 | 6s | 2137 img/s, GPU 99%, 1.2 GB
+    ep 12 | train loss 0.7056 acc 0.9987 | val loss 0.2847 acc 0.9642 F1 0.9540 | 6s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 13 | train loss 0.7067 acc 0.9981 | val loss 0.2591 acc 0.9691 F1 0.9577 | 5s | 2138 img/s, GPU 100%, 1.2 GB
+    ep 14 | train loss 0.7045 acc 0.9980 | val loss 0.2734 acc 0.9655 F1 0.9488 | 5s | 2135 img/s, GPU 98%, 1.2 GB
+    ep 15 | train loss 0.7043 acc 0.9986 | val loss 0.2594 acc 0.9694 F1 0.9581 | 5s | 2136 img/s, GPU 100%, 1.2 GB
+  pv_color_f1 0.9605 | pv_segmented_f1 0.8772 | PlantDoc_f1 0.1786 | PlantPath2020_f1 0.4184
+
+===== DS_resnet18_poolf0.05_s0 | train 3043 (5.60% full) =====
+    15 epochs | last val F1 0.8542 | 2128 img/s, GPU 97%
+  test acc 0.9051 F1 0.8606 | best epoch 9 | 0.8 min
+
+===== DS_resnet18_poolf0.05_s1 | train 3043 (5.60% full) =====
+    15 epochs | last val F1 0.8429 | 2133 img/s, GPU 98%
+  test acc 0.9094 F1 0.8663 | best epoch 13 | 0.7 min
+
+===== DS_resnet18_poolf0.05_s2 | train 3043 (5.60% full) =====
+    15 epochs | last val F1 0.8820 | 2134 img/s, GPU 98%
+  test acc 0.9151 F1 0.8788 | best epoch 13 | 0.7 min
+
+===== DS_resnet18_poolf0.10_s0 | train 4827 (8.89% full) =====
+    15 epochs | last val F1 0.9152 | 2137 img/s, GPU 99%
+  test acc 0.9544 F1 0.9304 | best epoch 12 | 0.9 min
+
+===== DS_resnet18_poolf0.10_s1 | train 4827 (8.89% full) =====
+    15 epochs | last val F1 0.9225 | 2137 img/s, GPU 98%
+  test acc 0.9514 F1 0.9295 | best epoch 14 | 1.0 min
+
+===== DS_resnet18_poolf0.10_s2 | train 4827 (8.89% full) =====
+    15 epochs | last val F1 0.9257 | 2137 img/s, GPU 99%
+  test acc 0.9510 F1 0.9302 | best epoch 13 | 1.0 min
+reused identical Part A training: DS_resnet18_poolf0.20_s0
+reused identical Part A training: DS_resnet18_poolf0.20_s1
+reused identical Part A training: DS_resnet18_poolf0.20_s2
+
+===== DS_resnet18_poolf0.50_s0 | train 19296 (35.53% full) =====
+    15 epochs | last val F1 0.9831 | 2143 img/s, GPU 99%
+  test acc 0.9858 F1 0.9810 | best epoch 11 | 2.6 min
+
+===== DS_resnet18_poolf0.50_s1 | train 19296 (35.53% full) =====
+    15 epochs | last val F1 0.9765 | 2143 img/s, GPU 100%
+  test acc 0.9833 F1 0.9752 | best epoch 8 | 2.6 min
+
+===== DS_resnet18_poolf0.50_s2 | train 19296 (35.53% full) =====
+    15 epochs | last val F1 0.9852 | 2144 img/s, GPU 100%
+  test acc 0.9871 F1 0.9803 | best epoch 15 | 2.6 min
+
+===== DS_resnet18_poolf0.80_s0 | train 30114 (55.45% full) =====
+    15 epochs | last val F1 0.9893 | 2144 img/s, GPU 100%
+  test acc 0.9916 F1 0.9863 | best epoch 12 | 3.9 min
+
+===== DS_resnet18_poolf0.80_s1 | train 30114 (55.45% full) =====
+    15 epochs | last val F1 0.9885 | 2145 img/s, GPU 100%
+  test acc 0.9905 F1 0.9849 | best epoch 12 | 3.9 min
+
+===== DS_resnet18_poolf0.80_s2 | train 30114 (55.45% full) =====
+    15 epochs | last val F1 0.9899 | 2143 img/s, GPU 100%
+  test acc 0.9919 F1 0.9887 | best epoch 13 | 3.9 min
+
+===== DS_resnet18_poolf1.00_s0 | train 37274 (68.64% full) =====
+    15 epochs | last val F1 0.9913 | 2143 img/s, GPU 100%
+  test acc 0.9925 F1 0.9899 | best epoch 14 | 4.7 min
+
+===== DS_resnet18_poolf1.00_s1 | train 37274 (68.64% full) =====
+    15 epochs | last val F1 0.9916 | 2144 img/s, GPU 100%
+  test acc 0.9935 F1 0.9907 | best epoch 15 | 4.7 min
+
+===== DS_resnet18_poolf1.00_s2 | train 37274 (68.64% full) =====
+    15 epochs | last val F1 0.9914 | 2144 img/s, GPU 100%
+  test acc 0.9924 F1 0.9896 | best epoch 15 | 4.8 min
+
+===== DS_efficientnet_b0_poolf0.05_s0 | train 3043 (5.60% full) =====
+    15 epochs | last val F1 0.8814 | 1288 img/s, GPU 95%
+  test acc 0.9237 F1 0.8947 | best epoch 9 | 1.1 min
+
+===== DS_efficientnet_b0_poolf0.05_s1 | train 3043 (5.60% full) =====
+    15 epochs | last val F1 0.8859 | 1344 img/s, GPU 99%
+  test acc 0.9268 F1 0.8983 | best epoch 14 | 0.9 min
+
+===== DS_efficientnet_b0_poolf0.05_s2 | train 3043 (5.60% full) =====
+    15 epochs | last val F1 0.8773 | 1344 img/s, GPU 99%
+  test acc 0.9177 F1 0.8899 | best epoch 12 | 1.0 min
+
+===== DS_efficientnet_b0_poolf0.10_s0 | train 4827 (8.89% full) =====
+    15 epochs | last val F1 0.9336 | 1298 img/s, GPU 96%
+  test acc 0.9606 F1 0.9496 | best epoch 14 | 1.3 min
+
+===== DS_efficientnet_b0_poolf0.10_s1 | train 4827 (8.89% full) =====
+    15 epochs | last val F1 0.9404 | 1346 img/s, GPU 98%
+  test acc 0.9588 F1 0.9474 | best epoch 15 | 1.3 min
+
+===== DS_efficientnet_b0_poolf0.10_s2 | train 4827 (8.89% full) =====
+    15 epochs | last val F1 0.9341 | 1346 img/s, GPU 99%
+  test acc 0.9584 F1 0.9474 | best epoch 10 | 1.3 min
+reused identical Part A training: DS_efficientnet_b0_poolf0.20_s0
+reused identical Part A training: DS_efficientnet_b0_poolf0.20_s1
+reused identical Part A training: DS_efficientnet_b0_poolf0.20_s2
+
+===== DS_efficientnet_b0_poolf0.50_s0 | train 19296 (35.53% full) =====
+    15 epochs | last val F1 0.9890 | 1328 img/s, GPU 98%
+  test acc 0.9908 F1 0.9856 | best epoch 10 | 4.0 min
+
+===== DS_efficientnet_b0_poolf0.50_s1 | train 19296 (35.53% full) =====
+    15 epochs | last val F1 0.9893 | 1347 img/s, GPU 100%
+  test acc 0.9912 F1 0.9853 | best epoch 13 | 3.9 min
+
+===== DS_efficientnet_b0_poolf0.50_s2 | train 19296 (35.53% full) =====
+    15 epochs | last val F1 0.9898 | 1347 img/s, GPU 100%
+  test acc 0.9921 F1 0.9887 | best epoch 14 | 3.9 min
+
+===== DS_efficientnet_b0_poolf0.80_s0 | train 30114 (55.45% full) =====
+[2026-09-24 01:45:53] Execution failed after 154.05 minutes: 
+[2026-09-24 01:45:53] Full run encountered errors.
